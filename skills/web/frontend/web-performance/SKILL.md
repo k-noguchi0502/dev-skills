@@ -20,6 +20,8 @@ metadata:
       because: Cache headers decide whether returning visitors download assets again.
     - name: frontend-ui
       because: Layout shifts usually come from components without reserved space.
+    - name: images-and-icons
+      because: Unsized images are the usual source of layout shift and a slow LCP.
 ---
 
 # Web performance

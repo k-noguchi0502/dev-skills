@@ -20,6 +20,8 @@ metadata:
       because: Races often appear first as flaky tests.
     - name: sql-query
       because: Database transactions and conditional updates handle concurrent writes.
+    - name: background-job
+      because: A worker is the usual place those idempotency and timeout rules land.
 ---
 
 # Concurrency

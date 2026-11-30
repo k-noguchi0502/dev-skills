@@ -1,0 +1,41 @@
+---
+name: background-job
+description: >-
+  Move slow or retryable work out of the request into an idempotent worker
+  with a visible failure. Use when adding a queue, worker, cron, email send,
+  or export, or when a request waits on work the user does not need inline.
+license: MIT
+metadata:
+  practices: [at-least-once delivery, idempotent handlers]
+  reason: >-
+    Work that outlives the request will run twice and will fail after the user
+    is gone. The handler has to be idempotent, bounded, and visible when it stops.
+  reason_ja: >-
+    リクエストより長く生きる処理は二度走り、利用者が去った後に失敗する。ハンドラは冪等で、上限があり、止まったときに見える必要がある。
+  relates_to:
+    - name: concurrency
+      because: A worker is concurrent code. The same ownership, timeout, and idempotency rules apply.
+    - name: error-handling
+      because: A permanent failure has to surface to an operator, not vanish in the worker.
+    - name: observability
+      because: The outcome needs a status, a log, or a metric someone already watches.
+    - name: personal-data
+      because: The payload should carry an id, not a copy of the person's data.
+---
+
+# Background job
+
+Do slow or retryable work outside the request. The request records the intent and returns a status the caller can check.
+
+## Steps
+
+1. Use the queue or worker the project already has. Pass ids and the operation. Do not pass a copy of the record, or personal data the worker can load itself.
+2. Treat delivery as at least once. The handler is idempotent: a second run with the same id does not send, charge, or write twice.
+3. Retry only failures you have classified as transient, with the project's limit and backoff. A permanent failure goes to a dead letter an operator can see.
+4. Bound the fan-out. A loop that enqueues one job per row has a cap and a way to resume.
+5. Set a timeout. A job that cannot finish releases its claim so another worker can take it, or it stops for good.
+6. The outcome is visible: a status on the record, or a log and metric the project already uses. A failure that exists only in a worker console is not visible.
+
+## Done when
+
+Running the handler twice produces one effect, a forced permanent failure is visible, and the request that enqueued the job did not wait for the work.

@@ -9,6 +9,10 @@ relates_to:
 - name: frontend-ui
   because: Visual direction does not replace states, keyboard use, or the component
     structure.
+- name: web-typography
+  because: The typefaces chosen here still need a scale, a measure, and a loading strategy.
+- name: design-tokens
+  because: Palette and type choices land in tokens so components do not hardcode them.
 source:
   repository: https://github.com/anthropics/skills
   revision: e4bb5d960d87126ff3b3a8af1a104b7db67560ba

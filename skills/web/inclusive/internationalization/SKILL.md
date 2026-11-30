@@ -17,6 +17,10 @@ metadata:
       because: Translated text is longer or shorter, and the layout has to hold the action.
     - name: api-contract
       because: Machine codes stay stable. Translated sentences are content, not the contract clients branch on.
+    - name: responsive-layout
+      because: A longer translation and a right-to-left script need logical properties and a layout that reflows.
+    - name: time-handling
+      because: Display converts an instant into the reader's zone. Storage does not.
 ---
 
 # Internationalization

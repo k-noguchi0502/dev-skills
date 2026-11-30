@@ -13,9 +13,9 @@ Cursor は今のところこの拡張をスキル一覧へ自動では載せな�
 | カテゴリー | サブカテゴリー |
 | --- | --- |
 | セキュリティ `security` | `appsec`, `identity`, `secrets-crypto`, `supply-chain`, `secops` |
-| WEB `web` | `frontend`, `inclusive`, `http` |
+| WEB `web` | `frontend`, `design`, `inclusive`, `http` |
 | 言語 `languages` | `application`, `systems`, `scripting` |
-| データ `data` | `database`, `caching`, `privacy` |
+| データ `data` | `database`, `caching`, `privacy`, `time` |
 | 品質 `quality` | `testing`, `debugging`, `ci` |
 | 共同作業 `collaboration` | `git`, `review`, `community` |
 | デリバリー `delivery` | `release`, `infrastructure`, `terraform`, `hosting` |

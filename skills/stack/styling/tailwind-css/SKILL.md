@@ -24,6 +24,8 @@ metadata:
       because: Focus rings, contrast, and motion preferences are expressed as Tailwind variants.
     - name: web-performance
       because: The generated CSS size and render cost are part of the page budget.
+    - name: design-tokens
+      because: Utility colors should come from the same semantic tokens the rest of the UI uses.
 ---
 
 # Tailwind CSS

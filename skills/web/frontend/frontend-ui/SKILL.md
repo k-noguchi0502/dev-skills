@@ -18,6 +18,8 @@ metadata:
       because: Copy that is longer than the source language has to fit without clipping the action.
     - name: typescript-change
       because: Typed component props still need the UI checks when the change renders something.
+    - name: interface-states
+      because: A screen that only renders the populated case is unfinished.
 ---
 
 # Frontend UI

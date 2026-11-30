@@ -4,7 +4,7 @@
 
 スキルは `カテゴリー/サブカテゴリー/スキル名` に置かれ、そのパスが `skill://` URI になる。関連理由は、そのスキルをこのカタログに入れた理由。続くリンクは、次に読むスキルとその理由。
 
-全 967 スキル。
+全 982 スキル。
 
 ## 目次
 
@@ -14,20 +14,22 @@
   - 秘密情報・暗号 (`security/secrets-crypto`): `cryptography-use`, `secrets-management`
   - サプライチェーン (`security/supply-chain`): `ci-pipeline-hardening`, `dependency-audit`, `dependency-update`
   - セキュリティ運用 (`security/secops`): `security-logging`, `threat-modeling`, `vulnerability-triage`
-- WEB / Web (`web`): 17
+- WEB / Web (`web`): 28
   - フロントエンド (`web/frontend`): `client-state`, `form-handling`, `frontend-design`, `frontend-ui`, `migrate-radix-to-base`, `seo-metadata`, `shadcn`, `web-performance`
+  - ビジュアルデザイン (`web/design`): `color-contrast`, `css-cascade`, `data-table`, `design-tokens`, `images-and-icons`, `interface-copy`, `interface-motion`, `interface-states`, `overlay-ui`, `responsive-layout`, `web-typography`
   - アクセシビリティ・国際化 (`web/inclusive`): `accessibility`, `internationalization`
   - HTTP・API (`web/http`): `api-contract`, `cors-config`, `http-caching`, `rate-limiting`, `rest-api-design`, `security-headers`, `webhook-integration`
 - 言語 / Languages (`languages`): 6
   - アプリケーション言語 (`languages/application`): `java-change`, `python-change`, `typescript-change`
   - システム言語 (`languages/systems`): `go-change`, `rust-change`
   - スクリプト (`languages/scripting`): `shell-script`
-- データ / Data (`data`): 5
+- データ / Data (`data`): 6
   - データベース (`data/database`): `database-migration`, `schema-indexing`, `sql-query`
   - キャッシュ (`data/caching`): `cache-strategy`
   - プライバシー (`data/privacy`): `personal-data`
-- 品質 / Quality (`quality`): 8
-  - テスト (`quality/testing`): `e2e-test`, `flaky-test`, `playwright-cli`, `test-design`, `webapp-testing`
+  - 時刻 (`data/time`): `time-handling`
+- 品質 / Quality (`quality`): 10
+  - テスト (`quality/testing`): `accessibility-test`, `e2e-test`, `flaky-test`, `playwright-cli`, `test-design`, `visual-regression`, `webapp-testing`
   - デバッグ・性能 (`quality/debugging`): `performance-change`, `systematic-debug`
   - CI (`quality/ci`): `ci-failure`
 - 共同作業 / Collaboration (`collaboration`): 8
@@ -39,9 +41,9 @@
   - インフラ (`delivery/infrastructure`): `container-image`, `infrastructure-as-code`, `kubernetes-workload`
   - Terraform (`delivery/terraform`): `azure-verified-modules`, `new-terraform-provider`, `provider-actions`, `provider-configuration`, `provider-docs`, `provider-ephemeral-resources`, `provider-framework-migration`, `provider-resources`, `provider-test-patterns`, `refactor-module`, `run-acceptance-tests`, `terraform-policy`, `terraform-search-import`, `terraform-stacks`, `terraform-style-guide`, `terraform-test`
   - ホスティング (`delivery/hosting`): `amplify-workflow`, `api-gateway`, `aws-ami-builder`, `aws-architecture-diagram`, `aws-lambda`, `aws-lambda-durable-functions`, `aws-lambda-managed-instances`, `aws-lambda-microvms`, `aws-serverless-deployment`, `aws-step-functions`, `deploy`, `deploy-to-vercel`, `dsql`, `elastic-beanstalk`, `use-railway`, `vercel-cli-with-tokens`, `vercel-optimize`
-- 設計 / Architecture (`architecture`): 4
+- 設計 / Architecture (`architecture`): 5
   - 設計判断 (`architecture/decisions`): `architecture-decision`
-  - コード構造 (`architecture/code`): `concurrency`, `error-handling`, `refactoring`
+  - コード構造 (`architecture/code`): `background-job`, `concurrency`, `error-handling`, `refactoring`
 - 運用 / Operations (`operations`): 3
   - 監視 (`operations/monitoring`): `observability`, `slo-alerting`
   - インシデント (`operations/incident`): `incident-response`
@@ -352,7 +354,7 @@ Practices: CVSS, coordinated vulnerability disclosure
 
 ## WEB / Web (`web`)
 
-Browser interfaces, HTTP behavior, and web APIs.
+Browser interfaces, visual design, HTTP behavior, and web APIs.
 
 ### フロントエンド / Frontend (`web/frontend`)
 
@@ -380,6 +382,7 @@ Practices: progressive enhancement, server-side validation
 - `input-validation`: The server check is the real validation. Client checks are hints.
 - `accessibility`: Labels, error association, and focus management are accessibility requirements.
 - `csrf-protection`: Cookie-authenticated form posts need CSRF protection.
+- `interface-copy`: Labels, errors, and the submit verb are the copy of the form.
 
 #### frontend-design
 
@@ -392,6 +395,8 @@ Practices: visual design, typography
 Source: [https://github.com/anthropics/skills](https://github.com/anthropics/skills) `skills/frontend-design` @ `e4bb5d960d87126ff3b3a8af1a104b7db67560ba` (Apache-2.0, Copyright (c) Anthropic, PBC)
 
 - `frontend-ui`: Visual direction does not replace states, keyboard use, or the component structure.
+- `web-typography`: The typefaces chosen here still need a scale, a measure, and a loading strategy.
+- `design-tokens`: Palette and type choices land in tokens so components do not hardcode them.
 
 #### frontend-ui
 
@@ -404,6 +409,7 @@ Practices: resilient UI
 - `accessibility`: A new control needs a name, a keyboard path, and a visible focus state.
 - `internationalization`: Copy that is longer than the source language has to fit without clipping the action.
 - `typescript-change`: Typed component props still need the UI checks when the change renders something.
+- `interface-states`: A screen that only renders the populated case is unfinished.
 
 #### migrate-radix-to-base
 
@@ -455,6 +461,143 @@ Practices: Core Web Vitals, performance budgets
 - `performance-change`: The same measure-first discipline applies in the browser.
 - `http-caching`: Cache headers decide whether returning visitors download assets again.
 - `frontend-ui`: Layout shifts usually come from components without reserved space.
+- `images-and-icons`: Unsized images are the usual source of layout shift and a slow LCP.
+
+### ビジュアルデザイン / Visual design (`web/design`)
+
+Tokens, type, color, layout, motion, images, and the states a screen has besides the happy path.
+
+#### color-contrast
+
+WCAG 2.2 のコントラストは測る比率であり、作者の画面で大丈夫そうに見える印象ではない。二つ目のテーマを見ないと、文字、操作、アイコンは静かに失敗する。
+
+WCAG 2.2 contrast is a measured ratio, not an impression that it looks fine on the author's monitor. Text, controls, and icons fail quietly when the second theme is never checked.
+
+Practices: WCAG 2.2 contrast
+
+- `accessibility`: Contrast is the visual half of the same change that needs a name and a keyboard path.
+- `design-tokens`: A passing pair belongs in the token source so the next screen reuses it.
+- `frontend-ui`: Color is not a substitute for a label or a visible text state.
+
+#### css-cascade
+
+手書きの CSS が失敗する形は決まっている。詳細度で押し合い、レイヤに入っていない規則がユーティリティに勝ち、物理プロパティがもう一方の書字方向で壊れる。
+
+Handwritten CSS fails in predictable ways: a specificity fight, an unlayered rule that beats the utilities, and physical properties that break in the other writing direction.
+
+Practices: CSS cascade layers, logical properties
+
+- `tailwind-css`: When Tailwind is the styling system, utilities and @theme replace handwritten overrides.
+- `design-tokens`: Values that vary by theme belong in tokens, not in a new rule per component.
+- `responsive-layout`: Logical properties are what let the same CSS reflow for the other writing direction.
+
+#### data-table
+
+表のデータには見出し、揃え、ポインタなしで各行を操作する手段がある。div の格子はその三つを落とす。
+
+Tabular data has headers, alignment, and a way to operate each row without a pointer. A grid of divs drops all three.
+
+Practices: accessible tables
+
+- `accessibility`: Column headers and row actions need names and a keyboard path.
+- `interface-states`: A table has empty, loading, and error states that are not an empty grid.
+- `internationalization`: Numbers, dates, and translated headers change width and alignment.
+
+#### design-tokens
+
+色と余白を直書きした部品は、テーマもダークモードも、後からのブランド変更も共有できない。意味のあるトークンを一つに揃えることが、残りを可能にする。
+
+Components that hardcode colors and spacing cannot share a theme, a dark mode, or a later brand change. One semantic token set is what makes the rest possible.
+
+Practices: design tokens, CSS custom properties
+
+- `tailwind-css`: In a Tailwind project the same tokens live in @theme, not in a second palette.
+- `color-contrast`: A token pair is only done when the contrast of that pair has been measured.
+- `frontend-ui`: Tokens do not replace labels, keyboard use, or a layout that survives a longer string.
+
+#### images-and-icons
+
+画像とアイコンは内容である。代替テキスト、確保された枠、枠に合う寸法がないと、アクセシビリティを欠き、ページをずらす。
+
+Images and icons are content. Without a text alternative, a reserved box, and a size that matches the slot, they fail accessibility and shift the page.
+
+Practices: accessible images, responsive images
+
+- `accessibility`: The name of an image or an icon button is an accessibility check, not a caption afterthought.
+- `web-performance`: An unsized, oversized image is the usual LCP and CLS regression.
+- `design-tokens`: An icon follows the text color of the theme instead of a baked-in fill.
+
+#### interface-copy
+
+操作の上の言葉が指示である。気の利いたラベル、ラベル代わりのプレースホルダ、謝るだけのエラーは、次の一歩を残さない。
+
+The words on a control are the instruction. A clever label, a placeholder used as the label, or an error that only apologizes leaves no next step.
+
+Practices: interface writing
+
+- `form-handling`: Labels, errors, and the submit verb are the copy of the form.
+- `internationalization`: A string has to be a whole message so another language can reorder it.
+- `interface-states`: Empty and error are sentences, not a blank region with a mood.
+
+#### interface-motion
+
+低減モーションを無視し、点滅し、レイアウトを動かすモーションは、画面を使いにくくし描画を遅くする。役に立つモーションは、何が変わったかを示す。
+
+Motion that ignores reduced-motion settings, flashes, or animates layout makes the interface harder to use and slower to paint. Useful motion shows what changed.
+
+Practices: WCAG 2.2 motion, compositor-friendly animation
+
+- `accessibility`: Pause, stop, and reduced motion are accessibility requirements, not polish.
+- `web-performance`: Animating layout properties forces layout and paint on the interaction path.
+- `frontend-ui`: A transition does not replace a state the person can see without motion.
+
+#### interface-states
+
+データがある画面は、いくつかの状態のうちの一つ。それだけを出すと、読み込み中、空、失敗は体裁のない事故になる。
+
+The populated screen is one of several states. Shipping only that state leaves loading, emptiness, and failure as unstyled accidents.
+
+Practices: UI state coverage
+
+- `frontend-ui`: Each state still needs a label, a keyboard path, and a layout that does not jump.
+- `form-handling`: A form's error state has to keep the person's input and name the field.
+- `accessibility`: A status that appears without navigation has to be a live region, not only a visual change.
+
+#### overlay-ui
+
+ダイアログ、ポップオーバー、トーストはキーボードと画面を借りる。フォーカスの規則と閉じる経路がないと、人を閉じ込め、エラーの唯一の文を隠す。
+
+Dialogs, popovers, and toasts borrow the keyboard and the screen. Without focus rules and a way out, they trap people or hide the only copy of an error.
+
+Practices: modal focus, live regions
+
+- `accessibility`: Focus in, focus back, and an accessible name are the dialog requirements.
+- `frontend-ui`: An overlay is still a control with a keyboard path, not a positioned div.
+- `interface-copy`: The title, the action, and the toast use the same verbs as the rest of the flow.
+
+#### responsive-layout
+
+作った幅にしか合わないレイアウトは、操作を欠き、はみ出し、言語が長くなるか右から左へ書かれると壊れる。
+
+A layout that only fits the width it was built at clips actions, overflows, and breaks when the language is longer or written right to left.
+
+Practices: responsive design, WCAG 2.2 reflow and target size
+
+- `frontend-ui`: A longer label and a keyboard path are part of the same layout check.
+- `internationalization`: Translation length and writing direction are why logical properties exist.
+- `web-performance`: A layout that jumps after fonts or images load fails CLS as well as the viewport.
+
+#### web-typography
+
+文字組は製品の大部分の界面である。任意のサイズ、三番目の書体、ウェブフォント到着時のずれは、設計されていない印。
+
+Type is the interface for most of a product. Arbitrary sizes, a third font, and a layout shift when the webfont arrives are the usual signs it was not designed.
+
+Practices: web typography, WCAG resize text
+
+- `frontend-ui`: Type still has to survive a longer string and a larger default font size.
+- `web-performance`: An unreserved webfont is a common source of layout shift.
+- `internationalization`: Line length and font stacks have to hold a script other than the one you designed in.
 
 ### アクセシビリティ・国際化 / Accessibility and localization (`web/inclusive`)
 
@@ -469,6 +612,8 @@ WCAG is the international baseline. The failures that block people are concentra
 Practices: WCAG
 
 - `frontend-ui`: Accessibility is checked on the same controls the UI change adds.
+- `color-contrast`: Contrast and color-as-the-only-signal are the visual half of the same checks.
+- `accessibility-test`: The name and keyboard path need a test that fails on the next change.
 
 #### internationalization
 
@@ -480,6 +625,8 @@ Practices: message catalogs
 
 - `frontend-ui`: Translated text is longer or shorter, and the layout has to hold the action.
 - `api-contract`: Machine codes stay stable. Translated sentences are content, not the contract clients branch on.
+- `responsive-layout`: A longer translation and a right-to-left script need logical properties and a layout that reflows.
+- `time-handling`: Display converts an instant into the reader's zone. Storage does not.
 
 ### HTTP・API / HTTP and APIs (`web/http`)
 
@@ -728,13 +875,41 @@ Practices: data minimization, privacy by design, GDPR principles
 - `database-migration`: Retention and deletion change stored data over time.
 - `cryptography-use`: Sensitive fields may need encryption at rest.
 
+### 時刻 / Time (`data/time`)
+
+Instants, calendar dates, and time zones.
+
+#### time-handling
+
+瞬間、暦日、現地時刻は別の値である。全部を素朴なタイムスタンプで保存するとタイムゾーンが落ち、夏時間をまたいで壊れる。
+
+An instant, a calendar date, and a local time are different values. Storing all of them as a naive timestamp drops the zone and breaks across daylight-saving time.
+
+Practices: zone-aware instants, calendar dates
+
+- `internationalization`: Display converts an instant into the reader's zone. Storage does not.
+- `sql-query`: The column type has to keep the instant or the date the query compares.
+- `api-contract`: A timestamp in a contract has to say whether it is an instant with an offset or a calendar date.
+
 ## 品質 / Quality (`quality`)
 
 Proof that a change works and the means to find out why it does not.
 
 ### テスト / Testing (`quality/testing`)
 
-Unit, integration, and end-to-end tests, and flaky tests.
+Unit, integration, and end-to-end tests, accessibility and visual checks, and flaky tests.
+
+#### accessibility-test
+
+手作業のアクセシビリティ確認は、次の変更まで残らない。名前のない操作を赤くする検査と、ツールができないキーボードの確認が要る。
+
+A manual accessibility pass does not survive the next change. The suite needs a check that fails on a new nameless control, plus a keyboard pass the tools cannot do.
+
+Practices: accessibility testing
+
+- `accessibility`: The test encodes the name, role, and keyboard checks that skill already requires.
+- `e2e-test`: Role and name locators are the same ones an end-to-end journey should use.
+- `test-design`: Assert the new behavior. Do not snapshot an accessibility tree that changes every week.
 
 #### e2e-test
 
@@ -783,6 +958,18 @@ Practices: test pyramid
 
 - `code-review`: Review checks that the test proves the claim, not the implementation line.
 - `database-migration`: A migration needs a test of the data shape before and after, not only of the SQL text.
+
+#### visual-regression
+
+スクリーンショットは意図しない見た目の変化を捕まえ、時計、書体、アニメーションでも落ちる。そのノイズを固定できるときだけ持つ価値がある。
+
+A screenshot catches unintended visual change and also fails on clocks, fonts, and animation. It is worth having only when those sources of noise are frozen.
+
+Practices: visual regression testing
+
+- `flaky-test`: A shot that fails on time or animation is a flaky test, not a reason to raise the threshold.
+- `frontend-ui`: The snapshot is evidence of a layout. It does not replace the keyboard and label checks.
+- `e2e-test`: A visual check belongs on a stable region, not on every journey.
 
 #### webapp-testing
 
@@ -1453,7 +1640,20 @@ Practices: architecture decision record
 
 ### コード構造 / Code structure (`architecture/code`)
 
-Errors, refactoring, and concurrency.
+Errors, refactoring, concurrency, and work that outlives the request.
+
+#### background-job
+
+リクエストより長く生きる処理は二度走り、利用者が去った後に失敗する。ハンドラは冪等で、上限があり、止まったときに見える必要がある。
+
+Work that outlives the request will run twice and will fail after the user is gone. The handler has to be idempotent, bounded, and visible when it stops.
+
+Practices: at-least-once delivery, idempotent handlers
+
+- `concurrency`: A worker is concurrent code. The same ownership, timeout, and idempotency rules apply.
+- `error-handling`: A permanent failure has to surface to an operator, not vanish in the worker.
+- `observability`: The outcome needs a status, a log, or a metric someone already watches.
+- `personal-data`: The payload should carry an id, not a copy of the person's data.
 
 #### concurrency
 
@@ -1466,6 +1666,7 @@ Practices: ownership of shared state, timeouts and cancellation, idempotency
 - `error-handling`: Failures in background tasks must surface, not vanish.
 - `flaky-test`: Races often appear first as flaky tests.
 - `sql-query`: Database transactions and conditional updates handle concurrent writes.
+- `background-job`: A worker is the usual place those idempotency and timeout rules land.
 
 #### error-handling
 
@@ -1715,6 +1916,7 @@ Practices: Tailwind CSS v4.3, CSS cascade layers
 - `frontend-ui`: Tailwind is the styling layer of the interface change, not a replacement for its states.
 - `accessibility`: Focus rings, contrast, and motion preferences are expressed as Tailwind variants.
 - `web-performance`: The generated CSS size and render cost are part of the page budget.
+- `design-tokens`: Utility colors should come from the same semantic tokens the rest of the UI uses.
 
 ### サーバーフレームワーク / Server frameworks (`stack/server`)
 

@@ -15,6 +15,10 @@ metadata:
   relates_to:
     - name: frontend-ui
       because: Accessibility is checked on the same controls the UI change adds.
+    - name: color-contrast
+      because: Contrast and color-as-the-only-signal are the visual half of the same checks.
+    - name: accessibility-test
+      because: The name and keyboard path need a test that fails on the next change.
 ---
 
 # Accessibility

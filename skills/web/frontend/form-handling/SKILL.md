@@ -19,6 +19,8 @@ metadata:
       because: Labels, error association, and focus management are accessibility requirements.
     - name: csrf-protection
       because: Cookie-authenticated form posts need CSRF protection.
+    - name: interface-copy
+      because: Labels, errors, and the submit verb are the copy of the form.
 ---
 
 # Form handling

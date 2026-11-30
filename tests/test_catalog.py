@@ -89,7 +89,7 @@ class CatalogTests(unittest.TestCase):
         security = {sub.key for sub in self.catalog.category("security").subcategories}
         self.assertEqual(security, {"appsec", "identity", "secrets-crypto", "supply-chain", "secops"})
         web = {sub.key for sub in self.catalog.category("web").subcategories}
-        self.assertEqual(web, {"frontend", "inclusive", "http"})
+        self.assertEqual(web, {"frontend", "design", "inclusive", "http"})
         self.assertGreaterEqual(len(self.catalog.in_category("security")), 15)
         self.assertGreaterEqual(len(self.catalog.in_category("web")), 12)
 

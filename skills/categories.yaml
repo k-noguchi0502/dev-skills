@@ -30,12 +30,16 @@ security:
 web:
   label: Web
   label_ja: WEB
-  description: Browser interfaces, HTTP behavior, and web APIs.
+  description: Browser interfaces, visual design, HTTP behavior, and web APIs.
   subcategories:
     frontend:
       label: Frontend
       label_ja: フロントエンド
       description: Components, forms, client state, page speed, and search metadata.
+    design:
+      label: Visual design
+      label_ja: ビジュアルデザイン
+      description: Tokens, type, color, layout, motion, images, and the states a screen has besides the happy path.
     inclusive:
       label: Accessibility and localization
       label_ja: アクセシビリティ・国際化
@@ -80,6 +84,10 @@ data:
       label: Privacy
       label_ja: プライバシー
       description: Personal data collection, retention, and deletion.
+    time:
+      label: Time
+      label_ja: 時刻
+      description: Instants, calendar dates, and time zones.
 
 quality:
   label: Quality
@@ -89,7 +97,7 @@ quality:
     testing:
       label: Testing
       label_ja: テスト
-      description: Unit, integration, and end-to-end tests, and flaky tests.
+      description: Unit, integration, and end-to-end tests, accessibility and visual checks, and flaky tests.
     debugging:
       label: Debugging and performance
       label_ja: デバッグ・性能
@@ -151,7 +159,7 @@ architecture:
     code:
       label: Code structure
       label_ja: コード構造
-      description: Errors, refactoring, and concurrency.
+      description: Errors, refactoring, concurrency, and work that outlives the request.
 
 operations:
   label: Operations
