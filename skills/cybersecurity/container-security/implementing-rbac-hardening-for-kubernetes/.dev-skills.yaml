@@ -1,0 +1,28 @@
+practices:
+- kubernetes
+- rbac
+- access-control
+- least-privilege
+- security-hardening
+- iam
+- oidc
+- service-accounts
+reason: 'Hardens Kubernetes RBAC by designing least-privilege Roles and ClusterRoles,
+  auditing RoleBindings, eliminating cluster-admin sprawl, separating service accounts,
+  and integrating an external OIDC identity provider. Use when tightening cluster
+  access control, removing excessive ClusterRoleBindings, or hardening service-account
+  permissions against escalation and lateral movement. Keywords: RBAC, Role, ClusterRole,
+  RoleBinding, least privilege, service account, OIDC, cluster-admin. Do not use for
+  discovering existing escalation paths - use auditing-kubernetes-rbac-privilege-escalation.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-runtime-security-with-tetragon
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-rbac-hardening-for-kubernetes
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

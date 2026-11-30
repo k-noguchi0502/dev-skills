@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- prompt-injection
+- rag
+- llm-red-teaming
+- garak
+- promptfoo
+- pyrit
+- owasp-llm
+reason: Probes Retrieval-Augmented Generation pipelines for indirect prompt injection
+  via poisoned retrieved documents and embedding-space manipulation, using NVIDIA
+  garak, Promptfoo red-team plugins, and Microsoft PyRIT against vector stores like
+  FAISS, Chroma, Pinecone, or pgvector. Use when security-testing a RAG chatbot or
+  document-Q&A system, validating retrieval guardrails, or gating CI/CD on prompt-template/retriever
+  changes. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: assessing-vector-and-embedding-weaknesses
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-prompt-injection-in-rag-pipelines
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

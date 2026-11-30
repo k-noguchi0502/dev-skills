@@ -1,0 +1,26 @@
+practices:
+- red-team
+- active-directory
+- coercion
+- petitpotam
+- coercer
+- ntlm-relay
+- esc8
+- forced-authentication
+reason: Trigger machine account authentication with PetitPotam (MS-EFSR) and Coercer
+  (MS-RPRN, MS-DFSNM, MS-FSRVP, MS-EVEN) via Coercer's scan/coerce/fuzz modes, feeding
+  the coerced NTLM auth into a relay against AD CS Web Enrollment (ESC8), LDAP (RBCD),
+  or SMB. Use in authorized engagements to complete a coercion-relay chain against
+  a Domain Controller, or to validate coercion detections and signing/EPA mitigations.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-domain-persistence-with-dcsync
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/coercing-authentication-with-coercer-petitpotam
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

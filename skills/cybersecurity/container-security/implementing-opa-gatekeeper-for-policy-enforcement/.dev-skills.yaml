@@ -1,0 +1,26 @@
+practices:
+- opa
+- gatekeeper
+- kubernetes
+- admission-control
+- policy-as-code
+- rego
+reason: 'Deploys OPA Gatekeeper via Helm as a Kubernetes admission controller and
+  writes ConstraintTemplates with Rego plus instantiated Constraints to validate,
+  mutate, or deny resource requests at admission time. Use when enforcing custom policy-as-code
+  at admission on Kubernetes v1.24+, blocking non-compliant workloads before scheduling,
+  or expressing a rule that built-in controls cannot. Keywords: Gatekeeper, ConstraintTemplate,
+  Constraint, Rego, admission webhook, audit, mutation. Do not use for the standard
+  pod security profiles that Pod Security Admission already covers - use implementing-pod-security-admission-controller.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-pod-security-admission-controller
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-opa-gatekeeper-for-policy-enforcement
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

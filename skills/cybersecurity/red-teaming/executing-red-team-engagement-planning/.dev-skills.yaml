@@ -1,0 +1,25 @@
+practices:
+- red-team
+- adversary-simulation
+- mitre-attack
+- exploitation
+- post-exploitation
+- engagement-planning
+- rules-of-engagement
+reason: Build the foundational red team engagement plan - scope definition, Rules
+  of Engagement (restrictions, communication plan, emergency stop procedures, legal
+  authorization), MITRE ATT&CK-aligned threat profile selection, and operational timelines
+  - producing an engagement brief for stakeholder approval. Use before any offensive
+  testing begins, when scoping a full-scope, assumed-breach, objective-based, or purple-team
+  engagement. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: exploiting-active-directory-certificate-services-esc1
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/executing-red-team-engagement-planning
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

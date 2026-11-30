@@ -1,0 +1,21 @@
+practices:
+- network-security
+- wifi
+- aircrack-ng
+- wpa2
+- wireless-security
+reason: Captures WPA/WPA2 handshakes and performs offline password cracking using
+  aircrack-ng, hashcat, and dictionary attacks during authorized wireless security
+  assessments to evaluate passphrase strength and wireless network security posture.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-wireless-security-assessment-with-kismet
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-wifi-password-cracking-with-aircrack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

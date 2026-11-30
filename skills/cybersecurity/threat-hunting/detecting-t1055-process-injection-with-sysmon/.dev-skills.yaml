@@ -1,0 +1,25 @@
+practices:
+- threat-hunting
+- process-injection
+- sysmon
+- mitre-t1055
+- defense-evasion
+- dll-injection
+- process-hollowing
+reason: Detect process injection techniques (T1055) - including DLL injection, process
+  hollowing, and APC injection - by analyzing Sysmon Event IDs 1, 7, 8, 10, and 25
+  for cross-process memory operations, remote thread creation, and anomalous DLL loads.
+  Use when hunting defense-evasion activity that hides code inside legitimate processes,
+  investigating an EDR alert on suspicious cross-process access, or validating Sysmon
+  coverage for injection detection. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-t1548-abuse-elevation-control-mechanism
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-t1055-process-injection-with-sysmon
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

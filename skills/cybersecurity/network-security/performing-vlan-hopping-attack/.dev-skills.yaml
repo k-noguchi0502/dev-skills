@@ -1,0 +1,23 @@
+practices:
+- network-security
+- vlan-hopping
+- layer2-attack
+- switch-security
+- 802.1q
+reason: Simulates VLAN hopping attacks using switch spoofing and 802.1Q double tagging
+  techniques in authorized lab environments to test VLAN segmentation effectiveness
+  and switch port security. Use during an authorized penetration test to validate
+  trunk port hardening, confirm DTP is disabled on access ports, and demonstrate Layer
+  2 segmentation bypass risk to network teams. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-wifi-password-cracking-with-aircrack
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-vlan-hopping-attack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- devsecops
+- cicd
+- sca
+- snyk
+- dependency-scanning
+- secure-sdlc
+reason: This skill covers implementing Software Composition Analysis (SCA) using Snyk
+  to detect vulnerable open-source dependencies in CI/CD pipelines. It addresses scanning
+  package manifests and lockfiles, automated fix pull request generation, license
+  compliance checking, continuous monitoring of deployed applications, and integration
+  with GitHub, GitLab, and Jenkins pipelines. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-threat-modeling-with-owasp-threat-dragon
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-sca-dependency-scanning-with-snyk
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,26 @@
+practices:
+- phishing
+- email-security
+- social-engineering
+- dmarc
+- awareness
+- gophish
+- simulation
+reason: Deploy and run authorized phishing awareness campaigns with GoPhish, covering
+  admin panel setup, SMTP sending profiles, email template and landing page creation,
+  target user groups, and campaign reporting to measure click and credential-submission
+  rates. Use when planning or executing a phishing simulation for employee security-awareness
+  testing or measuring susceptibility to social engineering. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-malicious-url-with-urlscan
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-phishing-simulation-with-gophish
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

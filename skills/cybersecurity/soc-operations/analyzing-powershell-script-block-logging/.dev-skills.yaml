@@ -1,0 +1,24 @@
+practices:
+- powershell
+- script-block-logging
+- event-id-4104
+- obfuscation-detection
+- windows-forensics
+- endpoint-security
+reason: Parse Windows PowerShell Script Block Logs (Event ID 4104) from EVTX files
+  to detect obfuscated commands, encoded payloads, and living-off-the-land techniques.
+  Uses python-evtx to extract and reconstruct multi-block scripts, applies entropy
+  analysis and pattern matching for Base64-encoded commands, Invoke-Expression abuse,
+  download cradles, and AMSI bypass attempts. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-tls-certificate-transparency-logs
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-powershell-script-block-logging
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,27 @@
+practices:
+- kube-bench
+- cis-benchmark
+- kubernetes
+- compliance
+- hardening
+- aquasecurity
+reason: 'Turns kube-bench output into a finished CIS Kubernetes Benchmark audit: interpreting
+  PASS/FAIL/WARN per control, judging which failures are genuine on a managed cluster,
+  writing remediation, and packaging evidence for SOC 2 or PCI DSS. Use when conducting
+  a scheduled compliance audit, triaging kube-bench results, deciding which controls
+  are not applicable on EKS, GKE, or AKS, or producing hardening evidence for an auditor.
+  Keywords: CIS Kubernetes Benchmark, control plane, remediation, compliance evidence,
+  SOC 2, PCI DSS, managed cluster exception. Do not use for installing and running
+  the tool - use benchmarking-kubernetes-with-kube-bench. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-kubernetes-etcd-security-assessment
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-kubernetes-cis-benchmark-with-kube-bench
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,29 @@
+practices:
+- zero-trust
+- cisa
+- maturity-model
+- federal-compliance
+- governance
+- nist-800-207
+- identity
+- devices
+- networks
+- applications
+- data-security
+reason: Assess, gap-analyze, and progressively implement the CISA Zero Trust Maturity
+  Model v2.0 across five pillars (Identity, Devices, Networks, Applications & Workloads,
+  Data) and three cross-cutting capabilities (Visibility/Analytics, Automation/Orchestration,
+  Governance), from Traditional through Optimal maturity. Use for a federal/enterprise
+  ZTMM assessment, phased roadmap, or mapping controls to NIST SP 800-207 and EO 14028.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-device-posture-assessment-in-zero-trust
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-cisa-zero-trust-maturity-model
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

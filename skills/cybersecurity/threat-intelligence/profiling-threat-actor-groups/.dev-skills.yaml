@@ -1,0 +1,28 @@
+practices:
+- MITRE-ATT&CK
+- threat-actor
+- APT
+- CrowdStrike
+- Mandiant
+- attribution
+- kill-chain
+- NIST-CSF
+reason: Develops comprehensive threat actor profiles for APT groups, criminal organizations,
+  and hacktivist collectives by aggregating TTP documentation, historical campaign
+  data, tooling fingerprints, and attribution indicators from multiple intelligence
+  sources. Use when briefing executives on sector-specific threats, updating threat
+  model assumptions, or prioritizing defensive controls against specific adversaries.
+  Activates for requests involving MITRE ATT&CK Groups, Mandiant APT profiles, CrowdStrike
+  adversary naming, or sector-specific threat briefings. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: tracking-threat-actor-infrastructure
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/profiling-threat-actor-groups
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

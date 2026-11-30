@@ -1,0 +1,26 @@
+practices:
+- docker
+- daemon-hardening
+- container-security
+- cis-benchmark
+- rootless
+- userns-remap
+reason: 'Hardens the Docker daemon (dockerd) through /etc/docker/daemon.json with
+  user namespace remapping, TLS client authentication, seccomp profiles, and CIS Docker
+  Benchmark controls such as icc, no-new-privileges, and live-restore. Use when securing
+  a Docker host''s daemon to prevent privilege escalation, breakout, or lateral movement,
+  or when auditing daemon settings against CIS requirements. Keywords: dockerd, daemon.json,
+  userns-remap, no-new-privileges, icc, live-restore, TLS socket. Do not use for hardening
+  images and per-container runtime flags - use hardening-docker-containers-for-production.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-container-image-minimal-base-with-distroless
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hardening-docker-daemon-configuration
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

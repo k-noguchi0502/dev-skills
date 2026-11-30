@@ -1,0 +1,24 @@
+practices:
+- canarytoken
+- deception
+- honeytokens
+- breach-detection
+- Thinkst-Canary
+- tripwire
+- early-warning
+reason: Deploys and monitors Canary Tokens via the Thinkst Canary REST API for deception-based
+  breach detection, programmatically creating web bug, DNS, MS Word document, and
+  AWS API key tokens and generating deception coverage reports from triggered alerts.
+  Use when standing up honeytoken tripwires for early breach detection or building
+  a deception-technology coverage report. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: デセプション技術の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-network-deception-with-honeypots
+  because: Same Deception technology subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-deception-based-detection-with-canarytoken
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

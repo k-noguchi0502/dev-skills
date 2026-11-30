@@ -1,0 +1,27 @@
+practices:
+- supply-chain-security
+- dependency-confusion
+- npm
+- pypi
+- maven
+- package-management
+- devsecops
+- namespace-hijacking
+reason: Detect and prevent dependency confusion (public-over-private package name
+  resolution) in npm, PyPI, and Maven by enumerating claimable internal package names
+  with tools like `confused` and OWASP `dep-scan`, then enforcing source restrictions
+  via `.npmrc`, `pip.conf`/`pyproject.toml`, and Maven `settings.xml`. Use when onboarding
+  a repo to a supply-chain security program, auditing lockfiles/manifests for confusable
+  dependencies, or after an incident that may have leaked internal package names.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: サプライチェーンセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-malicious-npm-packages
+  because: Same Supply chain security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-dependency-confusion
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

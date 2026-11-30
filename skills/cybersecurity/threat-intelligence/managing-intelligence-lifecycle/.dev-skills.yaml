@@ -1,0 +1,26 @@
+practices:
+- CTI
+- intelligence-lifecycle
+- PIR
+- NIST-SP-800-150
+- threat-intelligence-program
+- NIST-CSF
+reason: Manages the end-to-end cyber threat intelligence lifecycle from planning and
+  direction through collection, processing, analysis, dissemination, and feedback
+  to ensure intelligence products meet stakeholder requirements and continuously improve.
+  Use when establishing or maturing a CTI program, defining intelligence requirements
+  with business stakeholders, or building feedback loops between intelligence consumers
+  and producers. Activates for requests involving CTI program maturity, intelligence
+  requirements, PIRs, or intelligence lifecycle management. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: mapping-mitre-attack-techniques
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/managing-intelligence-lifecycle
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- privilege-escalation
+- token-manipulation
+- uac-bypass
+- proactive-detection
+reason: Detect privilege escalation attempts across Windows and Linux, including access
+  token manipulation, UAC bypass, unquoted service path abuse, kernel exploits, and
+  sudo/doas abuse. Use when threat hunting for T1068-style privilege escalation, triaging
+  EDR/SIEM alerts on suspicious privilege changes, scoping compromise during incident
+  response, or validating detection coverage in a purple team exercise. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-process-hollowing-technique
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-privilege-escalation-attempts
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

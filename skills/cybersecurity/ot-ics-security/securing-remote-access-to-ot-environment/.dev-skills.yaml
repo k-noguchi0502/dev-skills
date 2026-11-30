@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- remote-access
+- jump-server
+- mfa
+reason: 'Designs and configures secure remote access to OT/ICS environments for operators,
+  engineers, and vendors: jump server architecture, multi-factor authentication, session
+  recording, privileged access management, vendor access controls, and IEC 62443 /
+  NERC CIP-005 compliance. Use when designing OT remote access architecture or configuring
+  a jump server with privileged access management. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.'
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-anomalies-in-industrial-control-systems
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/securing-remote-access-to-ot-environment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,23 @@
+practices:
+- certificate-transparency
+- ct-logs
+- crt-sh
+- phishing-detection
+- tls-monitoring
+- security-operations
+reason: Queries Certificate Transparency logs via crt.sh and pycrtsh to detect phishing
+  domains, unauthorized certificate issuance, and shadow IT. Monitors newly issued
+  certificates for typosquatting and brand impersonation using Levenshtein distance.
+  Use for proactive phishing domain detection and certificate monitoring. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-web-server-logs-for-intrusion
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-tls-certificate-transparency-logs
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

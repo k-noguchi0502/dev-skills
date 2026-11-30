@@ -1,0 +1,17 @@
+practices:
+- Vercel
+- cost
+- performance
+reason: Maintainer-written workflow for Vercel, cost, performance, vendored from https://github.com/vercel-labs/agent-skills
+  at 5a37a6329fba.
+reason_ja: デプロイ済み Vercel プロジェクトの費用と性能を、計測してから直す公式手順。
+relates_to:
+- name: deployment-rollback
+  because: A Vercel production deploy still needs a previous deployment to return
+    to.
+source:
+  repository: https://github.com/vercel-labs/agent-skills
+  revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  path: skills/vercel-optimize
+  license: MIT
+  copyright: Copyright (c) Vercel, Inc.

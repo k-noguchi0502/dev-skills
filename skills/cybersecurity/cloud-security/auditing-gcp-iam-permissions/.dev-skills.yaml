@@ -1,0 +1,22 @@
+practices:
+- cloud-security
+- gcp
+- iam
+- permissions-audit
+- service-accounts
+- policy-analyzer
+reason: Auditing Google Cloud Platform IAM permissions to identify overly permissive
+  bindings, primitive role usage, service account key proliferation, and cross-project
+  access risks using gcloud CLI, Policy Analyzer, and IAM Recommender. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: auditing-kubernetes-cluster-rbac
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/auditing-gcp-iam-permissions
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- csp-bypass
+- content-security-policy
+- xss
+- script-injection
+- nonce-bypass
+- jsonp
+- policy-misconfiguration
+reason: Analyze Content-Security-Policy headers and bypass them to achieve cross-site
+  scripting by exploiting unsafe-inline/unsafe-eval, whitelisted JSONP endpoints,
+  base-uri and form-action gaps, and nonce/hash weaknesses, then exfiltrate data even
+  without script-src control. Use during web application security assessments or bug
+  bounty hunting when XSS is found but blocked by CSP, or when auditing CSP header
+  configuration for weaknesses. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-csrf-attack-simulation
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-content-security-policy-bypass
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

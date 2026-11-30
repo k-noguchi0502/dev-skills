@@ -1,0 +1,24 @@
+practices:
+- identity-governance
+- lifecycle-management
+- JML
+- access-provisioning
+- RBAC
+- IGA
+reason: Design identity governance and lifecycle (IGA) programs on platforms like
+  SailPoint, Saviynt, or Entra ID Governance, covering joiner-mover-leaver (JML) automation,
+  role mining, access requests, periodic recertification, and orphaned-account remediation
+  sourced from an HR feed. Use when automating cross-system JML provisioning, remediating
+  former-employee access, or building lifecycle processes for SOX, HIPAA, or GDPR
+  compliance. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-role-mining-for-rbac-optimization
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-identity-governance-lifecycle-process
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

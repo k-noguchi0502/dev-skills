@@ -1,0 +1,26 @@
+practices:
+- ioc
+- defanging
+- threat-sharing
+- stix
+- pipeline
+- indicator
+- automation
+- threat-intelligence
+reason: Build an automated pipeline that ingests raw IOCs (URLs, IPs, domains, emails),
+  normalizes and deduplicates them, then produces defanged renderings for safe human
+  reading alongside canonical STIX 2.1 bundles distributed via TAXII servers, MISP,
+  or email reports. Use when preparing indicators of compromise for safe analyst sharing
+  or automating threat intel distribution to TAXII/MISP feeds. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-ioc-enrichment-pipeline-with-opencti
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-ioc-defanging-and-sharing-pipeline
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

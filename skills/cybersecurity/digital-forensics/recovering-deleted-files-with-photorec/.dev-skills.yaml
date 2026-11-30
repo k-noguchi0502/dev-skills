@@ -1,0 +1,23 @@
+practices:
+- forensics
+- file-recovery
+- photorec
+- file-carving
+- data-recovery
+- evidence-recovery
+reason: Recovers deleted files from disk images and storage media using PhotoRec's
+  file signature-based carving engine, which works regardless of file system damage
+  or corruption. Use when recovering deleted or lost files from a forensic disk image,
+  damaged storage device, or corrupted file system during evidence recovery. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: triaging-windows-with-kape
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/recovering-deleted-files-with-photorec
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,26 @@
+practices:
+- red-team
+- command-and-control
+- sliver
+- adversary-emulation
+- implant
+- post-exploitation
+- pivoting
+- mtls
+reason: Stand up a Sliver C2 server and mTLS listeners, generate cross-platform implants
+  and beacons, and run post-exploitation, pivoting, and BOF/.NET tooling via the Armory
+  for adversary emulation. Use during authorized, rules-of-engagement-bound red-team
+  engagements that need a full open-source C2 lifecycle spanning server setup, implant
+  generation, and post-exploitation tradecraft. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-active-directory-bloodhound-analysis
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/operating-sliver-c2
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

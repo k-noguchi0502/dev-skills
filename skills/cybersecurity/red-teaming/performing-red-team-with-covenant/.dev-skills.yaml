@@ -1,0 +1,22 @@
+practices:
+- red-team
+- c2
+- covenant
+- adversary-simulation
+- penetration-testing
+reason: Conducts red team operations using the Covenant C2 framework for authorized
+  adversary simulation, covering listener setup, grunt deployment, task execution,
+  and lateral movement tracking. Use when standing up or operating a Covenant command-and-control
+  server for an authorized red team engagement. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: relaying-ntlm-for-adcs-esc8
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-red-team-with-covenant
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

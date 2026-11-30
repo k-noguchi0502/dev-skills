@@ -1,0 +1,27 @@
+practices:
+- browser-isolation
+- zero-trust
+- RBI
+- CDR
+- URL-categorization
+- content-disarming
+- secure-web-gateway
+reason: Deploys remote browser isolation (RBI) as a core component of a Zero Trust
+  architecture. Implements isolation policies with URL categorization and risk-based
+  routing, content disarming and reconstruction (CDR) for file sanitization, data
+  loss prevention controls within isolated sessions, and integration with Secure Web
+  Gateway and ZTNA platforms. Based on Cloudflare Browser Isolation, Menlo Security,
+  and Zscaler RBI approaches. Use when hardening web access against zero-day exploits,
+  phishing, credential theft, and browser-based data exfiltration. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-ddos-mitigation-with-cloudflare
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-browser-isolation-for-zero-trust
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

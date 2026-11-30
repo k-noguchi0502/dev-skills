@@ -1,0 +1,25 @@
+practices:
+- ids
+- nmap-detection
+- port-scanning
+- snort
+- suricata
+- reconnaissance
+- network-security
+- signature-detection
+- threshold-rules
+reason: Detect network reconnaissance and port scanning using Suricata and Snort IDS
+  signatures, threshold-based detection rules, and traffic anomaly analysis to identify
+  Nmap, Masscan, and custom scanning activity. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-port-scanning-with-fail2ban
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-network-scanning-with-ids-signatures
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

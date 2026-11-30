@@ -1,0 +1,14 @@
+practices:
+- gh skill
+reason: Maintainer-written workflow for gh skill, vendored from https://github.com/cli/cli
+  at aec38089147a.
+reason_ja: gh skill で Agent Skill を検索、確認、導入、更新する公式手順。
+relates_to:
+- name: skill-creator
+  because: Installing a skill is separate from writing one.
+source:
+  repository: https://github.com/cli/cli
+  revision: aec38089147ae38264668843fa6126022c56a0e4
+  path: skills/gh-skill
+  license: MIT
+  copyright: Copyright (c) 2019 GitHub Inc.

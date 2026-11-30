@@ -1,0 +1,26 @@
+practices:
+- ebpf
+- tetragon
+- cilium
+- runtime-security
+- observability
+- kernel-security
+- kubernetes-security
+reason: Implements eBPF-based security monitoring using Cilium Tetragon for real-time
+  process execution tracking, network connection observability, file access auditing,
+  and runtime enforcement. Covers TracingPolicy CRD authoring with kprobe/tracepoint
+  hooks, in-kernel filtering via matchArgs/matchBinaries selectors, JSON event export,
+  and integration with SIEM pipelines. Use when building kernel-level runtime security
+  observability for Linux hosts or Kubernetes clusters. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-endpoint-detection-with-wazuh
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-ebpf-security-monitoring
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

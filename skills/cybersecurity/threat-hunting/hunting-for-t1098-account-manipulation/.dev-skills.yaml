@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- t1098
+- account-manipulation
+- active-directory
+- persistence
+reason: Hunts for MITRE ATT&CK T1098 account manipulation - shadow admin creation,
+  SID history injection, group membership changes, and credential modifications -
+  by analyzing Windows Security Event Log IDs 4738, 4728, 4732, 4756, 4670, and 5136.
+  Use when investigating suspected privilege persistence in Active Directory, after
+  detecting anomalous group/credential changes, or during incident response to trace
+  account tampering. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-unusual-network-connections
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-t1098-account-manipulation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,22 @@
+practices:
+- zero-trust
+- microsegmentation
+- network-access
+- lateral-movement
+- network-security
+reason: Configures microsegmentation policies to enforce least-privilege workload-to-workload
+  access using tools such as VMware NSX, Illumio, and Calico, preventing lateral movement
+  in zero trust architectures. Use when designing or implementing network microsegmentation
+  as part of a zero trust architecture aligned with NIST SP 800-207. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: configuring-zscaler-private-access-for-ztna
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/configuring-microsegmentation-for-zero-trust
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

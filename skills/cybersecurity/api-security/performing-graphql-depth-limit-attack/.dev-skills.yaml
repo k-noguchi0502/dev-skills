@@ -1,0 +1,23 @@
+practices:
+- graphql
+- depth-limit
+- denial-of-service
+- nested-queries
+- api-security
+- query-complexity
+- resource-exhaustion
+- penetration-testing
+reason: Execute and test GraphQL depth limit attacks using deeply nested recursive
+  queries to identify denial-of-service vulnerabilities in GraphQL APIs. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-graphql-introspection-attack
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-graphql-depth-limit-attack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

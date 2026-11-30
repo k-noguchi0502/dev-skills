@@ -1,0 +1,24 @@
+practices:
+- endpoint
+- forensics
+- memory-analysis
+- disk-imaging
+- incident-investigation
+- Volatility
+reason: Performs digital forensics investigation on compromised endpoints including
+  memory acquisition, disk imaging, artifact analysis, and timeline reconstruction.
+  Use when investigating security incidents, collecting evidence for legal proceedings,
+  or analyzing endpoint compromise scope. Activates for requests involving endpoint
+  forensics, memory analysis, disk forensics, or incident investigation. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-endpoint-vulnerability-remediation
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-endpoint-forensics-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

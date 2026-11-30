@@ -1,0 +1,24 @@
+practices:
+- soc
+- alert-fatigue
+- tuning
+- risk-based-alerting
+- false-positive
+- siem
+- detection-engineering
+reason: Implements strategies to reduce SOC alert fatigue by tuning detection rules,
+  consolidating duplicate alerts, implementing risk-based alerting, and measuring
+  alert quality metrics to maintain analyst effectiveness and prevent critical alert
+  dismissal. Use when SOC teams face overwhelming alert volumes, high false positive
+  rates, or declining analyst performance. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-canary-tokens-for-network-intrusion
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-alert-fatigue-reduction
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

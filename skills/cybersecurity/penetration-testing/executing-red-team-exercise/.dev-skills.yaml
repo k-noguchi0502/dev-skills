@@ -1,0 +1,24 @@
+practices:
+- red-team
+- adversary-emulation
+- MITRE-ATT&CK
+- Cobalt-Strike
+- detection-assessment
+reason: Run a stealthy, MITRE ATT&CK-mapped adversary emulation against an organization's
+  people, processes, and technology, using C2 infrastructure (Cobalt Strike, Sliver,
+  Brute Ratel, Mythic) through the full attack lifecycle to test SOC detection and
+  response rather than just find vulnerabilities. Use when executing a full-scope
+  red team exercise, adversary simulation/emulation, or a regulatory exercise (TIBER-EU,
+  CBEST, AASE, iCAST) with executive authorization and a signed Rules of Engagement
+  already in place. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: exploiting-sql-injection-vulnerabilities
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/executing-red-team-exercise
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

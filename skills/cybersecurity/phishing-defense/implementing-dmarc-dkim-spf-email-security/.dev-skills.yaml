@@ -1,0 +1,26 @@
+practices:
+- phishing
+- email-security
+- social-engineering
+- dmarc
+- awareness
+- dkim
+- spf
+- dns
+reason: Configures SPF, DKIM, and DMARC DNS TXT records to authenticate outbound email,
+  prevent domain spoofing, and enforce a rejection/quarantine policy on unauthenticated
+  mail, including auditing a domain's current DNS state. Use when hardening a domain's
+  email security posture or defending against phishing and spoofing attacks. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-email-sandboxing-with-proofpoint
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-dmarc-dkim-spf-email-security
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

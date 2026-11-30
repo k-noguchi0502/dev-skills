@@ -1,0 +1,24 @@
+practices:
+- mobile-security
+- android
+- ios
+- certificate-pinning
+- frida
+- penetration-testing
+reason: Bypasses SSL/TLS certificate pinning implementations in Android and iOS applications
+  to enable traffic interception during authorized security assessments. Covers OkHttp,
+  TrustManager, NSURLSession, and third-party pinning library bypass techniques using
+  Frida, Objection, and custom scripts. Activates for requests involving certificate
+  pinning bypass, SSL pinning defeat, mobile TLS interception, or proxy-resistant
+  app testing. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: モバイルセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: reverse-engineering-ios-app-with-frida
+  because: Same Mobile security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-mobile-app-certificate-pinning-bypass
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

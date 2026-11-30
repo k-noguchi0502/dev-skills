@@ -1,0 +1,25 @@
+practices:
+- shadow-IT
+- SaaS-discovery
+- proxy-logs
+- DNS-analysis
+- netflow
+- cloud-security
+- pandas
+reason: Detect unauthorized SaaS and cloud service usage (shadow IT) by parsing proxy
+  access logs, DNS query logs, and firewall/netflow data with Python pandas to aggregate
+  traffic by domain, classify domains against known SaaS categories, and score risk
+  by data volume and user count. Use when auditing an organization for unsanctioned
+  cloud/SaaS usage or generating a shadow IT discovery report with remediation recommendations.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-suspicious-oauth-application-consent
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-shadow-it-cloud-usage
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

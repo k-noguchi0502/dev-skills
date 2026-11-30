@@ -1,0 +1,26 @@
+practices:
+- mobile-security
+- android
+- mobsf
+- static-analysis
+- owasp-mobile
+- penetration-testing
+reason: Performs automated static analysis of Android applications using Mobile Security
+  Framework (MobSF) to identify hardcoded secrets, insecure permissions, vulnerable
+  components, weak cryptography, and code-level security flaws without executing the
+  application. Use when assessing Android APK/AAB files for security vulnerabilities
+  before deployment, during penetration testing, or as part of CI/CD security gates.
+  Activates for requests involving Android static analysis, MobSF scanning, APK security
+  assessment, or mobile application code review. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: モバイルセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-dynamic-analysis-of-android-app
+  because: Same Mobile security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-android-app-static-analysis-with-mobsf
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- dragos
+- threat-detection
+- ot-monitoring
+- scada
+- threat-intelligence
+- ndr
+reason: Deploys and configures Dragos Platform sensors and detection analytics for
+  OT/ICS network monitoring, using industrial protocol parsers and threat-intel packs
+  to detect groups like VOLTZITE, CHERNOVITE, and KAMACITE. Use when standing up OT-specific
+  network detection and response or an OT SOC, or integrating OT monitoring into an
+  enterprise SIEM; not for IT-only or Claroty/Nozomi environments. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-ics-firewall-with-tofino
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-dragos-platform-for-ot-monitoring
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

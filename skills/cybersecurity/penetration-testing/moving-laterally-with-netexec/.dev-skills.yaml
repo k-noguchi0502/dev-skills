@@ -1,0 +1,26 @@
+practices:
+- netexec
+- lateral-movement
+- smb
+- password-spraying
+- credential-access
+- active-directory
+- winrm
+- post-exploitation
+reason: Use NetExec (nxc) to validate credentials, enumerate SMB shares/users/policy,
+  password-spray safely across lockout thresholds, execute commands, and dump SAM/LSA/NTDS
+  credentials across SMB, WinRM, LDAP, MSSQL, SSH, and other protocol modules. Use
+  during authorized internal penetration tests to find lateral-movement paths after
+  obtaining credentials or hashes, or to conduct controlled password spraying and
+  post-exploitation on in-scope hosts. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-active-directory-penetration-test
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/moving-laterally-with-netexec
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

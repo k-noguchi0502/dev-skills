@@ -1,0 +1,24 @@
+practices:
+- wireless-pentest
+- WiFi-security
+- WPA2
+- WPA3
+- evil-twin
+reason: Conducts authorized wireless network penetration tests to assess the security
+  of WiFi infrastructure by testing for weak encryption protocols, captive portal
+  bypasses, evil twin attacks, WPA2/WPA3 handshake capture, rogue access point detection,
+  and client-side attacks. The tester evaluates wireless authentication, network segmentation,
+  and the effectiveness of wireless intrusion detection systems. Activates for requests
+  involving wireless pentest, WiFi security assessment, WPA2/WPA3 testing, or rogue
+  access point detection. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: executing-active-directory-attack-simulation
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-wireless-network-penetration-test
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

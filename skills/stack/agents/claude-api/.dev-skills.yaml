@@ -1,0 +1,16 @@
+practices:
+- Claude API
+- Anthropic SDK
+reason: Maintainer-written workflow for Claude API, Anthropic SDK, vendored from https://github.com/anthropics/skills
+  at e4bb5d960d87 so the agent follows the current tool instead of older training
+  data.
+reason_ja: Claude API と公式 SDK で LLM 機能を実装する手順。上流の説明は、他社の LLM を作業中ならこのスキルを使わないと書いている。
+relates_to:
+- name: api-contract
+  because: Model calls are an external API with versions, errors, and cost.
+source:
+  repository: https://github.com/anthropics/skills
+  revision: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+  path: skills/claude-api
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic, PBC

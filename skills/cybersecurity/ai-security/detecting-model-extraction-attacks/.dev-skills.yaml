@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- model-extraction
+- membership-inference
+- model-inversion
+- inference-api
+- mitre-atlas
+- query-monitoring
+- mlsecops
+reason: Detect MITRE ATLAS AML.T0024 attacks (model stealing, inversion, membership
+  inference) performed via inference-API abuse, by monitoring per-principal query
+  volume/distribution, rate-limiting and perturbing outputs, and red-teaming your
+  model's extractability. Use for a public or partner inference API needing cloning/inversion/membership-inference
+  detection, or a pre-deployment red-team exercise to measure extraction risk. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-llm-guardrails-for-security
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-model-extraction-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

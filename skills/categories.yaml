@@ -1,0 +1,368 @@
+# Skill folders live at <category>/<subcategory>/<skill-name>/SKILL.md.
+# The folder path is the skill:// URI prefix, so the category is part of the skill's identity.
+
+security:
+  label: Security
+  label_ja: セキュリティ
+  description: Defensive work on trust boundaries, identity, secrets, the supply chain, and security operations.
+  subcategories:
+    appsec:
+      label: Application security
+      label_ja: アプリケーションセキュリティ
+      description: Untrusted input, injection, cross-site attacks, and server-side requests.
+    identity:
+      label: Identity and access
+      label_ja: 認証・認可
+      description: Who the caller is, what they may do, and how that state is kept.
+    secrets-crypto:
+      label: Secrets and cryptography
+      label_ja: 秘密情報・暗号
+      description: Credentials, keys, and the cryptographic primitives that protect data.
+    supply-chain:
+      label: Supply chain
+      label_ja: サプライチェーン
+      description: Code and build steps that come from outside the repository.
+    secops:
+      label: Security operations
+      label_ja: セキュリティ運用
+      description: Threat modeling, vulnerability triage, and security-relevant records.
+
+web:
+  label: Web
+  label_ja: WEB
+  description: Browser interfaces, HTTP behavior, and web APIs.
+  subcategories:
+    frontend:
+      label: Frontend
+      label_ja: フロントエンド
+      description: Components, forms, client state, page speed, and search metadata.
+    inclusive:
+      label: Accessibility and localization
+      label_ja: アクセシビリティ・国際化
+      description: Interfaces that work for people with different abilities, languages, and locales.
+    http:
+      label: HTTP and APIs
+      label_ja: HTTP・API
+      description: Contracts, caching, cross-origin rules, headers, limits, and callbacks over HTTP.
+
+languages:
+  label: Languages
+  label_ja: 言語
+  description: Language-specific habits that keep a change in line with the codebase.
+  subcategories:
+    application:
+      label: Application languages
+      label_ja: アプリケーション言語
+      description: Python, TypeScript, and JVM languages.
+    systems:
+      label: Systems languages
+      label_ja: システム言語
+      description: Go and Rust.
+    scripting:
+      label: Scripting
+      label_ja: スクリプト
+      description: Shell scripts that run in terminals and pipelines.
+
+data:
+  label: Data
+  label_ja: データ
+  description: Stored data, its shape, its speed, and the people it describes.
+  subcategories:
+    database:
+      label: Databases
+      label_ja: データベース
+      description: Schema changes, queries, and indexes.
+    caching:
+      label: Caching
+      label_ja: キャッシュ
+      description: Application caches and their invalidation.
+    privacy:
+      label: Privacy
+      label_ja: プライバシー
+      description: Personal data collection, retention, and deletion.
+
+quality:
+  label: Quality
+  label_ja: 品質
+  description: Proof that a change works and the means to find out why it does not.
+  subcategories:
+    testing:
+      label: Testing
+      label_ja: テスト
+      description: Unit, integration, and end-to-end tests, and flaky tests.
+    debugging:
+      label: Debugging and performance
+      label_ja: デバッグ・性能
+      description: Root causes and measured speedups.
+    ci:
+      label: Continuous integration
+      label_ja: CI
+      description: Failed checks and pipeline signals.
+
+collaboration:
+  label: Collaboration
+  label_ja: 共同作業
+  description: How changes move between people.
+  subcategories:
+    git:
+      label: Git
+      label_ja: Git
+      description: Commits, branches, and merges.
+    review:
+      label: Review
+      label_ja: レビュー
+      description: Pull requests and code review.
+    community:
+      label: Community
+      label_ja: コミュニティ
+      description: Contributions to projects you do not own.
+
+delivery:
+  label: Delivery
+  label_ja: デリバリー
+  description: Getting a change to production and back out of it.
+  subcategories:
+    release:
+      label: Release
+      label_ja: リリース
+      description: Versions, flags, and rollbacks.
+    infrastructure:
+      label: Infrastructure
+      label_ja: インフラ
+      description: Container images, infrastructure code, and cluster workloads.
+    terraform:
+      label: Terraform
+      label_ja: Terraform
+      description: HashiCorp skills for Terraform configuration, modules, tests, stacks, policy, and providers.
+    hosting:
+      label: Hosting
+      label_ja: ホスティング
+      description: Deploy and operate applications on AWS, Railway, and Vercel.
+
+architecture:
+  label: Architecture
+  label_ja: 設計
+  description: Structure that later changes have to live with.
+  subcategories:
+    decisions:
+      label: Decisions
+      label_ja: 設計判断
+      description: Recorded choices that are expensive to reverse.
+    code:
+      label: Code structure
+      label_ja: コード構造
+      description: Errors, refactoring, and concurrency.
+
+operations:
+  label: Operations
+  label_ja: 運用
+  description: Running software after it ships.
+  subcategories:
+    monitoring:
+      label: Monitoring
+      label_ja: 監視
+      description: Signals, objectives, and alerts.
+    incident:
+      label: Incidents
+      label_ja: インシデント
+      description: Responding to and learning from outages.
+
+documentation:
+  label: Documentation
+  label_ja: ドキュメント
+  description: Text that lets a reader finish a task without the author.
+  subcategories:
+    writing:
+      label: Writing
+      label_ja: 執筆
+      description: Guides, changelogs, and API reference.
+
+stack:
+  label: Tool stacks
+  label_ja: 技術スタック
+  description: Skills for one language toolchain, framework, or library, used together with the general skill each one links to.
+  subcategories:
+    typescript:
+      label: TypeScript
+      label_ja: TypeScript
+      description: Project setup, strict mode, build references, upgrades, published types, and bug reports, from the TypeScript team.
+    react:
+      label: React
+      label_ja: React
+      description: React 19 components and accessible primitives from React Aria.
+    styling:
+      label: Styling
+      label_ja: スタイリング
+      description: Utility-first CSS with Tailwind CSS v4.
+    server:
+      label: Server frameworks
+      label_ja: サーバーフレームワーク
+      description: Hono and Elysia services on TypeScript.
+    elixir:
+      label: Elixir
+      label_ja: Elixir
+      description: Phoenix and LiveView applications.
+    orm:
+      label: ORM
+      label_ja: ORM
+      description: Drizzle ORM and Prisma ORM schemas, queries, and migrations.
+    auth:
+      label: Auth libraries
+      label_ja: 認証ライブラリ
+      description: Better Auth and Keycloak, the two login systems this catalog covers.
+    next:
+      label: Next.js
+      label_ja: Next.js
+      description: Next.js development loop, Cache Components, prefetching, and bundle size, from the Next.js repository.
+    svelte:
+      label: Svelte
+      label_ja: Svelte
+      description: Svelte 5 code writing and core practices from the Svelte team.
+    backend:
+      label: Backend platforms
+      label_ja: バックエンド基盤
+      description: Hosted backend platforms, starting with Supabase.
+    agents:
+      label: Agent tooling
+      label_ja: エージェント開発
+      description: Building MCP servers and calling the Claude API.
+
+
+cybersecurity:
+  label: Cybersecurity operations
+  label_ja: サイバーセキュリティ運用
+  description: >-
+    Operational red-team and blue-team workflows vendored from the community Anthropic-Cybersecurity-Skills knowledge base, grouped by security subdomain. Attacker-side skills are for authorized testing only.
+  subcategories:
+    ai-security:
+      label: AI security
+      label_ja: AI セキュリティ
+      description: AI security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    api-security:
+      label: API security
+      label_ja: API セキュリティ
+      description: API security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    application-security:
+      label: Application security
+      label_ja: アプリケーションセキュリティ
+      description: Application security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    blockchain-security:
+      label: Blockchain security
+      label_ja: ブロックチェーンセキュリティ
+      description: Blockchain security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    cloud-security:
+      label: Cloud security
+      label_ja: クラウドセキュリティ
+      description: Cloud security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    compliance-governance:
+      label: Compliance and governance
+      label_ja: コンプライアンス・ガバナンス
+      description: Compliance and governance skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    container-security:
+      label: Container security
+      label_ja: コンテナセキュリティ
+      description: Container security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    cryptography:
+      label: Cryptography
+      label_ja: 暗号
+      description: Cryptography skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    data-protection:
+      label: Data protection
+      label_ja: データ保護
+      description: Data protection skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    deception-technology:
+      label: Deception technology
+      label_ja: デセプション技術
+      description: Deception technology skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    devsecops:
+      label: DevSecOps
+      label_ja: DevSecOps
+      description: DevSecOps skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    digital-forensics:
+      label: Digital forensics
+      label_ja: デジタルフォレンジック
+      description: Digital forensics skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    endpoint-security:
+      label: Endpoint security
+      label_ja: エンドポイントセキュリティ
+      description: Endpoint security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    hardware-firmware-security:
+      label: Hardware and firmware security
+      label_ja: ハードウェア・ファームウェアセキュリティ
+      description: Hardware and firmware security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    identity-access-management:
+      label: Identity and access management
+      label_ja: ID・アクセス管理
+      description: Identity and access management skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    incident-response:
+      label: Incident response
+      label_ja: インシデント対応
+      description: Incident response skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    malware-analysis:
+      label: Malware analysis
+      label_ja: マルウェア解析
+      description: Malware analysis skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    mobile-security:
+      label: Mobile security
+      label_ja: モバイルセキュリティ
+      description: Mobile security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    network-security:
+      label: Network security
+      label_ja: ネットワークセキュリティ
+      description: Network security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    ot-ics-security:
+      label: OT/ICS security
+      label_ja: OT/ICS セキュリティ
+      description: OT/ICS security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    penetration-testing:
+      label: Penetration testing
+      label_ja: ペネトレーションテスト
+      description: Penetration testing skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    phishing-defense:
+      label: Phishing and social-engineering defense
+      label_ja: フィッシング・ソーシャルエンジニアリング防御
+      description: Phishing and social-engineering defense skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    purple-team:
+      label: Purple team
+      label_ja: パープルチーム
+      description: Purple team skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    ransomware-defense:
+      label: Ransomware defense
+      label_ja: ランサムウェア対策
+      description: Ransomware defense skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    red-teaming:
+      label: Red teaming
+      label_ja: レッドチーム
+      description: Red teaming skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    soc-operations:
+      label: SOC operations
+      label_ja: SOC 運用
+      description: SOC operations skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    supply-chain-security:
+      label: Supply chain security
+      label_ja: サプライチェーンセキュリティ
+      description: Supply chain security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    threat-hunting:
+      label: Threat hunting
+      label_ja: 脅威ハンティング
+      description: Threat hunting skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    threat-intelligence:
+      label: Threat intelligence
+      label_ja: 脅威インテリジェンス
+      description: Threat intelligence skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    vulnerability-management:
+      label: Vulnerability management
+      label_ja: 脆弱性管理
+      description: Vulnerability management skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    web-application-security:
+      label: Web application security
+      label_ja: Web アプリセキュリティ
+      description: Web application security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    wireless-security:
+      label: Wireless security
+      label_ja: 無線セキュリティ
+      description: Wireless security skills from the Anthropic-Cybersecurity-Skills knowledge base.
+    zero-trust-architecture:
+      label: Zero trust architecture
+      label_ja: ゼロトラスト
+      description: Zero trust architecture skills from the Anthropic-Cybersecurity-Skills knowledge base.

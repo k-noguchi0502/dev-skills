@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- llm-red-teaming
+- pyrit
+- multi-turn-attacks
+- crescendo
+- jailbreak
+- prompt-injection
+- mitre-atlas
+reason: Build automated multi-turn adversarial attacks against conversational LLM
+  targets using Microsoft PyRIT's RedTeamingOrchestrator, CrescendoOrchestrator (gradual
+  escalation), and TreeOfAttacksWithPruningOrchestrator (adaptive branching), with
+  scorer feedback loops and persisted conversation memory. Use when single-shot LLM
+  scanning is insufficient and you need multi-turn, scorer-driven AI red-team campaigns
+  against a chatbot or agent. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: red-teaming-llms-with-garak
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/orchestrating-llm-attacks-with-pyrit
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

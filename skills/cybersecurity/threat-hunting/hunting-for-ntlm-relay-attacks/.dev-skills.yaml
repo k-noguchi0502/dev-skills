@@ -1,0 +1,27 @@
+practices:
+- NTLM-relay
+- Windows-events
+- Event-4624
+- NTLMSSP
+- Responder
+- SMB-signing
+- credential-access
+- T1557.001
+- Active-Directory
+reason: Detects NTLM relay attacks (MITRE T1557.001) by analyzing Windows Event ID
+  4624 logon type 3 with NTLMSSP authentication, flagging IP-to-hostname mismatches,
+  Responder/LLMNR poisoning signatures, SMB signing status, and anomalous cross-domain
+  authentication patterns. Use when investigating credential-relay activity in Active
+  Directory or building detections for NTLM relay and coercion-based attacks. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-persistence-mechanisms-in-windows
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-ntlm-relay-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

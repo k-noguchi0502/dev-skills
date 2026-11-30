@@ -1,0 +1,25 @@
+practices:
+- threat-hunting
+- credential-dumping
+- lsass
+- mitre-t1003
+- edr
+- mimikatz
+- ntds
+- sam-database
+reason: Detect OS credential dumping (MITRE T1003) targeting LSASS memory, the SAM
+  database, NTDS.dit, and cached credentials by correlating EDR telemetry, Sysmon
+  process-access events, and Windows security event logs. Use when hunting for Mimikatz-style
+  credential theft, triaging an EDR alert on LSASS access, or scoping an incident
+  after suspected credential dumping. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-t1055-process-injection-with-sysmon
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-t1003-credential-dumping-with-edr
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

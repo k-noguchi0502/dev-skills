@@ -1,0 +1,18 @@
+practices: [hono/jsx, jsxRenderer, server rendering]
+reason: >-
+  hono/jsx renders HTML on the server and hydrates only the parts that need
+  state, without React. The maintainers' skill keeps that split and the Vite
+  setup that goes with it.
+reason_ja: >-
+  hono/jsx は React を使わずにサーバで HTML を描画し、状態が要る部分だけをクライアントで動かす。メンテナーのスキルはその分け方と、組み合わせる Vite の構成を守る。
+relates_to:
+  - name: hono
+    because: Routes, middleware, and c.html come from the core Hono skill.
+  - name: frontend-ui
+    because: Pages and forms built with hono/jsx still follow the interface rules.
+source:
+  repository: https://github.com/honojs/skills
+  revision: e54ce51f6effaeb574ebd2629e89e086e14a2db3
+  path: skills/hono-jsx
+  license: MIT
+  copyright: Copyright (c) 2026 Yusuke Wada

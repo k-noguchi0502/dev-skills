@@ -1,0 +1,25 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- network-assessment
+reason: This skill covers conducting comprehensive security assessments of Operational
+  Technology (OT) networks including SCADA systems, DCS architectures, and industrial
+  control system communication paths. It addresses the Purdue Reference Model layers,
+  identifies IT/OT convergence risks, evaluates firewall rules between zones, and
+  maps industrial protocol traffic (Modbus, DNP3, OPC UA, EtherNet/IP) to detect misconfigurations,
+  unauthorized connections, and attack surfaces in critical infrastructure. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ot-vulnerability-assessment-with-claroty
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-ot-network-security-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

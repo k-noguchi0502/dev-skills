@@ -1,0 +1,26 @@
+practices:
+- devsecops
+- trivy
+- container-security
+- vulnerability-scanning
+- iac-security
+- sbom
+- ci-cd
+- misconfiguration
+reason: Scans container images, Infrastructure-as-Code (Terraform, CloudFormation,
+  Kubernetes manifests, Dockerfile, Helm), filesystems, git repos, and SBOMs with
+  Trivy's vuln, misconfig, secret, and license scanners. Use when building a CI/CD
+  security gate that scans images before push, IaC before apply, or SBOMs for supply-chain
+  weaknesses, and fails the build on policy violations. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: securing-github-actions-workflows
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/scanning-iac-and-images-with-trivy
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

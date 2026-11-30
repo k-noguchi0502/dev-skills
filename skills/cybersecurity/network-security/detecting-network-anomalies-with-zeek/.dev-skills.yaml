@@ -1,0 +1,23 @@
+practices:
+- network-security
+- zeek
+- network-monitoring
+- anomaly-detection
+- threat-hunting
+reason: Deploy and configure Zeek (formerly Bro) to passively analyze network traffic,
+  generate structured connection/DNS/HTTP/SSL/file logs, detect anomalous behavior,
+  and write custom scripts for organization-specific threats. Use for passive monitoring
+  at network choke points, feeding SIEM/threat hunting with protocol metadata, or
+  retrospective log analysis during incident response; not a substitute for inline
+  IDS/IPS or host agents. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-network-scanning-with-ids-signatures
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-network-anomalies-with-zeek
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

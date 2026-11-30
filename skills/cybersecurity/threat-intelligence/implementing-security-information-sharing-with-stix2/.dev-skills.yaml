@@ -1,0 +1,21 @@
+practices:
+- stix
+- taxii
+- threat-sharing
+- intelligence-exchange
+reason: Create, validate, and share STIX 2.1 threat intelligence objects (indicators,
+  malware, campaigns, relationships, bundles) using the stix2 Python library, and
+  publish them over TAXII 2.1. Use when building or exchanging structured threat intelligence,
+  modeling relationships between threat objects, or publishing/consuming a TAXII 2.1
+  feed. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-stix-taxii-feed-integration
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-security-information-sharing-with-stix2
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,23 @@
+practices:
+- ransomware
+- recovery
+- incident-response
+- backup
+- defense
+reason: 'Executes structured ransomware incident recovery following NIST/CISA frameworks:
+  environment isolation, forensic evidence preservation, clean infrastructure rebuild,
+  prioritized restoration from verified backups, credential reset, and Active Directory/database
+  recovery in dependency order. Use when recovering from a ransomware attack, performing
+  post-encryption restoration, or executing disaster recovery after ransomware encryption.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: ランサムウェア対策の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-ransomware-payment-wallets
+  because: Same Ransomware defense subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/recovering-from-ransomware-attack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

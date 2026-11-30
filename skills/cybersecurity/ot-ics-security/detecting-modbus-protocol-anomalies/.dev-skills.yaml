@@ -1,0 +1,25 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- modbus
+- protocol-anomaly
+reason: Detect anomalies in Modbus/TCP and Modbus RTU industrial traffic via function
+  code monitoring, register range validation, timing analysis, and deep packet inspection,
+  using Zeek's Modbus analyzer, Suricata IDS with OT rules, and Python Markov chain
+  models of normal transaction sequences. Use for deploying Modbus IDS in OT environments,
+  baselining polling patterns, investigating suspicious Modbus traffic, or building
+  function code allowlists. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-stuxnet-style-attacks
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-modbus-protocol-anomalies
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

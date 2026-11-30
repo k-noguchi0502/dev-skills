@@ -1,0 +1,25 @@
+practices:
+- incident-response
+- ransomware
+- disaster-recovery
+- backup
+- rto
+- rpo
+- resilience
+reason: Tests and validates ransomware recovery procedures - backup restore operations
+  (e.g. with Restic), RTO/RPO target verification, recovery sequencing, and clean-restore
+  validation - to confirm organizational resilience against destructive ransomware
+  attacks. Use when validating that recovery plans work under realistic conditions,
+  measuring RTO/RPO against business requirements, or testing restore integrity after
+  simulated encryption. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: triaging-security-incident
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-ransomware-recovery-procedures
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

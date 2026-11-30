@@ -1,0 +1,23 @@
+practices:
+- forensics
+- windows-registry
+- artifact-analysis
+- regripper
+- registry-explorer
+- evidence-collection
+reason: Extract and analyze Windows Registry hives with tools like RegRipper and Registry
+  Explorer to uncover user activity, installed software, autostart/persistence entries,
+  and evidence of system compromise. Use when investigating registry-based persistence,
+  reconstructing user or system activity, or performing DFIR triage on a Windows image.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-windows-shellbag-artifacts
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-windows-registry-for-artifacts
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- forensics
+- steganography
+- steganalysis
+- hidden-data
+- covert-channels
+- image-analysis
+reason: Detects and extracts hidden data embedded in images, audio, and other media
+  files using steganalysis tools such as StegDetect, zsteg, stegsolve, binwalk, steghide,
+  and OpenStego to uncover covert communication channels. Use when investigating suspected
+  data hiding or exfiltration via media files, espionage/insider-threat cases, or
+  anomalies in media file properties found during standard file analysis. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-timeline-reconstruction-with-plaso
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-steganography-detection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- digital-forensics
+- plaso
+- log2timeline
+- super-timeline
+- timesketch
+- dfir
+- timeline-analysis
+- incident-response
+reason: Generate forensic super-timelines with Plaso's log2timeline.py, pinfo.py,
+  psort.py, and psteal.py CLI tools (fusing file-system MACB, registry, EVTX, browser
+  history, prefetch, LNK, and more), then triage and filter the results in Timesketch.
+  Use when reconstructing the full sequence of events on a compromised or forensically
+  imaged host during a DFIR investigation. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: extracting-browser-history-artifacts
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-super-timelines-with-plaso
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

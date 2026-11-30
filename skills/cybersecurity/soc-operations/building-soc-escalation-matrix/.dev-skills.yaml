@@ -1,0 +1,24 @@
+practices:
+- soc
+- escalation
+- incident-management
+- severity
+- sla
+- triage
+- tiered-soc
+reason: Build a structured SOC escalation matrix defining severity tiers, response
+  SLAs, tiered escalation paths, and notification procedures for security incidents,
+  using context-driven criteria that combine business risk, asset criticality, and
+  data sensitivity. Use when designing or revising how a SOC triages and escalates
+  incidents across analyst tiers. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-soc-metrics-and-kpi-tracking
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-soc-escalation-matrix
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

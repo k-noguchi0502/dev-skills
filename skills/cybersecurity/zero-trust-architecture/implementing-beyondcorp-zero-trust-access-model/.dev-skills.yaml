@@ -1,0 +1,25 @@
+practices:
+- beyondcorp
+- zero-trust
+- google-cloud
+- iap
+- identity-aware-proxy
+- ztna
+- access-context-manager
+reason: Implement Google's BeyondCorp zero trust access model using Cloud IAP, Access
+  Context Manager, Endpoint Verification, Chrome Enterprise Premium, and BeyondCorp
+  Enterprise Connectors to enforce identity- and device-aware access for VPN-less
+  application access. Use for replacing VPN, enforcing device posture checks, or securing
+  remote/hybrid access to GCP-hosted or on-prem apps; not for raw network-level protocols.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-cisa-zero-trust-maturity-model
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-beyondcorp-zero-trust-access-model
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

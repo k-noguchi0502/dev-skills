@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- data-exfiltration
+- dlp
+- network-analysis
+- proactive-detection
+reason: Hunt for data exfiltration by analyzing Zeek and Suricata network telemetry
+  for unusual data flows, DNS tunneling via large/frequent TXT queries, uploads to
+  personal cloud storage, and encrypted-channel abuse, correlated against threat intel
+  on destination domains. Use when hunting for data theft in a compromised environment,
+  investigating unusual outbound data volumes, or determining what data was stolen
+  during incident response. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-data-staging-before-exfiltration
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-data-exfiltration-indicators
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

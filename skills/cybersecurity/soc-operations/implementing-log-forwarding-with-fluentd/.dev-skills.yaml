@@ -1,0 +1,25 @@
+practices:
+- fluentd
+- fluent-bit
+- log-aggregation
+- log-forwarding
+- siem
+- centralized-logging
+- observability
+reason: Configures Fluent Bit as an endpoint log forwarder and Fluentd as the central
+  aggregator for centralized log collection, routing, filtering, and enrichment, covering
+  input plugins for syslog/file-tailing/application logs and output routing to Elasticsearch,
+  S3, and Splunk. Use when setting up centralized log aggregation across distributed
+  infrastructure or generating Fluent Bit/Fluentd configuration files for a new log
+  pipeline. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-log-integrity-with-blockchain
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-log-forwarding-with-fluentd
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

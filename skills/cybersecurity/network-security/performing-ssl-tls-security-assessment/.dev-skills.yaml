@@ -1,0 +1,25 @@
+practices:
+- network-security
+- ssl
+- tls
+- sslyze
+- certificate
+- cipher-suites
+- vulnerability-assessment
+reason: Assess SSL/TLS server configurations using the sslyze Python scanning library
+  to evaluate supported protocol versions, cipher suite strength, certificate chain
+  validation, HSTS enforcement, OCSP stapling, and known vulnerabilities such as Heartbleed
+  and ROBOT. Use when conducting a security assessment of a server's TLS configuration
+  or verifying remediation of cipher/certificate weaknesses. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-vlan-hopping-attack
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-ssl-tls-security-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

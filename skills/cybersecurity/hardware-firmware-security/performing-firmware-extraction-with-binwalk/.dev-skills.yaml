@@ -1,0 +1,26 @@
+practices:
+- firmware
+- binwalk
+- extraction
+- entropy
+- IoT-security
+- reverse-engineering
+reason: Performs firmware image extraction and analysis using binwalk to identify
+  embedded filesystems, compressed archives, bootloaders, kernel images, and cryptographic
+  material. Covers entropy analysis for detecting encrypted or compressed regions,
+  recursive extraction of nested archives, SquashFS/CramFS/JFFS2 filesystem mounting,
+  and string analysis for credential and configuration discovery. Activates for requests
+  involving firmware reverse engineering, IoT device analysis, embedded system security
+  assessment, or router/camera firmware extraction. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: ハードウェア・ファームウェアセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: validating-tpm-measured-boot-attestation
+  because: Same Hardware and firmware security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-firmware-extraction-with-binwalk
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

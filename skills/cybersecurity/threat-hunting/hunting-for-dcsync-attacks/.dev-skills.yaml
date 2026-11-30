@@ -1,0 +1,26 @@
+practices:
+- threat-hunting
+- dcsync
+- active-directory
+- credential-access
+- t1003.006
+- mimikatz
+- windows
+- dfir
+reason: Detect DCSync attacks (MITRE ATT&CK T1003.006) by analyzing Windows Event
+  ID 4662 (AccessMask 0x100) for DS-Replication-Get-Changes and DS-Replication-Get-Changes-All
+  requests issued by non-domain-controller accounts. Use when hunting for DCSync credential
+  theft, after detecting Mimikatz-class tooling, or during incident response and purple-team
+  exercises involving Active Directory replication abuse. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-defense-evasion-via-timestomping
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-dcsync-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

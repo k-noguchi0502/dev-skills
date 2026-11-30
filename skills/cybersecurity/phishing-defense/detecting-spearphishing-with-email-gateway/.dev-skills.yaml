@@ -1,0 +1,26 @@
+practices:
+- phishing
+- email-security
+- social-engineering
+- dmarc
+- awareness
+- spearphishing
+- email-gateway
+reason: Detect and block spearphishing emails that use personalized, researched content
+  to evade generic spam filters, by configuring email security gateway (SEG) impersonation
+  protection, URL rewriting, attachment sandboxing, and custom detection rules in
+  Microsoft Defender for Office 365, Proofpoint, Mimecast, or Barracuda. Use when
+  hardening a mail gateway against targeted phishing or investigating a suspected
+  spearphishing campaign. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-anti-phishing-training-program
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-spearphishing-with-email-gateway
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

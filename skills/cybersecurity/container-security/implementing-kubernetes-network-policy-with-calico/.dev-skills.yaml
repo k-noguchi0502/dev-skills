@@ -1,0 +1,27 @@
+practices:
+- calico
+- kubernetes
+- network-policy
+- network-segmentation
+- zero-trust
+- cni
+reason: 'Installs Calico as the cluster CNI and writes standard Kubernetes NetworkPolicy
+  under it, covering default-deny baselines, policy ordering and precedence, service-account-based
+  selectors, and verifying that policy is genuinely being enforced. Use when adopting
+  Calico as the enforcement CNI, establishing a default-deny baseline, or debugging
+  why a NetworkPolicy is not taking effect under Calico. Keywords: Calico CNI, NetworkPolicy,
+  default deny, policy order, Felix, service account selector. Do not use for Calico-only
+  CRDs such as GlobalNetworkPolicy or DNS egress - use implementing-container-network-policies-with-calico;
+  for CNI-agnostic policy use implementing-network-policies-for-kubernetes. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-kubernetes-pod-security-standards
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-kubernetes-network-policy-with-calico
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

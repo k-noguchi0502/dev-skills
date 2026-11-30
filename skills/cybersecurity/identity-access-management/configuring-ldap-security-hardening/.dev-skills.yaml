@@ -1,0 +1,23 @@
+practices:
+- iam
+- identity
+- access-control
+- ldap
+- directory-services
+- hardening
+reason: Hardens LDAP directory services against credential harvesting, LDAP injection,
+  anonymous binding, and channel-binding bypass by enforcing LDAPS, channel binding,
+  and LDAP signing. Use when securing an LDAP or Active Directory environment against
+  these attack classes or auditing directory service configurations for these vulnerabilities.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: configuring-multi-factor-authentication-with-duo
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/configuring-ldap-security-hardening
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- aws
+- scoutsuite
+- cloud-security
+- enumeration
+- misconfiguration
+- security-audit
+- cspm
+- nccgroup
+reason: Run the agentless, open-source ScoutSuite tool (via pip install and the `scout`
+  CLI) against an AWS account to enumerate resources across services, identify misconfigurations,
+  and generate an interactive HTML security report. Use when assessing an AWS account's
+  overall security posture with read-only IAM credentials, such as during a cloud
+  security audit or compliance review. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-aws-privilege-escalation-assessment
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-aws-account-enumeration-with-scout-suite
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- endpoint
+- encryption
+- BitLocker
+- TPM
+- data-protection
+- windows-security
+reason: Implements full disk encryption using Microsoft BitLocker on Windows endpoints
+  to protect data at rest from unauthorized access in case of device loss or theft.
+  Use when deploying encryption for compliance requirements, securing mobile workstations,
+  or implementing data protection controls across the enterprise. Activates for requests
+  involving BitLocker encryption, disk encryption, TPM configuration, or data-at-rest
+  protection. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-endpoint-dlp-controls
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-disk-encryption-with-bitlocker
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

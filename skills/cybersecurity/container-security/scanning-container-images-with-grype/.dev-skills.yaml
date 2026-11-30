@@ -1,0 +1,26 @@
+practices:
+- grype
+- vulnerability-scanning
+- container-security
+- sbom
+- anchore
+- supply-chain
+reason: 'Scans container images, filesystems, and SBOMs for known CVEs with Anchore
+  Grype, matching Syft-generated SBOM packages against NVD, GitHub Advisories, and
+  OS-specific feeds with configurable severity thresholds and failure gates. Use when
+  Grype or Syft is the chosen toolchain, when scanning an existing SBOM rather than
+  an image, or when gating a build on severity. Keywords: Grype, Syft, SBOM, NVD,
+  GitHub Advisory, --fail-on, severity threshold. Do not use when the toolchain is
+  Trivy - use scanning-docker-images-with-trivy. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: scanning-docker-images-with-trivy
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/scanning-container-images-with-grype
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

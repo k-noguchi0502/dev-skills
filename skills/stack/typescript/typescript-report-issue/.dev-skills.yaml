@@ -1,0 +1,18 @@
+practices: [minimal reproduction, issue template]
+reason: >-
+  The TypeScript team receives agent-written bug reports and asks for this
+  shorter template: the user's goal, a dependency-free repro, and expected
+  versus actual behavior, without speculative root-cause analysis.
+reason_ja: >-
+  TypeScript チームはエージェントが書いたバグ報告を受け取っており、短いこの書式を求めている。ユーザーの目的、依存のない再現、期待と実際の挙動だけを書き、推測の原因分析は入れない。
+relates_to:
+  - name: systematic-debug
+    because: Reduce the failure to a minimal reproduction before reporting it upstream.
+  - name: open-source-contribution
+    because: Filing on another project's tracker follows its contribution rules.
+source:
+  repository: https://github.com/microsoft/typescript-skills
+  revision: 23092049dbed25b1db0905b9ee4762ac7877e652
+  path: plugins/typescript/skills/typescript-report-issue
+  license: MIT
+  copyright: Copyright (c) Microsoft Corporation.

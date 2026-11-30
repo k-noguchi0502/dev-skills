@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- lateral-movement
+- wmi
+- sysmon
+- mitre-attack
+- process-creation
+reason: Detects WMI-based lateral movement (e.g. wmic process call create, Win32_Process.Create())
+  by analyzing Windows Event ID 4688 and Sysmon Event ID 1 for WmiPrvSE.exe spawning
+  suspicious child processes like cmd.exe or powershell.exe, plus WMI-Activity/Operational
+  events 5857/5860/5861 for subscription-based persistence. Use when hunting for remote
+  code execution via WMI or investigating lateral movement across Windows hosts. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-living-off-the-cloud-techniques
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-lateral-movement-via-wmi
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,16 @@
+practices:
+- Supabase
+- Row Level Security
+reason: Maintainer-written workflow for Supabase, Row Level Security, vendored from
+  https://github.com/supabase/agent-skills at c9be0e931b79 so the agent follows the
+  current tool instead of older training data.
+reason_ja: Supabase の DB、Auth、Storage、Realtime、Edge Functions、マイグレーションの公式手順。
+relates_to:
+- name: authentication
+  because: Supabase Auth still has to meet the session and failure rules.
+source:
+  repository: https://github.com/supabase/agent-skills
+  revision: c9be0e931b7930f7d02126d04774d904c381e7d7
+  path: skills/supabase
+  license: MIT
+  copyright: Copyright (c) 2026 Supabase

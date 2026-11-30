@@ -1,0 +1,26 @@
+practices:
+- red-team
+- c2-infrastructure
+- redirector
+- nginx
+- apache-mod-rewrite
+- malleable-c2
+- opsec
+- traffic-filtering
+reason: Build dumb-pipe and traffic-filtering C2 redirectors with nginx (proxy_pass)
+  and Apache (mod_rewrite), deriving filter rules from a Malleable C2 profile, layering
+  Let's Encrypt TLS, and applying OPSEC controls like domain fronting and UA/geo filtering.
+  Use when standing up red-team C2 that must survive blue-team triage or ensuring
+  only profile-matching implant traffic reaches the hidden team server. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-red-team-c2-infrastructure-with-havoc
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-c2-redirector-infrastructure
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

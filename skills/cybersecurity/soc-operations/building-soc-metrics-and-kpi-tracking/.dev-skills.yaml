@@ -1,0 +1,25 @@
+practices:
+- soc
+- metrics
+- kpi
+- mttd
+- mttr
+- dashboard
+- reporting
+- continuous-improvement
+reason: Builds SOC performance metrics and KPI tracking dashboards measuring Mean
+  Time to Detect (MTTD), Mean Time to Respond (MTTR), alert quality ratios, analyst
+  productivity, and detection coverage using SIEM data. Use when SOC leadership needs
+  operational visibility, continuous improvement tracking, or executive-level reporting
+  on security operations effectiveness. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-soc-playbook-for-ransomware
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-soc-metrics-and-kpi-tracking
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

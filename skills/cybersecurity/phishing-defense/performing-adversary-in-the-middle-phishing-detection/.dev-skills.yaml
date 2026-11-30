@@ -1,0 +1,27 @@
+practices:
+- aitm
+- evilproxy
+- evilginx
+- phishing
+- mfa-bypass
+- session-hijacking
+- reverse-proxy
+- credential-theft
+reason: Detect and respond to Adversary-in-the-Middle (AiTM) phishing attacks that
+  use reverse proxy kits like EvilProxy, Evilginx, and Tycoon 2FA to bypass MFA and
+  steal session tokens, correlating Azure AD/Entra sign-in logs, SIEM alerts, and
+  EDR telemetry. Use when investigating suspected MFA-bypass phishing or session token
+  theft, or building detection and response playbooks against reverse-proxy phishing
+  kits. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-dmarc-policy-enforcement-rollout
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-adversary-in-the-middle-phishing-detection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- soc
+- phishing
+- incident-response
+- email-security
+- splunk
+- defender
+- sandbox
+reason: Investigates phishing email incidents from initial user report through header
+  analysis, URL/attachment detonation, impacted user identification, and containment
+  actions using SOC tools like Splunk, Microsoft Defender, and sandbox analysis platforms.
+  Use when a reported phishing email requires full incident investigation to determine
+  scope and impact. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-alert-triage-with-elastic-siem
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/investigating-phishing-email-incident
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

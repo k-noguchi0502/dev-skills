@@ -1,0 +1,26 @@
+practices:
+- phishing-reporting
+- email-security
+- incident-response
+- security-awareness
+- outlook
+- microsoft-365
+- soar
+reason: Implement a phishing report button (Microsoft 365 built-in Report button or
+  third-party like KnowBe4/Cofense) in email clients with a SOAR-driven automated
+  triage workflow that classifies reported emails, extracts IOCs, takes remediation
+  actions, and gives feedback to reporters. Use when deploying user-reported phishing
+  intake or automating triage of the resulting reporting mailbox. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-business-email-compromise
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-phishing-reporting-button-workflow
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- iam
+- identity
+- access-control
+- privileged-access
+- pam
+- cyberark
+reason: Deploy CyberArk Privileged Access Management to discover, vault, rotate, and
+  monitor privileged credentials across enterprise infrastructure, covering vault
+  architecture, session isolation, credential rotation policies, and integration with
+  NIST 800-53 access control requirements. Use when standing up CyberArk PAM, vaulting
+  privileged credentials, or designing credential rotation policies. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-privileged-access-workstation
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-privileged-access-management-with-cyberark
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

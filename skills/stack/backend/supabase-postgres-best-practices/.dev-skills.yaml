@@ -1,0 +1,16 @@
+practices:
+- PostgreSQL
+- query performance
+reason: Maintainer-written workflow for PostgreSQL, query performance, vendored from
+  https://github.com/supabase/agent-skills at c9be0e931b79 so the agent follows the
+  current tool instead of older training data.
+reason_ja: Supabase がまとめた Postgres の性能指針。
+relates_to:
+- name: sql-query
+  because: The practices apply to the SQL the query skill already reviews.
+source:
+  repository: https://github.com/supabase/agent-skills
+  revision: c9be0e931b7930f7d02126d04774d904c381e7d7
+  path: skills/supabase-postgres-best-practices
+  license: MIT
+  copyright: Copyright (c) 2026 Supabase

@@ -1,0 +1,23 @@
+practices:
+- forensics
+- file-carving
+- foremost
+- data-recovery
+- evidence-recovery
+- unallocated-space
+reason: Recovers files from disk images and unallocated space using Foremost's header-footer
+  signature carving, extracting evidence independent of the file system's state. Use
+  during digital forensics investigations to carve deleted or fragmented files, such
+  as documents, images, and archives, from raw disk images or unallocated space. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-linux-log-forensics-investigation
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-file-carving-with-foremost
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

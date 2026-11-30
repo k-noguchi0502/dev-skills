@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- indirect-prompt-injection
+- llm-defense
+- agent-security
+- content-scanning
+- llm-guard
+- multimodal
+- owasp-llm
+reason: Detect and defend against indirect prompt injection hidden in web pages, documents,
+  and images consumed by an agent, via content extraction (HTML/PDF/OCR), normalization,
+  and scanning with LLM Guard's PromptInjection scanner or Hugging Face Prompt Guard
+  2. Use when an agent ingests untrusted external content and you need to screen it
+  for injected instructions before the LLM processes it. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-model-extraction-attacks
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-indirect-prompt-injection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

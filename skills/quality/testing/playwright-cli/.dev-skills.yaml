@@ -1,0 +1,16 @@
+practices:
+- Playwright
+- browser snapshot
+reason: Maintainer-written workflow for Playwright, browser snapshot, vendored from
+  https://github.com/microsoft/playwright-cli at dc5f4d5616ab so the agent follows
+  the current tool instead of older training data.
+reason_ja: Playwright チームのブラウザ操作 CLI。スナップショットの ref でページを操作する。
+relates_to:
+- name: e2e-test
+  because: The CLI is one way to drive the journeys that skill selects.
+source:
+  repository: https://github.com/microsoft/playwright-cli
+  revision: dc5f4d5616ab5a28ded12fd7101a4d49bd59a820
+  path: skills/playwright-cli
+  license: Apache-2.0
+  copyright: Copyright (c) Microsoft Corporation.

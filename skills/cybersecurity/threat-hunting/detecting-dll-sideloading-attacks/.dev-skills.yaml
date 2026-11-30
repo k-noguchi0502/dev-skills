@@ -1,0 +1,26 @@
+practices:
+- threat-hunting
+- mitre-attack
+- dll-sideloading
+- defense-evasion
+- t1574
+- edr
+- proactive-detection
+reason: Detect DLL side-loading and search-order hijacking (MITRE T1574) where adversaries
+  plant malicious DLLs for legitimate signed applications to load, by analyzing Sysmon
+  Event ID 7 DLL-load events, checking signatures/hashes against known-good versions,
+  and flagging path anomalies with EDR tools like CrowdStrike, MDE, or SentinelOne.
+  Use when investigating EDR alerts on unsigned DLLs, hunting for APT persistence
+  via trojanized applications, or triaging incidents involving DLL hijacking. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-email-forwarding-rules-attack
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-dll-sideloading-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

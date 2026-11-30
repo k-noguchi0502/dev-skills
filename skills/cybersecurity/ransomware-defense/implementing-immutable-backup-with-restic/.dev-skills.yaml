@@ -1,0 +1,26 @@
+practices:
+- restic
+- backup
+- immutable
+- ransomware
+- s3
+- object-lock
+- worm
+- recovery
+reason: Implements ransomware-resistant backups using restic with S3-compatible Object
+  Lock (AWS S3, MinIO, Backblaze B2), automating backup creation, integrity checks
+  via restic check --read-data, retention enforcement, and restore testing. Use when
+  building immutable backup infrastructure, adding a WORM copy to a 3-2-1-1-0 strategy,
+  or automating scheduled backup-verification workflows. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: ランサムウェア対策の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-ransomware-backup-strategy
+  because: Same Ransomware defense subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-immutable-backup-with-restic
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

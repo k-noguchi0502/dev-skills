@@ -1,0 +1,28 @@
+practices:
+- mft
+- ntfs
+- deleted-files
+- file-recovery
+- mftecmd
+- usn-journal
+- logfile
+- mft-slack-space
+- file-system-forensics
+- dfir
+reason: Analyze the NTFS Master File Table ($MFT) with MFTECmd, analyzeMFT, and X-Ways
+  Forensics to recover metadata and content of deleted files by examining MFT record
+  entries, $LogFile, $UsnJrnl, and MFT slack space. Use when recovering evidence of
+  deleted files, reconstructing NTFS file-system timelines, or detecting anti-forensic
+  timestomping during a Windows forensic examination. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-outlook-pst-for-email-forensics
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-mft-for-deleted-file-recovery
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

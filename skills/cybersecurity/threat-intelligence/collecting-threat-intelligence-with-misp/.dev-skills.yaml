@@ -1,0 +1,26 @@
+practices:
+- threat-intelligence
+- cti
+- ioc
+- mitre-attack
+- stix
+- misp
+- taxii
+- threat-sharing
+reason: Deploy MISP, configure threat feeds (MISP community, freetext, TAXII, CSV),
+  and use the PyMISP API to programmatically fetch, add, and search events and IOCs,
+  building automated collection pipelines that aggregate indicators from community
+  and commercial sources. Use when gathering, storing, or correlating IOCs and threat
+  intelligence, or when scripting MISP ingestion via PyMISP. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: correlating-threat-campaigns
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/collecting-threat-intelligence-with-misp
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

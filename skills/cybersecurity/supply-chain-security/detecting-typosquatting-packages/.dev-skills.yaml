@@ -1,0 +1,26 @@
+practices:
+- supply-chain-security
+- typosquatting
+- package-registry
+- npm
+- pypi
+- typomania
+- ossgadget
+- dependency-screening
+reason: Flag misspelled, brandjacked, and typosquatted package names across npm, PyPI,
+  and crates.io before installation, using edit-distance, keyboard-proximity, and
+  known-target corpus matching with typomania, Microsoft OSSGadget's oss-find-squats,
+  and pypi-scan. Use before adding a new dependency, as a CI/CD gate on pull requests,
+  when reviewing an AI-generated ("slopsquatting") dependency list, or when auditing
+  a lockfile diff for a swapped package. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: サプライチェーンセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-typosquatting-packages-in-npm-pypi
+  because: Same Supply chain security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-typosquatting-packages
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

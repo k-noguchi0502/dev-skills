@@ -1,0 +1,23 @@
+practices:
+- red-team
+- lateral-movement
+- wmiexec
+- wmi
+- post-exploitation
+- impacket
+- windows
+reason: Perform lateral movement across Windows networks using WMI-based remote execution
+  techniques including Impacket wmiexec.py, CrackMapExec, and native WMI commands
+  for stealthy post-exploitation during red team engagements. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-open-source-intelligence-gathering
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-lateral-movement-with-wmiexec
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

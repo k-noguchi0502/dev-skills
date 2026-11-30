@@ -1,0 +1,16 @@
+practices:
+- Vercel CLI
+- access token
+reason: Maintainer-written workflow for Vercel CLI, access token, vendored from https://github.com/vercel-labs/agent-skills
+  at 5a37a6329fba.
+reason_ja: Vercel CLI をトークンで使う公式手順。トークンはコマンド引数にせず環境変数に置く。
+relates_to:
+- name: deployment-rollback
+  because: A Vercel production deploy still needs a previous deployment to return
+    to.
+source:
+  repository: https://github.com/vercel-labs/agent-skills
+  revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  path: skills/vercel-cli-with-tokens
+  license: MIT
+  copyright: Copyright (c) Vercel, Inc.

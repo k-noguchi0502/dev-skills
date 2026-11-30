@@ -1,0 +1,23 @@
+practices:
+- hashicorp-vault
+- secrets-management
+- dynamic-secrets
+- credential-rotation
+- zero-trust
+reason: Deploy HashiCorp Vault for centralized secrets management, covering dynamic
+  secret generation for databases and cloud providers, transit encryption, PKI certificate
+  management, and Kubernetes integration. Use when eliminating hardcoded credentials
+  from application code or CI/CD pipelines, migrating to short-lived auto-rotated
+  secrets, or giving Kubernetes workloads secure access to database or cloud provider
+  credentials. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-zero-trust-in-cloud
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-secrets-management-with-vault
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

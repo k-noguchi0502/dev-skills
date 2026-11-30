@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- wmi-persistence
+- mitre-t1546-003
+- event-subscription
+- windows
+- endpoint-detection
+reason: Hunts for adversary persistence via WMI event subscriptions (MITRE T1546.003)
+  by monitoring the creation of WMI event filters, consumers, and filter-to-consumer
+  bindings that trigger malicious code execution on system events. Use when investigating
+  fileless, trigger-based persistence on Windows hosts or auditing WMI repository
+  contents for malicious event subscriptions. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-process-injection-techniques
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-persistence-via-wmi-subscriptions
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

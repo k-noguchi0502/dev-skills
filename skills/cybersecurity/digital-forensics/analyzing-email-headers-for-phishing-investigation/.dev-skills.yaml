@@ -1,0 +1,24 @@
+practices:
+- forensics
+- email-analysis
+- phishing
+- spf
+- dkim
+- dmarc
+- header-analysis
+reason: Parse and analyze email headers (Received chain, Return-Path, Message-ID)
+  to trace the true origin of a phishing email and validate SPF, DKIM, and DMARC results
+  to confirm or rule out sender spoofing. Use when triaging a suspicious or reported
+  email, investigating a phishing incident, or verifying whether a message's sender
+  domain was spoofed. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-linux-kernel-rootkits
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-email-headers-for-phishing-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

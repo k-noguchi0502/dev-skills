@@ -1,0 +1,25 @@
+practices:
+- github-advanced-security
+- codeql
+- sast
+- code-scanning
+- supply-chain-security
+- devops-security
+- shift-left
+reason: Configures GitHub Advanced Security (code scanning with CodeQL, secret scanning,
+  dependency review, and Dependabot alerts) to perform automated static analysis and
+  vulnerability detection across repositories at enterprise scale, including custom
+  CodeQL queries and CI workflow integration. Use when setting up or tuning code scanning,
+  rolling out CodeQL across an organization, or shifting SAST left into pull request
+  workflows. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-infrastructure-as-code-security-scanning
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-github-advanced-security-for-code-scanning
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

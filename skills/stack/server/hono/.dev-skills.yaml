@@ -1,0 +1,22 @@
+practices: [Hono, Web Standards Request/Response, Hono CLI]
+reason: >-
+  Hono runs the same app on Cloudflare Workers, Deno, Bun, and Node. The
+  maintainers' skill carries an inline API reference and makes the agent verify
+  routes with Hono CLI instead of starting a dev server.
+reason_ja: >-
+  Hono は同じアプリを Cloudflare Workers、Deno、Bun、Node で動かせる。メンテナーのスキルには API リファレンスが含まれ、エージェントは開発サーバを立てずに Hono CLI でルートを確かめる。
+relates_to:
+  - name: rest-api-design
+    because: Hono routes are the HTTP API; status codes, errors, and pagination follow that skill.
+  - name: security-headers
+    because: secureHeaders, cors, and csrf middleware are where Hono applies the header rules.
+  - name: input-validation
+    because: Validate each request part at the route with a validator before the handler uses it.
+  - name: elysia
+    because: Elysia is the other TypeScript HTTP framework in this catalog, with its own schema and client.
+source:
+  repository: https://github.com/honojs/skills
+  revision: e54ce51f6effaeb574ebd2629e89e086e14a2db3
+  path: skills/hono
+  license: MIT
+  copyright: Copyright (c) 2026 Yusuke Wada

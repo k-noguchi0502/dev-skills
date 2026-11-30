@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- system-prompt-leakage
+- prompt-extraction
+- llm-red-team
+- owasp-llm07
+- garak
+- promptfoo
+- data-leakage
+reason: Extracts LLM system prompts using direct requests, jailbreak/instruction-override
+  framing, translation/encoding tricks, and few-shot replay, combining manual payloads
+  with automated garak and Promptfoo scanners to surface embedded secrets, routing
+  logic, and policy leakage (OWASP LLM07:2025). Use during LLM application red-team
+  engagements or when validating that no credentials or authorization logic live in
+  the system prompt. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-prompt-injection-in-rag-pipelines
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-for-system-prompt-leakage
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

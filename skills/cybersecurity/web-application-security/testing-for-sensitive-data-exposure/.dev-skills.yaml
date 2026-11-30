@@ -1,0 +1,22 @@
+practices:
+- penetration-testing
+- data-exposure
+- pii
+- owasp
+- web-security
+- api-keys
+- secrets
+reason: Identifying sensitive data exposure vulnerabilities including API key leakage,
+  PII in responses, insecure storage, and unprotected data transmission during security
+  assessments. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-for-xml-injection-vulnerabilities
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-for-sensitive-data-exposure
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

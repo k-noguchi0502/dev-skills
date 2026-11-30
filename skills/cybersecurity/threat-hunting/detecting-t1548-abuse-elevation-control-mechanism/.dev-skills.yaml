@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- uac-bypass
+- privilege-escalation
+- mitre-t1548
+- elevation-control
+- windows-security
+reason: Detect abuse of elevation control mechanisms (T1548), including Windows UAC
+  bypass via auto-elevating binaries like fodhelper.exe and Linux sudo/setuid/setgid
+  exploitation, by monitoring registry changes, integrity-level transitions, and parent-child
+  process relationships via Sysmon and Windows Security events. Use when hunting privilege-escalation
+  activity or validating elevation-abuse detection coverage. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-wmi-persistence
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-t1548-abuse-elevation-control-mechanism
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,23 @@
+practices:
+- forensics
+- usb-forensics
+- removable-media
+- registry-analysis
+- data-exfiltration
+- device-history
+reason: Correlate Windows registry keys (USBSTOR, MountedDevices), Event Logs, and
+  setupapi.dev.log to reconstruct USB device connection history, first/last-plugged
+  timestamps, and drive letter mappings. Use when investigating removable media usage,
+  tracking device provenance, or building a timeline for suspected data exfiltration.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-windows-amcache-artifacts
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-usb-device-connection-history
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

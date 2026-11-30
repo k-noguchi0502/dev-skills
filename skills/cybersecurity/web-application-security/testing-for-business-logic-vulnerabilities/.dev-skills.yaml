@@ -1,0 +1,24 @@
+practices:
+- penetration-testing
+- business-logic
+- owasp
+- web-security
+- burpsuite
+- manual-testing
+reason: Manually identifies flaws in application business logic - price manipulation,
+  multi-step workflow bypass, and privilege escalation - by intercepting and modifying
+  requests with Burp Suite, going beyond what automated vulnerability scanners detect.
+  Use for e-commerce checkout/cart flows, voucher and rewards systems, or any assessment
+  where scanners find little but business rules need scrutiny. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-for-email-header-injection
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-for-business-logic-vulnerabilities
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- red-team
+- active-directory
+- dcsync
+- persistence
+- credential-dumping
+- golden-ticket
+- mimikatz
+reason: Perform DCSync attacks by abusing MS-DRSR replication rights (DS-Replication-Get-Changes/-All)
+  to impersonate a Domain Controller and extract KRBTGT, Domain Admin, and service
+  account hashes for Golden Ticket forging, typically with Mimikatz. Use in authorized
+  engagements after finding principals with replication rights, to establish long-term
+  domain persistence, or to validate detections for replication abuse. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-full-scope-red-team-engagement
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-domain-persistence-with-dcsync
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

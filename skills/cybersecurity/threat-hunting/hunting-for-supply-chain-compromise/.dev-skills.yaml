@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- supply-chain
+- initial-access
+- t1195
+- proactive-detection
+reason: Runs a hypothesis-driven threat hunt for supply-chain compromise (T1195) by
+  querying SIEM/EDR logs for trojanized software updates, compromised dependencies,
+  unauthorized code modifications, and tampered build artifacts. Use when hunting
+  after threat intel flags a compromised vendor/dependency, scoping a build-pipeline
+  compromise, or reviewing update/build integrity. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-suspicious-scheduled-tasks
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-supply-chain-compromise
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

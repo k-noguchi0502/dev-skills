@@ -1,0 +1,26 @@
+practices:
+- deception-technology
+- canarytokens
+- honeytokens
+- breach-detection
+- threat-detection
+- d3fend
+- decoy-credentials
+- intrusion-detection
+reason: Plants Canarytokens-based decoy artifacts (honey credentials, DNS tokens,
+  web-bug URLs, AWS keys, documents, kubeconfigs) using Thinkst's open-source Canarytokens
+  project and alerts via email or webhook when a token is touched. Use for high-fidelity
+  intrusion detection in low-telemetry areas like file shares or credential stores,
+  or to catch credential dumping and data-theft staging. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: デセプション技術の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: designing-adversary-engagement-with-mitre-engage
+  because: Same Deception technology subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-honeytokens-and-canarytokens
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

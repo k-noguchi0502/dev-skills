@@ -1,0 +1,14 @@
+practices:
+- GitHub CLI
+reason: Maintainer-written workflow for GitHub CLI, vendored from https://github.com/cli/cli
+  at aec38089147a.
+reason_ja: GitHub CLI（gh）の公式の呼び出し方。JSON 出力、ページング、対象リポジトリの指定を含む。
+relates_to:
+- name: pull-request
+  because: gh is how an agent opens and updates the pull request that skill describes.
+source:
+  repository: https://github.com/cli/cli
+  revision: aec38089147ae38264668843fa6126022c56a0e4
+  path: skills/gh
+  license: MIT
+  copyright: Copyright (c) 2019 GitHub Inc.

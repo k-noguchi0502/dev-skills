@@ -1,0 +1,25 @@
+practices:
+- netflow
+- ipfix
+- traffic-analysis
+- baselining
+- anomaly-detection
+- pandas
+- network-monitoring
+reason: Builds network traffic baselines from NetFlow/IPFIX CSV or JSON exports using
+  Python pandas, computing hourly/daily volume distributions, per-host and protocol/port
+  statistics, and top-talker profiles, then flags outliers via z-score and IQR anomaly
+  detection. Use when a SOC analyst needs to establish normal traffic patterns and
+  surface deviations such as data exfiltration spikes, beaconing, or unusual port
+  usage from historical flow data. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-next-generation-firewall-with-palo-alto
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-network-traffic-baselining
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

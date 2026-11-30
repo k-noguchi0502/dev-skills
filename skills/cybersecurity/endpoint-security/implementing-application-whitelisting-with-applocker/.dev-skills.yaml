@@ -1,0 +1,24 @@
+practices:
+- endpoint
+- AppLocker
+- application-whitelisting
+- windows-security
+- software-restriction
+reason: Implements application whitelisting using Windows AppLocker to restrict unauthorized
+  software execution on endpoints, reducing attack surface from malware, unauthorized
+  tools, and shadow IT. Use when enforcing application control policies, meeting compliance
+  requirements for software restriction, or preventing execution of unsigned or untrusted
+  binaries. Activates for requests involving AppLocker, application whitelisting,
+  software restriction, or executable control. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-disk-encryption-with-bitlocker
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-application-whitelisting-with-applocker
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

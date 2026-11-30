@@ -1,0 +1,26 @@
+practices:
+- attack-pattern
+- cti-reports
+- mitre-attack
+- stix
+- detection-engineering
+- threat-intelligence
+- nlp
+- extraction
+reason: Parse cyber threat intelligence reports (Mandiant, CrowdStrike, Talos, Microsoft)
+  with stix2, mitreattack-python, and spaCy to extract adversary behaviors, map them
+  to MITRE ATT&CK technique IDs, and build a searchable STIX 2.1 attack-pattern library
+  with detection templates. Use when cataloging attack patterns from CTI reports for
+  threat-informed detection engineering, or generating Sigma/YARA templates from documented
+  behaviors. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-ioc-defanging-and-sharing-pipeline
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-attack-pattern-library-from-cti-reports
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

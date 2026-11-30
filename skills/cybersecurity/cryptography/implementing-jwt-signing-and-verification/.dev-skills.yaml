@@ -1,0 +1,23 @@
+practices:
+- cryptography
+- jwt
+- authentication
+- token-security
+- digital-signatures
+reason: Implements secure JWT (RFC 7519) signing and verification using HMAC-SHA256,
+  RSA-PSS, ES256, and EdDSA, including token expiration, claims validation, and defenses
+  against algorithm-confusion, none-algorithm, and key-injection attacks. Use when
+  adding or hardening JWT-based authentication/authorization, or when auditing token
+  verification code for common JWT vulnerabilities. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: 暗号の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-rsa-key-pair-management
+  because: Same Cryptography subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-jwt-signing-and-verification
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

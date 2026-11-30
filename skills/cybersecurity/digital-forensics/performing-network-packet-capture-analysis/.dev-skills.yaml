@@ -1,0 +1,28 @@
+practices:
+- pcap
+- wireshark
+- tshark
+- tcpdump
+- network-forensics
+- packet-capture
+- protocol-analysis
+- traffic-analysis
+- pcapng
+- network-evidence
+reason: Perform forensic analysis of network packet captures (PCAP/PCAPNG) using Wireshark,
+  tshark, and tcpdump to reconstruct network communications, extract transferred files,
+  identify malicious traffic, and establish evidence of data exfiltration or command-and-control
+  activity. Use when a PCAP file from an incident needs to be examined to prove lateral
+  movement, malware delivery, or unauthorized access. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-sqlite-database-forensics
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-network-packet-capture-analysis
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

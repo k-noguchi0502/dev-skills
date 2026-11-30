@@ -1,0 +1,16 @@
+practices:
+- Agent Skills
+- SKILL.md
+reason: Maintainer-written workflow for Agent Skills, SKILL.md, vendored from https://github.com/anthropics/skills
+  at e4bb5d960d87 so the agent follows the current tool instead of older training
+  data.
+reason_ja: 新しい Agent Skill を書き、説明文と評価で直す、Anthropic の公式手順。
+relates_to:
+- name: technical-writing
+  because: The skill body is a task guide and follows the same writing rules.
+source:
+  repository: https://github.com/anthropics/skills
+  revision: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+  path: skills/skill-creator
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic, PBC

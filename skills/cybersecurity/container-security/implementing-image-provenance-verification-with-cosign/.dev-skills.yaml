@@ -1,0 +1,27 @@
+practices:
+- cosign
+- sigstore
+- image-signing
+- supply-chain
+- provenance
+- keyless
+- slsa
+reason: 'Signs and verifies container image provenance with Sigstore Cosign, covering
+  key-based and keyless OIDC signing (Fulcio, Rekor transparency log), SLSA attestations,
+  and enforcing signature verification through Kubernetes admission control. Use when
+  signing images for supply chain security, setting up keyless OIDC signing, attaching
+  attestations, or enforcing a verified-images-only policy at admission. Keywords:
+  Cosign, Sigstore, Fulcio, Rekor, keyless, attestation, cosign verify, admission
+  policy. Do not use for in-toto layout-based pipeline attestation - use implementing-supply-chain-security-with-in-toto.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-kubernetes-network-policy-with-calico
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-image-provenance-verification-with-cosign
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

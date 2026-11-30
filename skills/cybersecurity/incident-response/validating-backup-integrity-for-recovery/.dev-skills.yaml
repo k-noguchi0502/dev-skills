@@ -1,0 +1,24 @@
+practices:
+- incident-response
+- backup
+- integrity
+- hash-verification
+- restore-testing
+- disaster-recovery
+reason: Validates backup integrity through cryptographic hash verification, automated
+  restore testing, corruption detection, and recoverability checks to confirm backups
+  are reliable for disaster recovery and ransomware response. Use before relying on
+  backups for recovery, when building post-backup validation pipelines, auditing backup
+  infrastructure for compliance, or checking immutable/air-gapped backups for silent
+  corruption or tampering. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-linux-audit-logs-for-intrusion
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/validating-backup-integrity-for-recovery
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

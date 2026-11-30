@@ -1,0 +1,28 @@
+practices:
+- trivy
+- container-security
+- vulnerability-scanning
+- sbom
+- docker
+- kubernetes
+- devsecops
+- supply-chain
+reason: 'Runs Trivy across every target type it supports - container images, filesystems,
+  Git repositories, and Kubernetes clusters - for OS and dependency vulnerabilities,
+  IaC misconfiguration, exposed secrets, and licences, generating CycloneDX or SPDX
+  SBOMs. Use when integrating Trivy into CI/CD, deploying the Trivy Kubernetes operator,
+  scanning non-image targets, or triaging results at scale. Keywords: Trivy, trivy
+  k8s, operator, SBOM, CycloneDX, SPDX, misconfig, secret scanning. Do not use for
+  a single Docker image scan - use scanning-docker-images-with-trivy. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-docker-bench-security-assessment
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-container-security-scanning-with-trivy
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

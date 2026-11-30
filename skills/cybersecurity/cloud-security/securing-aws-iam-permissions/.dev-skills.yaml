@@ -1,0 +1,23 @@
+practices:
+- aws-iam
+- least-privilege
+- permission-boundaries
+- access-analyzer
+- cloud-identity
+reason: Hardens AWS IAM configurations to enforce least-privilege access, covering
+  IAM policy scoping, permission boundaries, IAM Access Analyzer integration, and
+  credential rotation strategies. Use when reducing the blast radius of compromised
+  AWS identities, auditing overly permissive IAM policies, or setting up permission
+  boundaries and Access Analyzer findings review across cloud accounts. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: securing-aws-lambda-execution-roles
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/securing-aws-iam-permissions
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

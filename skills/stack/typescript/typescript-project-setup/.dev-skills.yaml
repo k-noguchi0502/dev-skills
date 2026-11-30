@@ -1,0 +1,18 @@
+practices: [tsc --init, tsconfig]
+reason: >-
+  The TypeScript team's own default for a new project: the generated tsconfig,
+  src and dist roots, bundler resolution, and running .ts directly on current Node
+  instead of adding a loader.
+reason_ja: >-
+  TypeScript チーム自身による新規プロジェクトの標準手順。生成した tsconfig、src と dist、バンドラー向けの解決方式、ローダーを足さずに今の Node で .ts を直接動かす方法。
+relates_to:
+  - name: typescript-strict
+    because: Turn strict on while the project is empty; enabling it later costs a migration.
+  - name: typescript-change
+    because: After setup, everyday TypeScript edits follow the general change rules.
+source:
+  repository: https://github.com/microsoft/typescript-skills
+  revision: 23092049dbed25b1db0905b9ee4762ac7877e652
+  path: plugins/typescript/skills/typescript-project-setup
+  license: MIT
+  copyright: Copyright (c) Microsoft Corporation.

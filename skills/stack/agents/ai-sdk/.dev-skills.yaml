@@ -1,0 +1,21 @@
+practices:
+- Vercel AI SDK
+- tool calling
+reason: >-
+  One of this organization's apps depends on the ai package plus @ai-sdk/google
+  and @ai-sdk/react. The AI SDK changes names between versions, so the
+  maintainer's skill tells the agent to read the installed version instead of
+  recalling an older API.
+reason_ja: >-
+  この組織のアプリの1つは ai パッケージと @ai-sdk/google、@ai-sdk/react を使っている。AI SDK は版ごとに名前が変わるので、メンテナーのスキルは古い API を思い出さず、入っている版を読むよう指示する。
+relates_to:
+- name: next-dev-loop
+  because: The app that uses the AI SDK is a Next.js app and is verified with that loop.
+- name: claude-api
+  because: Direct Anthropic API calls are a different surface. Use that skill only when the code imports the Anthropic SDK.
+source:
+  repository: https://github.com/vercel/ai
+  revision: 0ebc3a9c35d6c5855c9fe271a59263a23997ff47
+  path: skills/ai-sdk
+  license: Apache-2.0
+  copyright: Copyright 2023 Vercel, Inc.

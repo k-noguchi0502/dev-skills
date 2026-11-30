@@ -1,0 +1,16 @@
+practices: [Void, file-based routes, Hono CLI]
+reason: >-
+  Void builds a Hono app from file-based routes, so there is no entry file to
+  read. The maintainers' skill shows how to check pages and actions through
+  Hono CLI anyway.
+reason_ja: >-
+  Void はファイルベースのルートから Hono アプリを組み立てるので、読むべきエントリーファイルがない。メンテナーのスキルは、それでも Hono CLI でページとアクションを確かめる方法を示す。
+relates_to:
+  - name: hono
+    because: Void apps are Hono apps; the API and CLI commands are the same.
+source:
+  repository: https://github.com/honojs/skills
+  revision: e54ce51f6effaeb574ebd2629e89e086e14a2db3
+  path: skills/hono-void
+  license: MIT
+  copyright: Copyright (c) 2026 Yusuke Wada

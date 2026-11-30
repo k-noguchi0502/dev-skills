@@ -1,0 +1,25 @@
+practices:
+- red-team
+- reconnaissance
+- bloodhound
+- active-directory
+- attack-paths
+- privilege-escalation
+- graph-analysis
+reason: Conduct internal Active Directory reconnaissance using BloodHound Community
+  Edition's graph database with the SharpHound (AD) and AzureHound (Entra ID) collectors,
+  mapping ACLs, sessions, and group memberships into attack paths from a low-privileged
+  foothold to Domain Admin. Use after an initial AD foothold to identify privilege
+  escalation chains, or to validate that AD hardening closed known attack paths. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-pass-the-ticket-attack
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-internal-reconnaissance-with-bloodhound-ce
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

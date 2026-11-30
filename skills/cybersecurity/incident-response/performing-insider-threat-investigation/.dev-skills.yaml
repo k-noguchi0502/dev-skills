@@ -1,0 +1,25 @@
+practices:
+- insider-threat
+- user-behavior-analytics
+- data-exfiltration
+- privilege-misuse
+- DFIR
+reason: Investigates insider threat incidents involving employees, contractors, or
+  trusted partners who misuse authorized access to steal data, sabotage systems, or
+  violate security policies, combining digital forensics, user behavior analytics,
+  and HR/legal coordination to build an evidence-based case. Use when DLP alerts flag
+  large data transfers to personal cloud storage or USB devices, when UBA detects
+  anomalous access patterns for a user account, or when investigating employee data
+  theft, privilege misuse, or internal threat detection requests. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ransomware-response
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-insider-threat-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- splunk
+- threat-intelligence
+- enrichment
+- ioc
+- lookup
+- siem
+- soc
+- enterprise-security
+reason: Build automated IOC enrichment pipelines in Splunk Enterprise Security by
+  ingesting threat feeds into KV Store collections and correlating them against security
+  events via lookup tables, modular inputs, and the Threat Intelligence Framework.
+  Use when wiring threat intel into Splunk correlation searches to flag IOC matches
+  and cut SOC triage time. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-threat-intelligence-feed-integration
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-threat-intelligence-enrichment-in-splunk
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

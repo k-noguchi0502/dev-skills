@@ -1,0 +1,25 @@
+practices:
+- threat-intelligence
+- cti
+- ioc
+- mitre-attack
+- stix
+- attribution
+- campaign-analysis
+reason: Systematically evaluate cyber-campaign evidence to attribute an operation
+  to a threat actor, using the Diamond Model and Analysis of Competing Hypotheses
+  (ACH) to weigh infrastructure overlaps, TTP consistency, malware code similarity,
+  and timing/language artifacts into confidence-weighted attribution assessments.
+  Use when an incident investigation needs a defensible attribution confidence level.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-certificate-transparency-for-phishing
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-campaign-attribution-evidence
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

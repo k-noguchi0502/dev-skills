@@ -1,0 +1,18 @@
+practices: [TypeScript 5, TypeScript 6, TypeScript 7]
+reason: >-
+  TypeScript 6 deprecates old options and TypeScript 7 is the native compiler.
+  The upgrade notes for each major step come from the team that made the
+  breaking changes.
+reason_ja: >-
+  TypeScript 6 は古いオプションを非推奨にし、TypeScript 7 はネイティブコンパイラになる。メジャーごとの移行メモは、その破壊的変更を入れたチーム自身が書いている。
+relates_to:
+  - name: dependency-update
+    because: A compiler bump is a dependency update and follows its lockfile and changelog rules.
+  - name: typescript-strict
+    because: New defaults in a major version surface the same diagnostics strict mode does.
+source:
+  repository: https://github.com/microsoft/typescript-skills
+  revision: 23092049dbed25b1db0905b9ee4762ac7877e652
+  path: plugins/typescript/skills/typescript-update
+  license: MIT
+  copyright: Copyright (c) Microsoft Corporation.

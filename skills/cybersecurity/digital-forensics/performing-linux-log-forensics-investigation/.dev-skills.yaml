@@ -1,0 +1,28 @@
+practices:
+- linux-forensics
+- syslog
+- auth-log
+- systemd-journal
+- journalctl
+- linux-logs
+- ssh-forensics
+- cron
+- audit-log
+- log-analysis
+reason: Perform forensic investigation of Linux system logs including syslog, auth.log,
+  systemd journal (via journalctl), kern.log, auditd, and application logs to reconstruct
+  user sessions, identify unauthorized access and privilege escalation, trace lateral
+  movement, and establish event timelines. Use when investigating a suspected compromise
+  of a Linux system and needing to analyze SSH, sudo, cron, or kernel-level activity
+  from plain-text or systemd journal logs. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-log-analysis-for-forensic-investigation
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-linux-log-forensics-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- passwordless
+- FIDO2
+- passkeys
+- Microsoft-Entra
+- Windows-Hello
+- phishing-resistant-MFA
+reason: Implements passwordless authentication using Microsoft Entra ID with FIDO2
+  security keys, Windows Hello for Business, Microsoft Authenticator passkeys, and
+  certificate-based authentication to eliminate password-based attacks. Use when deploying
+  passwordless sign-in, configuring FIDO2 passkeys, enforcing phishing-resistant MFA,
+  or setting Microsoft Entra authentication method policies. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-passwordless-authentication-with-fido2
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-passwordless-auth-with-microsoft-entra
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

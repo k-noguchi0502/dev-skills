@@ -1,0 +1,27 @@
+practices:
+- Modbus-TCP
+- SCADA
+- ICS-security
+- deep-packet-inspection
+- anomaly-detection
+- OT-monitoring
+reason: Monitors Modbus TCP traffic on SCADA and ICS networks to detect anomalous
+  function code usage, unauthorized register writes, and suspicious communication
+  patterns. The analyst uses deep packet inspection with pymodbus, Scapy, and Zeek
+  to baseline normal PLC/RTU communication behavior, then applies statistical and
+  rule-based anomaly detection to identify reconnaissance, parameter manipulation,
+  and denial-of-service attacks targeting Modbus devices on port 502. Activates for
+  requests involving Modbus traffic analysis, SCADA network monitoring, ICS anomaly
+  detection, PLC security monitoring, or OT network threat detection. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ics-asset-discovery-with-claroty
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/monitoring-scada-modbus-traffic-anomalies
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

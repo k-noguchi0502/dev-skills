@@ -1,0 +1,24 @@
+practices:
+- compliance
+- governance
+- gdpr
+- privacy
+- data-protection
+- eu-regulation
+reason: Implements GDPR (EU 2016/679) technical and organizational measures — privacy
+  by design/default, DPIAs, data subject rights management, 72-hour breach notification,
+  and cross-border transfer mechanisms (SCCs, BCRs, adequacy). Use when designing
+  or auditing GDPR controls, building a DPIA, handling data subject access/erasure
+  requests, or assessing cross-border data transfers. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: コンプライアンス・ガバナンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-gdpr-data-subject-access-request
+  because: Same Compliance and governance subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-gdpr-data-protection-controls
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,28 @@
+practices:
+- kubesec
+- kubernetes
+- manifest-scanning
+- security-scanning
+- devsecops
+- misconfiguration
+- static-analysis
+- ci-cd
+reason: 'Scores Kubernetes resource manifests with Kubesec to flag misconfiguration
+  and privilege-escalation risk before deployment, mapping each finding back to the
+  securityContext change that fixes it. Use when gating manifests in CI, reviewing
+  YAML or a rendered chart before it reaches a cluster, or explaining why a manifest
+  scored negatively. Keywords: Kubesec, manifest score, securityContext, readOnlyRootFilesystem,
+  runAsNonRoot, CI gate. Do not use for scanning built images for CVEs - use scanning-docker-images-with-trivy;
+  for admission-time enforcement use implementing-opa-gatekeeper-for-policy-enforcement.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: securing-container-registry-with-harbor
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/scanning-kubernetes-manifests-with-kubesec
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

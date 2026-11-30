@@ -1,0 +1,26 @@
+practices:
+- supply-chain
+- slsa
+- sigstore
+- cosign
+- provenance
+- attestation
+- keyless-signing
+- code-signing
+reason: Verifies artifact signatures and SLSA provenance using Sigstore's cosign (verify,
+  verify-attestation, verify-blob-attestation) and slsa-verifier (verify-artifact),
+  enforcing keyless OIDC builder identity and source repo against SLSA Build levels.
+  Use in CI/CD before deploying artifacts, when consuming third-party attestations,
+  establishing a SLSA Build L3 pipeline, or confirming provenance during incident
+  response or admission control. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: サプライチェーンセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-sbom-for-supply-chain-vulnerabilities
+  because: Same Supply chain security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/verifying-build-provenance-with-slsa-sigstore
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

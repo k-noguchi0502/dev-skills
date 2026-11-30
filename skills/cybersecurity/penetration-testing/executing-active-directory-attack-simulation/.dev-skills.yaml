@@ -1,0 +1,25 @@
+practices:
+- Active-Directory
+- BloodHound
+- Mimikatz
+- Kerberoasting
+- domain-compromise
+reason: Executes authorized attack simulations against Active Directory environments
+  to identify misconfigurations, weak credentials, dangerous privilege paths, and
+  exploitable trust relationships that could lead to domain compromise. The tester
+  uses BloodHound for attack path analysis, Mimikatz for credential extraction, and
+  Impacket for protocol-level attacks including Kerberoasting, AS-REP Roasting, and
+  delegation abuse. Activates for requests involving Active Directory pentest, AD
+  attack simulation, domain compromise testing, or Kerberos attack assessment. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: executing-phishing-simulation-campaign
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/executing-active-directory-attack-simulation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

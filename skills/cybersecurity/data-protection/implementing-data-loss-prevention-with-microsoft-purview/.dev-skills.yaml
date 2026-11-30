@@ -1,0 +1,24 @@
+practices:
+- DLP
+- Microsoft-Purview
+- sensitivity-labels
+- endpoint-DLP
+- data-classification
+- compliance
+reason: Implements DLP policies using Microsoft Purview PowerShell cmdlets and the
+  Graph API to protect data across Exchange Online, SharePoint, OneDrive, Teams, endpoints,
+  and Power BI, including sensitivity labels, custom sensitive information types with
+  regex, endpoint DLP rules, and Activity Explorer monitoring. Use when stopping PII/PHI/PCI
+  exfiltration, configuring sensitivity labels, or investigating DLP incidents for
+  policy tuning. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: データ保護の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: abusing-dpapi-for-credential-access
+  because: Same Data protection subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-data-loss-prevention-with-microsoft-purview
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,29 @@
+practices:
+- post-quantum
+- PQC
+- CRYSTALS-Kyber
+- ML-KEM
+- ML-DSA
+- FIPS-203
+- FIPS-204
+- hybrid-TLS
+- crypto-agility
+reason: Assesses organizational readiness for post-quantum cryptography migration
+  per NIST FIPS 203/204/205 standards. Performs cryptographic inventory scanning to
+  identify quantum-vulnerable algorithms (RSA, ECDH, ECDSA), evaluates hybrid TLS
+  configurations with X25519MLKEM768, and validates CRYSTALS-Kyber (ML-KEM) and CRYSTALS-Dilithium
+  (ML-DSA) readiness. Implements crypto-agility assessment using oqs-provider for
+  OpenSSL. Use when planning or executing the transition from classical to post-quantum
+  cryptographic algorithms across enterprise infrastructure. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 暗号の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ssl-certificate-lifecycle-management
+  because: Same Cryptography subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-post-quantum-cryptography-migration
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

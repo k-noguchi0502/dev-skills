@@ -1,0 +1,28 @@
+practices:
+- distroless
+- container-images
+- minimal-base
+- attack-surface
+- docker
+- security-hardening
+- supply-chain
+- kubernetes
+reason: 'Reduces container attack surface by building application images on Google
+  distroless base images that ship only the application runtime - no shell, package
+  manager, or OS utilities - using multi-stage build patterns plus debugging and scanning
+  techniques adapted to distroless. Use when hardening container images, cutting attack
+  surface in a container architecture, or answering an assessment finding about bloated
+  base images. Keywords: distroless, multi-stage build, no shell, nonroot tag, debug
+  image, scratch, attack surface. Do not use for scanning an image for known CVEs
+  - use scanning-docker-images-with-trivy. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-container-network-policies-with-calico
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-container-image-minimal-base-with-distroless
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

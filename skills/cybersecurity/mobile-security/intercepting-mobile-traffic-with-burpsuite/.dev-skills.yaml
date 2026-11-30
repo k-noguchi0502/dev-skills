@@ -1,0 +1,25 @@
+practices:
+- mobile-security
+- android
+- ios
+- burp-suite
+- traffic-interception
+- penetration-testing
+reason: Intercepts and analyzes HTTP/HTTPS traffic from mobile applications using
+  Burp Suite proxy to identify insecure API communications, authentication flaws,
+  data leakage, and server-side vulnerabilities. Use when performing mobile application
+  penetration testing, assessing API security, or evaluating client-server communication
+  patterns. Activates for requests involving mobile traffic interception, Burp Suite
+  mobile proxy, API security testing, or mobile HTTPS analysis. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: モバイルセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-android-app-static-analysis-with-mobsf
+  because: Same Mobile security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/intercepting-mobile-traffic-with-burpsuite
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

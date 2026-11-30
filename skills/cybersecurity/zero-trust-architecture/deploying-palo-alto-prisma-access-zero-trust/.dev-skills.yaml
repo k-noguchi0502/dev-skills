@@ -1,0 +1,25 @@
+practices:
+- prisma-access
+- palo-alto
+- ztna
+- sase
+- globalprotect
+- strata-cloud-manager
+- zero-trust
+reason: Deploys Palo Alto Networks Prisma Access for SASE-based zero trust network
+  access, configuring GlobalProtect agents, ZTNA Connectors, security policy enforcement,
+  and Strata Cloud Manager integration for unified management. Use when implementing
+  enterprise-grade SASE with integrated ZTNA/SWG/CASB/FWaaS, replacing both VPN and
+  branch firewalls with cloud-delivered security, or integrating ZTNA with an existing
+  Palo Alto NGFW estate. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: deploying-software-defined-perimeter
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-palo-alto-prisma-access-zero-trust
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

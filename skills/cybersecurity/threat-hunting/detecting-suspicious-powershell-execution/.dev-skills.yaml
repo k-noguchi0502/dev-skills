@@ -1,0 +1,25 @@
+practices:
+- threat-hunting
+- mitre-attack
+- powershell
+- execution
+- t1059
+- amsi
+- proactive-detection
+reason: Hunt for suspicious PowerShell execution (T1059.001) such as encoded commands,
+  download cradles, AMSI bypass, and constrained language mode evasion using EDR telemetry
+  (CrowdStrike, Microsoft Defender for Endpoint), Sysmon, and SIEM queries (Splunk,
+  Elastic). Use when proactively threat hunting, triaging EDR/SIEM alerts, or scoping
+  an incident involving malicious PowerShell activity. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-t1003-credential-dumping-with-edr
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-suspicious-powershell-execution
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

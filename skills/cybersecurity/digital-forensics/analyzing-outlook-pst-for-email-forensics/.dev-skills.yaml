@@ -1,0 +1,28 @@
+practices:
+- email-forensics
+- pst
+- ost
+- outlook
+- mapi
+- email-headers
+- attachments
+- deleted-emails
+- libpff
+- eml-extraction
+reason: Parse Microsoft Outlook PST and OST files using libpff and pst-utils to extract
+  message content, headers, attachments, deleted items, and MAPI metadata, including
+  recovery of items from the Recoverable Items folder. Use when conducting email forensic
+  investigations, legal e-discovery, or incident response that requires reconstructing
+  communication patterns or tracing message routing from Outlook archives. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-prefetch-files-for-execution-history
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-outlook-pst-for-email-forensics
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

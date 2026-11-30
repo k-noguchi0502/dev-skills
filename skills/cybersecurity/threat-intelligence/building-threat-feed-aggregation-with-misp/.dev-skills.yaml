@@ -1,0 +1,25 @@
+practices:
+- misp
+- threat-feed
+- aggregation
+- indicator
+- sharing
+- correlation
+- siem-integration
+- threat-intelligence
+reason: Deploy MISP via Docker and configure feeds from sources like abuse.ch, AlienVault
+  OTX, and CIRCL to aggregate, correlate, and distribute threat intelligence, including
+  automated feed synchronization and STIX/TAXII-based integration with Splunk, Elasticsearch,
+  and SOAR platforms. Use when standing up centralized IOC management or wiring multi-source
+  threat feeds into a SIEM. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-threat-intelligence-platform
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-threat-feed-aggregation-with-misp
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

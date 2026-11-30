@@ -1,0 +1,24 @@
+practices:
+- siem
+- correlation-rules
+- apt-detection
+- lateral-movement
+- windows-event-logs
+- security-operations
+reason: Write multi-event correlation rules in Splunk SPL and Sigma format that detect
+  APT lateral movement by chaining Windows authentication events (4624, 4648), process
+  execution (4688, Sysmon Event 1), and network connections (Sysmon Event 3) across
+  hosts within sliding time windows. Use when building SIEM correlation searches to
+  surface multi-stage attack sequences that single-event detections miss, such as
+  pass-the-hash or lateral movement chains. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-siem-use-case-tuning
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-siem-correlation-rules-for-apt
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

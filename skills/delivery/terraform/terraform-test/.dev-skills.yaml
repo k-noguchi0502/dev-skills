@@ -1,0 +1,14 @@
+practices:
+- Terraform
+reason: Maintainer-written workflow for Terraform, vendored from https://github.com/hashicorp/agent-skills
+  at 5e30fa5c867b.
+reason_ja: HashiCorp 公式の Terraform 手順。
+relates_to:
+- name: infrastructure-as-code
+  because: Generated Terraform still needs a reviewed plan and a way back.
+source:
+  repository: https://github.com/hashicorp/agent-skills
+  revision: 5e30fa5c867ba6777c37e4206babfd08049c396f
+  path: plugins/terraform/skills/terraform-test
+  license: MPL-2.0
+  copyright: Copyright (c) HashiCorp, Inc.

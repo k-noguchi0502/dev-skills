@@ -1,0 +1,24 @@
+practices:
+- endpoint
+- edr
+- threat-hunting
+- defense-evasion
+- MITRE-ATT&CK
+- detection-engineering
+reason: Detects defense evasion techniques used by adversaries in endpoint logs including
+  log tampering, timestomping, process injection, and security tool disabling. Use
+  when investigating suspicious endpoint behavior, building detection rules for evasion
+  tactics, or conducting threat hunting for stealthy adversary activity. Activates
+  for requests involving evasion detection, defense evasion analysis, log tampering
+  detection, or MITRE ATT&CK TA0005. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-fileless-attacks-on-endpoints
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-evasion-techniques-in-endpoint-logs
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

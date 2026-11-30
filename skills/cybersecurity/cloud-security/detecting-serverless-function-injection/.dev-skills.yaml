@@ -1,0 +1,28 @@
+practices:
+- serverless-security
+- Lambda-injection
+- event-source-poisoning
+- OWASP-serverless
+- IAM-escalation
+- CloudTrail
+reason: Detects and prevents code injection attacks targeting serverless functions
+  (AWS Lambda, Azure Functions, Google Cloud Functions) through event source poisoning,
+  malicious layer injection, runtime command execution, and IAM privilege escalation
+  via function modification. The analyst combines static analysis of function code,
+  CloudTrail event correlation, runtime behavior monitoring, and IAM policy auditing
+  to identify injection vectors across the expanded serverless attack surface including
+  API Gateway, S3, SQS, DynamoDB Streams, and CloudWatch event triggers. Activates
+  for requests involving Lambda security assessment, serverless injection detection,
+  function event poisoning analysis, or serverless privilege escalation investigation.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-shadow-it-cloud-usage
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-serverless-function-injection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

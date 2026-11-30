@@ -1,0 +1,15 @@
+practices:
+- Prisma Postgres
+reason: Maintainer-written workflow for Prisma Postgres, vendored from https://github.com/prisma/skills
+  at b4bebffd0d0c so the agent follows the current tool instead of older training
+  data.
+reason_ja: Prisma Postgres を用意するか再利用し、アプリからクエリできるところまで繋ぐ。
+relates_to:
+- name: prisma-orm-setup
+  because: The database URL is consumed by the ORM setup.
+source:
+  repository: https://github.com/prisma/skills
+  revision: b4bebffd0d0c3499c3d342f69380886a28e28880
+  path: prisma-postgres-setup
+  license: MIT
+  copyright: Copyright (c) 2025 Prisma

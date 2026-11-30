@@ -1,0 +1,23 @@
+practices:
+- endpoint
+- osquery
+- endpoint-monitoring
+- threat-hunting
+- fleet-management
+reason: Deploys and configures osquery for real-time endpoint monitoring using SQL-based
+  queries to inspect running processes, open ports, installed software, and system
+  configuration. Use when building visibility into endpoint state, threat hunting
+  across fleet, or implementing compliance monitoring. Activates for requests involving
+  osquery deployment, endpoint visibility, fleet management, or SQL-based endpoint
+  querying. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-evasion-techniques-in-endpoint-logs
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-osquery-for-endpoint-monitoring
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,15 @@
+practices:
+- Packer
+- AWS AMI
+reason: Maintainer-written workflow for Packer, AWS AMI, vendored from https://github.com/hashicorp/agent-skills
+  at 5e30fa5c867b.
+reason_ja: HashiCorp Packer で AWS AMI を作る公式手順。
+relates_to:
+- name: container-image
+  because: An AMI is an image build and follows the same provenance rules.
+source:
+  repository: https://github.com/hashicorp/agent-skills
+  revision: 5e30fa5c867ba6777c37e4206babfd08049c396f
+  path: plugins/packer/skills/aws-ami-builder
+  license: MPL-2.0
+  copyright: Copyright (c) HashiCorp, Inc.

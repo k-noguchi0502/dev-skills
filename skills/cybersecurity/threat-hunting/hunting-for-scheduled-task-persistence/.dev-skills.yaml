@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- scheduled-tasks
+- persistence
+- t1053
+- proactive-detection
+reason: Runs a hypothesis-driven threat hunt for Windows Scheduled Task persistence
+  (T1053), guiding SIEM/EDR queries against task creation events (e.g. Event ID 4698),
+  suspicious task actions, and unusual scheduling patterns. Use when hunting for scheduled-task
+  persistence, after threat intel flags related campaigns, during incident response,
+  or when alerts fire on schtasks/at.exe activity. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-shadow-copy-deletion
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-scheduled-task-persistence
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

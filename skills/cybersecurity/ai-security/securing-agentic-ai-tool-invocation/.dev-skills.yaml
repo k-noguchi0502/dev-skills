@@ -1,0 +1,26 @@
+practices:
+- ai-security
+- agentic-ai
+- least-privilege
+- tool-allowlisting
+- human-in-the-loop
+- nemo-guardrails
+- identity-binding
+- owasp-agentic
+reason: Implements defense-in-depth controls at an AI agent's tool-invocation boundary
+  using tool allowlisting, least-privilege identity binding, NeMo Guardrails policy
+  enforcement, human-in-the-loop approval, and audit logging. Use when hardening an
+  agent that calls tools with real side effects (email, payments, file writes, code
+  execution), mapping OWASP Agentic AI Top 10 controls, or bounding prompt-injection
+  blast radius. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-for-system-prompt-leakage
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/securing-agentic-ai-tool-invocation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

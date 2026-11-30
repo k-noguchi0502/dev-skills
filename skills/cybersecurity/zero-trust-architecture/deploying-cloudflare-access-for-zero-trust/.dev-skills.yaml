@@ -1,0 +1,24 @@
+practices:
+- cloudflare
+- cloudflare-access
+- zero-trust
+- cloudflare-tunnel
+- warp
+- ztna
+- cloudflare-one
+reason: Deploys Cloudflare Access with Cloudflare Tunnel for zero trust access to
+  self-hosted apps, configuring identity-aware policies, device posture checks, and
+  WARP client enrollment as a VPN replacement. Use when replacing VPN with Cloudflare
+  One, exposing internal apps without open inbound ports, or securing contractor/third-party
+  access to specific applications. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: deploying-palo-alto-prisma-access-zero-trust
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-cloudflare-access-for-zero-trust
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

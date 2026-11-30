@@ -1,0 +1,25 @@
+practices:
+- devsecops
+- cicd
+- iac-security
+- checkov
+- tfsec
+- terraform
+- secure-sdlc
+reason: Implements automated security scanning for Infrastructure as Code using Checkov,
+  tfsec, and KICS to detect misconfigurations in Terraform, CloudFormation, Kubernetes
+  manifests, and Helm charts, plus policy-based governance and CI/CD integration.
+  Use when validating cloud infrastructure before deployment or blocking insecure
+  changes (public S3 buckets, open security groups) in pull requests. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-policy-as-code-with-open-policy-agent
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-infrastructure-as-code-security-scanning
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

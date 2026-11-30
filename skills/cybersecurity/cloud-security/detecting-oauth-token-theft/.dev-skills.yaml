@@ -1,0 +1,26 @@
+practices:
+- oauth
+- token-theft
+- azure-ad
+- entra-id
+- conditional-access
+- token-replay
+- identity-security
+- PRT
+reason: Detect and respond to OAuth token theft and replay in Microsoft Entra ID (Azure
+  AD), covering access token theft, refresh token replay, Primary Refresh Token (PRT)
+  abuse, pass-the-cookie attacks, and Token Protection conditional access policies.
+  Use for impossible-travel or anomalous token-usage alerts, suspected session hijacking,
+  sign-in log analysis, or configuring token-binding defenses in Azure/M365. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-s3-data-exfiltration-attempts
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-oauth-token-theft
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

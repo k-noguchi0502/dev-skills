@@ -1,0 +1,25 @@
+practices:
+- jwt
+- json-web-token
+- algorithm-confusion
+- authentication-bypass
+- token-forgery
+- kid-injection
+- jku-attack
+reason: Tests JWT implementations for algorithm confusion, "none" algorithm bypass,
+  kid/jku parameter injection, and weak secret exploitation using jwt_tool and Burp
+  Suite's JWT Editor extension, aiming to achieve authentication bypass and privilege
+  escalation. Use when assessing JWT-based auth/session management, OAuth2/OIDC token
+  handling, or SSO systems during a security engagement. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-for-open-redirect-vulnerabilities
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-for-json-web-token-vulnerabilities
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

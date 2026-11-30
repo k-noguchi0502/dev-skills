@@ -1,0 +1,28 @@
+practices:
+- sqlite
+- database-forensics
+- freelist
+- wal
+- write-ahead-log
+- browser-history
+- mobile-forensics
+- deleted-records
+- b-tree
+- unallocated-space
+reason: Performs forensic analysis of SQLite databases by examining B-tree page structures,
+  recovering deleted records from freelist pages and Write-Ahead Log (WAL) files,
+  decoding encoded timestamps, and extracting evidence from browser history, messaging
+  apps, and mobile device databases. Use when recovering deleted or unallocated data
+  from a SQLite database during digital forensics or mobile/browser evidence analysis.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-steganography-detection
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-sqlite-database-forensics
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

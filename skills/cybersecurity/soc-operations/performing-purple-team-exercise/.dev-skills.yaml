@@ -1,0 +1,25 @@
+practices:
+- soc
+- purple-team
+- red-team
+- blue-team
+- mitre-attack
+- adversary-emulation
+- detection-validation
+reason: Performs purple team exercises by coordinating red team adversary emulation
+  with blue team detection validation using MITRE ATT&CK-mapped attack scenarios,
+  real-time detection testing, and collaborative gap remediation. Use when SOC teams
+  need to validate detection capabilities, improve analyst skills, and close detection
+  gaps through structured offensive-defensive collaboration. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-red-team-phishing-with-gophish
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-purple-team-exercise
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

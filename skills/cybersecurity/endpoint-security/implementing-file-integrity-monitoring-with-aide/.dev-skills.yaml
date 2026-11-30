@@ -1,0 +1,25 @@
+practices:
+- aide
+- file-integrity
+- hids
+- baseline
+- intrusion-detection
+- compliance
+- linux-security
+reason: Configures AIDE (Advanced Intrusion Detection Environment) for file integrity
+  monitoring on Linux, covering baseline database creation, scheduled integrity checks
+  via cron, change detection, and alerting on unauthorized modifications. Use when
+  setting up host-based file integrity monitoring, detecting unauthorized file changes,
+  or meeting compliance requirements for FIM on Linux systems. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-memory-protection-with-dep-aslr
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-file-integrity-monitoring-with-aide
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

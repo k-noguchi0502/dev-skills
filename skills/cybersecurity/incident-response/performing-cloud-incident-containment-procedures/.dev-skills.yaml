@@ -1,0 +1,26 @@
+practices:
+- cloud-security
+- incident-containment
+- aws
+- azure
+- gcp
+- cloud-forensics
+- credential-revocation
+- network-isolation
+reason: Execute cloud-native incident containment across AWS, Azure, and GCP using
+  platform CLIs to revoke or disable compromised IAM credentials, isolate resources
+  with security groups and network ACLs, and preserve forensic evidence via snapshots.
+  Use when responding to a cloud security incident that requires stopping lateral
+  movement while keeping evidence intact for later investigation. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-disk-forensics-investigation
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-cloud-incident-containment-procedures
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

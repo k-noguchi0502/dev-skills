@@ -1,0 +1,17 @@
+practices:
+- visual design
+- typography
+reason: Maintainer-written workflow for visual design, typography, vendored from https://github.com/anthropics/skills
+  at e4bb5d960d87 so the agent follows the current tool instead of older training
+  data.
+reason_ja: 画面をありきたりな見た目にしないための、Anthropic のデザイン手順。
+relates_to:
+- name: frontend-ui
+  because: Visual direction does not replace states, keyboard use, or the component
+    structure.
+source:
+  repository: https://github.com/anthropics/skills
+  revision: e4bb5d960d87126ff3b3a8af1a104b7db67560ba
+  path: skills/frontend-design
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic, PBC

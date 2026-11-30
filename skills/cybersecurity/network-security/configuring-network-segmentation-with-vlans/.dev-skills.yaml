@@ -1,0 +1,23 @@
+practices:
+- network-security
+- vlan
+- network-segmentation
+- switch-security
+- 802.1q
+reason: Designs and implements VLAN-based (802.1Q) network segmentation on managed
+  switches to isolate zones such as corporate, servers, DMZ, guest, and IoT, and to
+  limit lateral movement paths. Use when segmenting an enterprise network into isolated
+  security zones, meeting compliance mandates (PCI-DSS, HIPAA, SOC 2) for network
+  isolation, or reducing blast radius from a security incident. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: configuring-pfsense-firewall-rules
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/configuring-network-segmentation-with-vlans
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

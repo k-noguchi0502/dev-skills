@@ -1,0 +1,26 @@
+practices:
+- zero-trust
+- tailscale
+- wireguard
+- mesh-vpn
+- ztna
+- peer-to-peer
+- acl
+- identity-aware
+- headscale
+reason: Deploys and configures Tailscale (or self-hosted Headscale) as a WireGuard-based
+  zero trust mesh VPN, setting up identity-aware ACLs, exit nodes, subnet routers,
+  and MagicDNS for encrypted peer-to-peer connectivity. Use when replacing traditional
+  VPN servers with an identity-authenticated mesh network or enforcing granular per-device
+  access control lists. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-beyondcorp-zero-trust-access-model
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-tailscale-for-zero-trust-vpn
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,26 @@
+practices:
+- digital-forensics
+- eric-zimmerman
+- registry-forensics
+- prefetch
+- shellbags
+- mft
+- dfir
+- artifact-parsing
+reason: Parse Windows forensic artifacts—$MFT/$J (MFTECmd), Prefetch (PECmd), registry
+  hives (RECmd), shellbags, and Amcache—into normalized CSV/JSON with Eric Zimmerman's
+  EZ Tools, then load results into Timeline Explorer for analysis. Use during DFIR/incident-response
+  investigations, after triage collection (e.g. with KAPE), to establish program execution,
+  file/folder access, and persistence evidence from acquired forensic images. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-cloud-forensics-investigation
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/parsing-artifacts-with-eric-zimmerman-tools
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- ethereum
+- solidity
+- smart-contract
+- slither
+- mythril
+- blockchain
+- defi
+- audit
+reason: Perform static and symbolic analysis of Solidity smart contracts using Slither
+  and Mythril to detect reentrancy, integer overflow, access control, and other vulnerability
+  classes before deployment to Ethereum mainnet. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: ブロックチェーンセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: auditing-foundry-smart-contract-security
+  because: Same Blockchain security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-ethereum-smart-contract-vulnerabilities
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

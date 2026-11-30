@@ -1,0 +1,16 @@
+practices:
+- Next.js
+- dev server
+reason: Maintainer-written workflow for Next.js, dev server, vendored from https://github.com/vercel/next.js
+  at 14884b3cbe69 so the agent follows the current tool instead of older training
+  data.
+reason_ja: Next.js の変更を、起動中の開発サーバとブラウザで確かめる公式手順。
+relates_to:
+- name: react-components
+  because: The UI under test is still a React component.
+source:
+  repository: https://github.com/vercel/next.js
+  revision: 14884b3cbe697d0f2b7fbe63033913974d771ea5
+  path: skills/next-dev-loop
+  license: MIT
+  copyright: Copyright (c) 2025 Vercel, Inc.

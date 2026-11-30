@@ -1,0 +1,21 @@
+practices:
+- network-security
+- lateral-movement
+- threat-detection
+- siem
+- pass-the-hash
+reason: Identifies lateral movement techniques in enterprise networks by analyzing
+  authentication logs, network flows, SMB traffic, and RDP sessions using Zeek, Velociraptor,
+  and SIEM correlation rules to detect attackers moving between systems. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-lateral-movement-with-zeek
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-lateral-movement-in-network
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- forensics
+- disk-imaging
+- evidence-acquisition
+- dd
+- dcfldd
+- hash-verification
+reason: Create forensically sound bit-for-bit disk images with dd or dcfldd on a Linux
+  forensic workstation, preserving evidence integrity through hash verification (MD5/SHA)
+  during acquisition. Use when imaging a suspect drive, USB device, or memory card
+  for investigation, preserving volatile disk evidence during incident response, or
+  producing a verified copy for legal or law-enforcement proceedings before any destructive
+  analysis. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-browser-forensics-with-hindsight
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/acquiring-disk-image-with-dd-and-dcfldd
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

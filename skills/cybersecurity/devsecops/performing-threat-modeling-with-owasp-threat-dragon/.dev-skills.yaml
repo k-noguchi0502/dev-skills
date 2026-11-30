@@ -1,0 +1,25 @@
+practices:
+- threat-modeling
+- owasp
+- threat-dragon
+- stride
+- linddun
+- secure-design
+- dfd
+- data-flow
+reason: Uses OWASP Threat Dragon (web or desktop) to build data flow diagrams, identify
+  threats with STRIDE, LINDDUN, CIA, DIE, or PLOT4ai methodologies via its auto-generation
+  rule engine, and produce PDF threat model reports. Use during secure design review
+  of an application architecture to build a formal threat model and document mitigations
+  for GRC compliance. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: scanning-containers-with-trivy-in-cicd
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-threat-modeling-with-owasp-threat-dragon
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

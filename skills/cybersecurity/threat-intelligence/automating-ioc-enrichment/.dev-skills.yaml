@@ -1,0 +1,28 @@
+practices:
+- SOAR
+- enrichment
+- IOC
+- Cortex-XSOAR
+- Splunk-SOAR
+- VirusTotal
+- automation
+- CTI
+- NIST-CSF
+reason: Automates the enrichment of raw indicators of compromise with multi-source
+  threat intelligence context using SOAR platforms, Python pipelines, or TIP playbooks
+  to reduce analyst triage time and standardize enrichment outputs. Use when building
+  automated enrichment workflows integrated with SIEM alerts, email submission pipelines,
+  or bulk IOC processing from threat feeds. Activates for requests involving SOAR
+  enrichment, Cortex XSOAR, Splunk SOAR, TheHive, Python enrichment pipelines, or
+  automated IOC processing. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-adversary-infrastructure-tracking-system
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/automating-ioc-enrichment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

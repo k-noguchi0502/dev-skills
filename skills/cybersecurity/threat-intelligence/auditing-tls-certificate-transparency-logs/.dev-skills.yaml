@@ -1,0 +1,25 @@
+practices:
+- certificate-transparency
+- CT-logs
+- crt-sh
+- subdomain-discovery
+- TLS-monitoring
+- RFC-6962
+reason: Monitors Certificate Transparency (CT) logs to detect unauthorized certificate
+  issuance, discover subdomains via CT data, and alert on suspicious certificate activity
+  for owned domains. Uses the crt.sh API and direct CT log querying based on RFC 6962
+  to build continuous monitoring pipelines that catch rogue certificates, track CA
+  behavior, and map the external attack surface. Activates for requests involving
+  certificate transparency monitoring, CT log auditing, subdomain discovery via certificates,
+  or certificate issuance alerting. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: automating-ioc-enrichment
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/auditing-tls-certificate-transparency-logs
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

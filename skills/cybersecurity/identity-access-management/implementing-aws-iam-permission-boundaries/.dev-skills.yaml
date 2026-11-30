@@ -1,0 +1,24 @@
+practices:
+- aws
+- iam
+- permission-boundaries
+- least-privilege
+- delegation
+- cloud-security
+reason: Configures AWS IAM permission boundaries that cap the maximum permissions
+  an identity-based policy can grant to a user or role, so effective permissions are
+  the intersection of the identity policy and the boundary even if the policy grants
+  AdministratorAccess. Use when letting security teams delegate IAM role and policy
+  creation to developers for self-service while enforcing least-privilege ceilings
+  and preventing privilege escalation. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-azure-ad-privileged-identity-management
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-aws-iam-permission-boundaries
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

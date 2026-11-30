@@ -1,0 +1,23 @@
+practices:
+- microsoft-sentinel
+- cloud-siem
+- kql-queries
+- soar-automation
+- threat-detection
+reason: Deploy Microsoft Sentinel as a cloud-native SIEM/SOAR by configuring multi-cloud
+  data connectors (AWS, Azure, GCP), writing KQL detection and hunting queries, and
+  building automated Logic Apps response playbooks. Use when establishing a centralized
+  SOC for multi-cloud environments, migrating from a legacy SIEM, or performing petabyte-scale
+  threat hunting; not for AWS-only setups where Security Hub/GuardDuty suffice or
+  for endpoint EDR needs. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-cloud-penetration-testing
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-cloud-siem-with-sentinel
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

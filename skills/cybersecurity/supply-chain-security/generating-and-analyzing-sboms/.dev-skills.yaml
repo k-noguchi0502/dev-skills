@@ -1,0 +1,25 @@
+practices:
+- supply-chain-security
+- sbom
+- cyclonedx
+- spdx
+- syft
+- grype
+- vulnerability-management
+- devsecops
+reason: Generate CycloneDX and SPDX SBOMs from container images and filesystems with
+  Syft, correlate them to CVEs with Grype, and sign/attest them with Cosign. Use when
+  you need a machine-readable dependency inventory for supply-chain risk, want to
+  scan images or SBOMs for known vulnerabilities, or are embedding SBOM generation
+  and vulnerability gating into CI/CD. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: サプライチェーンセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-sigstore-for-software-signing
+  because: Same Supply chain security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/generating-and-analyzing-sboms
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- kill-chain
+- Lockheed-Martin
+- MITRE-ATT&CK
+- intrusion-analysis
+- defense-in-depth
+- NIST-CSF
+reason: Analyzes intrusion activity against the Lockheed Martin Cyber Kill Chain framework
+  to identify which phases an adversary has completed, where defenses succeeded or
+  failed, and what controls would have interrupted the attack at earlier phases. Use
+  when conducting post-incident analysis, building prevention-focused security controls,
+  or mapping detection gaps to kill chain phases. Activates for requests involving
+  kill chain analysis, intrusion kill chain, attack phase mapping, or Lockheed Martin
+  kill chain framework. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-indicators-of-compromise
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-cyber-kill-chain
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

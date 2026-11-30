@@ -1,0 +1,26 @@
+practices:
+- opencti
+- threat-intelligence
+- stix2
+- pycti
+- knowledge-graph
+- threat-modeling
+- mitre-attack
+- cti
+reason: Deploy OpenCTI (Filigran) via Docker Compose and use the pycti Python client
+  to model threat actors, intrusion sets, campaigns, and indicators as a STIX 2.1
+  knowledge graph with relationships (uses, attributed-to, targets). Use when building
+  a centralized threat-intel knowledge base, correlating IOCs from multiple feeds
+  into one adversary graph, or producing STIX bundles for detection engineering. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: monitoring-darkweb-sources
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/modeling-threats-with-opencti
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

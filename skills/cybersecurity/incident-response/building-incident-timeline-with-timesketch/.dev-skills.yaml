@@ -1,0 +1,25 @@
+practices:
+- timesketch
+- timeline-analysis
+- forensic-timeline
+- plaso
+- dfir
+- incident-investigation
+- collaborative-forensics
+reason: Build collaborative forensic incident timelines using Timesketch to ingest,
+  normalize, and analyze multi-source event data (including Plaso output) for attack
+  chain reconstruction and investigation documentation. Use when reconstructing the
+  sequence of events during an incident investigation or when multiple analysts need
+  to jointly tag, annotate, and search a shared DFIR timeline. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-malware-incident-communication-template
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/building-incident-timeline-with-timesketch
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

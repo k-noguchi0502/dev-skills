@@ -1,0 +1,21 @@
+practices:
+- threat-hunting
+- mitre-attack
+- c2
+- beaconing
+- network-analysis
+- proactive-detection
+reason: Detect C2 beaconing patterns in network traffic using frequency analysis,
+  jitter detection, and domain reputation to identify compromised endpoints communicating
+  with adversary infrastructure. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-data-exfiltration-indicators
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-command-and-control-beaconing
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

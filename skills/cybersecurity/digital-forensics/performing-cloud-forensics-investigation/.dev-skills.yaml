@@ -1,0 +1,25 @@
+practices:
+- forensics
+- cloud-forensics
+- aws
+- azure
+- gcp
+- incident-response
+- log-analysis
+reason: Collect and analyze cloud forensic evidence using AWS CLI, Azure CLI, or gcloud
+  to snapshot volumes, capture instance metadata and security group configurations,
+  and preserve cloud-native logs (CloudTrail, Activity Log, Audit Log). Use when investigating
+  a suspected breach in AWS, Azure, or GCP, tracing unauthorized access through API
+  logs, or analyzing a compromised VM, container, or serverless function. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-cloud-storage-forensic-acquisition
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-cloud-forensics-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- threat-intelligence
+- misp
+- threat-landscape
+- ioc-analysis
+- cti
+- threat-sharing
+reason: Query a MISP (Malware Information Sharing Platform) instance via PyMISP to
+  compute event statistics, IOC type breakdowns, threat actor galaxy clusters, and
+  tag trends, and generate threat landscape reports with temporal trends. Use when
+  asked to analyze threat intelligence data, summarize top threat actors or malware
+  families, or produce a CTI landscape report from MISP events. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-typosquatting-domains-with-dnstwist
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-threat-landscape-with-misp
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

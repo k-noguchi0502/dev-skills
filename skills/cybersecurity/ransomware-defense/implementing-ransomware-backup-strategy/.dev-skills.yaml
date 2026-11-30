@@ -1,0 +1,23 @@
+practices:
+- ransomware
+- backup
+- incident-response
+- defense
+- recovery
+- immutable-storage
+reason: Designs a ransomware-resilient backup strategy using the 3-2-1-1-0 methodology
+  (3 copies, 2 media types, 1 offsite, 1 immutable/air-gapped, 0 restore errors),
+  configuring RPO/RTO-aligned schedules, isolating backup credentials, and automating
+  restore testing. Use when planning ransomware backup resilience or air-gapped/immutable
+  backup architecture. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ランサムウェア対策の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-ransomware-kill-switch-detection
+  because: Same Ransomware defense subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-ransomware-backup-strategy
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- siem
+- detection-engineering
+- false-positive-reduction
+- splunk
+- elastic
+- alert-tuning
+- soc
+reason: Tune SIEM detection rules in Splunk and Elastic to reduce false positives
+  by analyzing alert volumes, creating context-aware exclusion lists, adjusting thresholds
+  against environmental baselines, and measuring precision/recall efficacy metrics.
+  Use when a SOC is drowning in noisy alerts and needs to tune correlation searches
+  or detection rules, or when measuring and reporting alert-to-incident conversion
+  rates. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-siem-use-cases-for-detection
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-siem-use-case-tuning
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

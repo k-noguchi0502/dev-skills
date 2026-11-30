@@ -1,0 +1,26 @@
+practices:
+- waf-bypass
+- waf-evasion
+- sql-injection
+- xss
+- payload-obfuscation
+- encoding-bypass
+- web-security
+reason: Bypasses Web Application Firewall protections using encoding tricks, HTTP
+  method manipulation, parameter pollution, and payload obfuscation to smuggle SQL
+  injection, XSS, and other exploit payloads past WAF detection rules. Use when a
+  confirmed vulnerability is blocked by a WAF, during penetration tests or red team
+  engagements requiring bypass of perimeter security controls, or when evaluating
+  WAF rule effectiveness and bypass resistance. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-web-cache-deception-attack
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-web-application-firewall-bypass
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

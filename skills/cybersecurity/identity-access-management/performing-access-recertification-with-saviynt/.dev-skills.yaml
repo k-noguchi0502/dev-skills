@@ -1,0 +1,24 @@
+practices:
+- saviynt
+- access-recertification
+- identity-governance
+- compliance
+- certification-campaign
+- iga
+reason: Configure and execute access recertification campaigns in Saviynt Enterprise
+  Identity Cloud to validate user entitlements, revoke excessive access, and maintain
+  compliance with SOX, SOC 2, and HIPAA. Use when launching or managing certification
+  campaigns for users/entitlements, remediating access review findings, or documenting
+  identity governance evidence for an audit. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-access-review-and-certification
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-access-recertification-with-saviynt
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

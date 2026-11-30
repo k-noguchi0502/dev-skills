@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- scheduled-tasks
+- persistence
+- mitre-t1053-005
+- windows
+- endpoint-detection
+reason: Hunts for adversary persistence and execution via Windows scheduled tasks
+  (T1053.005) by analyzing Security Event ID 4698 task-creation events, suspicious
+  task properties, and unusual execution patterns from schtasks.exe/at.exe. Use after
+  detecting schtasks or at.exe in process creation logs, during incident response
+  to enumerate persistence on compromised hosts, or when Event ID 4698 fires for an
+  unusual task. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-t1098-account-manipulation
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-suspicious-scheduled-tasks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

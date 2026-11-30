@@ -1,0 +1,16 @@
+practices:
+- Prisma Client
+reason: Maintainer-written workflow for Prisma Client, vendored from https://github.com/prisma/skills
+  at b4bebffd0d0c so the agent follows the current tool instead of older training
+  data.
+reason_ja: Prisma Client のクエリ、フィルタ、クライアントメソッドの公式リファレンス。
+relates_to:
+- name: sql-query
+  because: Client queries still need explicit columns, parameters, and a look at the
+    plan.
+source:
+  repository: https://github.com/prisma/skills
+  revision: b4bebffd0d0c3499c3d342f69380886a28e28880
+  path: prisma-client-api
+  license: MIT
+  copyright: Copyright (c) 2025 Prisma

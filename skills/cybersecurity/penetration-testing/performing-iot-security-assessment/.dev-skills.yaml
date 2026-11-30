@@ -1,0 +1,24 @@
+practices:
+- IoT-security
+- firmware-analysis
+- embedded-systems
+- hardware-hacking
+- UART-JTAG
+reason: Performs comprehensive security assessments of IoT devices and their ecosystems
+  by testing hardware interfaces, firmware, network communications, cloud APIs, and
+  companion mobile applications. The tester uses firmware extraction and analysis,
+  hardware debugging via UART and JTAG, network protocol analysis, and runtime exploitation
+  to identify vulnerabilities across all layers of the IoT stack. Activates for requests
+  involving IoT security testing, embedded device assessment, firmware security analysis,
+  or smart device penetration testing. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-privilege-escalation-assessment
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-iot-security-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

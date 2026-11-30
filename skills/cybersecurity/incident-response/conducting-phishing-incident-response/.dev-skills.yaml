@@ -1,0 +1,23 @@
+practices:
+- phishing-response
+- email-security
+- credential-compromise
+- email-header-analysis
+- mailbox-remediation
+reason: Respond to phishing incidents by analyzing reported emails, extracting indicators,
+  sandboxing URLs/attachments, assessing credential compromise, quarantining malicious
+  messages organization-wide, and remediating affected accounts. Use when investigating
+  a reported phishing or credential-phishing email, a suspected spearphishing incident,
+  or when a mailbox-wide purge and account remediation is needed. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-post-incident-lessons-learned
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-phishing-incident-response
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,27 @@
+practices:
+- apigee
+- api-gateway
+- threat-protection
+- json-threat-protection
+- xml-threat-protection
+- spike-arrest
+- oauth2
+- google-cloud
+- owasp-api-top-10
+reason: Implements API threat protection using Google Apigee reverse-proxy policies,
+  including JSON/XML threat protection, OAuth 2.0 enforcement, SpikeArrest rate limiting,
+  regex-based threat detection, and Advanced API Security for detecting malicious
+  clients. Use when shielding APIs proxied through Apigee against OWASP API Security
+  Top 10 threats and malicious client abuse patterns. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-api-fuzzing-with-restler
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-api-threat-protection-with-apigee
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

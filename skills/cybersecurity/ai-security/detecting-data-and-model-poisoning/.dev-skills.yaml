@@ -1,0 +1,27 @@
+practices:
+- ai-security
+- data-poisoning
+- model-backdoor
+- ml-supply-chain
+- adversarial-robustness-toolbox
+- activation-clustering
+- spectral-signatures
+- model-integrity
+reason: Identify poisoned training data and backdoored ML models across the pipeline
+  using IBM's Adversarial Robustness Toolbox (activation clustering, spectral signatures,
+  trigger reconstruction), Cleanlab for label-quality issues, and supply-chain checks
+  like weight-hash verification and safetensors enforcement. Use before training or
+  deploying on third-party/user-contributed data or downloaded checkpoints, during
+  ML supply-chain reviews, or when investigating model misbehavior tied to specific
+  inputs (suspected backdoor trigger). Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-indirect-prompt-injection
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-data-and-model-poisoning
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

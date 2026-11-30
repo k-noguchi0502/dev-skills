@@ -1,0 +1,14 @@
+practices:
+- AWS
+reason: Maintainer-written workflow for AWS, vendored from https://github.com/awslabs/agent-plugins
+  at a8eea0d04773.
+reason_ja: AWS 公式（awslabs）の構築・デプロイ手順。
+relates_to:
+- name: infrastructure-as-code
+  because: AWS resources are still infrastructure and need a reviewed change.
+source:
+  repository: https://github.com/awslabs/agent-plugins
+  revision: a8eea0d04773bbcbcf4ca5376ff1026e5f625b7e
+  path: plugins/databases-on-aws/skills/dsql
+  license: Apache-2.0
+  copyright: Copyright Amazon.com, Inc. or its affiliates

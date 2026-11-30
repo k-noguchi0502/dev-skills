@@ -1,0 +1,29 @@
+practices:
+- container-drift
+- runtime-security
+- immutable-containers
+- falco
+- kubernetes
+- container-security
+- drift-detection
+- microsoft-defender
+reason: 'Detects unauthorized runtime drift in containers by monitoring binary execution,
+  filesystem changes, and configuration deviation from the original immutable image,
+  using Falco and Microsoft Defender for Containers. Use when validating immutable-infrastructure
+  controls, hunting for unexpected package installs or binaries written inside a running
+  container, or determining whether a container diverged from the image it was built
+  from. Keywords: drift, immutable infrastructure, new binary executed, package install,
+  image mismatch, Falco. Do not use for detecting breakout from the container to the
+  host - use detecting-container-escape-attempts. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-container-escape-attempts
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-container-drift-at-runtime
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

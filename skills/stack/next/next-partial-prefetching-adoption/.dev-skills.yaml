@@ -1,0 +1,16 @@
+practices:
+- Next.js
+- prefetch
+reason: Maintainer-written workflow for Next.js, prefetch, vendored from https://github.com/vercel/next.js
+  at 14884b3cbe69 so the agent follows the current tool instead of older training
+  data.
+reason_ja: Next.js の部分プリフェッチを導入する公式手順。
+relates_to:
+- name: next-cache-components-adoption
+  because: Prefetching builds on the same Cache Components model.
+source:
+  repository: https://github.com/vercel/next.js
+  revision: 14884b3cbe697d0f2b7fbe63033913974d771ea5
+  path: skills/next-partial-prefetching-adoption
+  license: MIT
+  copyright: Copyright (c) 2025 Vercel, Inc.

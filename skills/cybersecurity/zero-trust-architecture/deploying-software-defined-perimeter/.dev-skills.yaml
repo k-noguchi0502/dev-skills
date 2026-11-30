@@ -1,0 +1,23 @@
+practices:
+- zero-trust
+- sdp
+- software-defined-perimeter
+- network-access
+- ztna
+reason: Deploys a Software-Defined Perimeter per the CSA v2.0 specification, configuring
+  Single Packet Authorization, mutual TLS, and SDP controller/gateway components to
+  enforce zero trust network access. Use when building or hardening zero trust network
+  architecture, implementing SPA-based "invisible" infrastructure that cloaks services
+  from unauthenticated scanning, or meeting compliance requirements for zero trust
+  network access. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: deploying-tailscale-for-zero-trust-vpn
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/deploying-software-defined-perimeter
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

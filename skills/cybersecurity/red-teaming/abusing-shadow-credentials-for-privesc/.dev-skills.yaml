@@ -1,0 +1,26 @@
+practices:
+- red-team
+- active-directory
+- shadow-credentials
+- pywhisker
+- certipy
+- pkinit
+- key-credential-link
+- privilege-escalation
+reason: Take over Active Directory accounts by writing attacker-controlled public
+  keys to msDS-KeyCredentialLink (Shadow Credentials) with pyWhisker, Whisker, or
+  Certipy, then authenticate via PKINIT to recover the target's NT hash without a
+  password reset. Use when BloodHound shows GenericWrite/GenericAll/AddKeyCredentialLink
+  over a target, as a stealthier alternative to ForceChangePassword, during authorized
+  red-team engagements. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: building-c2-infrastructure-with-sliver-framework
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/abusing-shadow-credentials-for-privesc
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

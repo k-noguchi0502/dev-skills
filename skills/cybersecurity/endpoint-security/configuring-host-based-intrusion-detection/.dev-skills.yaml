@@ -1,0 +1,25 @@
+practices:
+- endpoint
+- HIDS
+- Wazuh
+- OSSEC
+- file-integrity-monitoring
+- intrusion-detection
+reason: Configures host-based intrusion detection systems (HIDS) to monitor endpoint
+  file integrity, system calls, and configuration changes for security violations.
+  Use when deploying OSSEC, Wazuh, or AIDE for endpoint monitoring, building file
+  integrity monitoring (FIM) policies, or meeting compliance requirements for change
+  detection. Activates for requests involving HIDS configuration, file integrity monitoring,
+  OSSEC/Wazuh deployment, or host-based detection. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: configuring-windows-defender-advanced-settings
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/configuring-host-based-intrusion-detection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

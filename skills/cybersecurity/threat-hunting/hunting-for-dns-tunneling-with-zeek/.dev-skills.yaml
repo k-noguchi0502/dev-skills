@@ -1,0 +1,25 @@
+practices:
+- threat-hunting
+- dns-tunneling
+- zeek
+- data-exfiltration
+- covert-channel
+- mitre-t1071-004
+- network-monitoring
+reason: Detects DNS tunneling and covert-channel data exfiltration by analyzing Zeek
+  dns.log for high-entropy subdomain queries, excessive query volume, abnormally long
+  query lengths, and unusual DNS record types (TXT/NULL/CNAME). Use when hunting for
+  DNS-based data exfiltration or C2 covert channels in network traffic, or when triaging
+  suspicious DNS query volume/patterns surfaced by Zeek logs. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-domain-fronting-c2-traffic
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-dns-tunneling-with-zeek
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

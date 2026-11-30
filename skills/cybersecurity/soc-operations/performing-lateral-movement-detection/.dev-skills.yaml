@@ -1,0 +1,29 @@
+practices:
+- soc
+- lateral-movement
+- mitre-attack
+- pass-the-hash
+- psexec
+- wmi
+- rdp
+- smb
+- detection
+reason: Detects lateral movement techniques including Pass-the-Hash, PsExec, WMI execution,
+  RDP pivoting, and SMB-based spreading by correlating Windows Security/Sysmon event
+  logs, network flow data (NetFlow/Zeek), and endpoint telemetry in a SIEM, mapped
+  to MITRE ATT&CK Lateral Movement (TA0008) techniques with sample SPL detection queries.
+  Use when a SOC team needs to detect attackers pivoting between internal systems
+  after initial compromise, trace an attacker's movement path during an incident investigation,
+  or build detection engineering rules for TA0008; not for detecting initial access
+  or external attacks. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-log-source-onboarding-in-siem
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-lateral-movement-detection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- cloud-security
+- aws
+- lambda
+- iam
+- least-privilege
+- execution-roles
+reason: Hardens AWS Lambda execution roles by writing least-privilege IAM policies,
+  applying permission boundaries, restricting resource-based policies, validating
+  permissions with IAM Access Analyzer, and enforcing role scoping through SCPs. Use
+  when deploying new Lambda functions, remediating overly permissive Lambda roles
+  found in an audit, or building reusable least-privilege IAM role templates for serverless
+  teams. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: securing-azure-with-microsoft-defender
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/securing-aws-lambda-execution-roles
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

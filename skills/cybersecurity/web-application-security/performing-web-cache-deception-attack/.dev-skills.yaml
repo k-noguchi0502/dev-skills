@@ -1,0 +1,25 @@
+practices:
+- web-cache-deception
+- cdn-attack
+- cache-poisoning
+- path-normalization
+- cloudflare
+- cache-key
+- static-resource
+reason: Executes web cache deception attacks by exploiting path normalization discrepancies
+  between CDN/reverse-proxy caching layers (Cloudflare, Akamai, Varnish, Nginx) and
+  origin servers to cache and retrieve sensitive authenticated content. Use when testing
+  applications behind CDNs for cache-key misconfigurations, during bug bounty hunting
+  on aggressively cached sites, or when assessing sensitive data exposure through
+  cache layer misconfiguration. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-web-cache-poisoning-attack
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-web-cache-deception-attack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

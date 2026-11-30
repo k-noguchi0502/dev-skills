@@ -1,0 +1,25 @@
+practices:
+- aflplusplus
+- fuzz-testing
+- cicd
+- coverage-guided-fuzzing
+- security-testing
+- vulnerability-discovery
+- afl
+reason: Integrates AFL++ coverage-guided fuzzing into CI/CD pipelines, covering harness
+  construction, AFL++/AddressSanitizer/CmpLog instrumentation builds, and persistent-mode
+  fuzzing to discover memory-corruption and input-handling vulnerabilities in C/C++
+  code. Use when adding automated fuzz testing to a build pipeline or hunting for
+  memory-safety bugs in native/compiled applications. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-github-advanced-security-for-code-scanning
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-fuzz-testing-in-cicd-with-aflplusplus
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

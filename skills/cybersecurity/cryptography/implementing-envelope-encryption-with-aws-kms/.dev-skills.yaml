@@ -1,0 +1,24 @@
+practices:
+- cryptography
+- encryption
+- aws
+- kms
+- envelope-encryption
+- key-management
+reason: Implements envelope encryption with AWS KMS, encrypting data locally with
+  a data encryption key (DEK) and protecting that DEK with a KMS-managed key (KEK),
+  covering the encrypt/decrypt flow, KMS key types, and security validation criteria.
+  Use when designing key management for encrypting large or numerous data objects
+  on AWS, or when reducing direct KMS API call volume. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: 暗号の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-jwt-signing-and-verification
+  because: Same Cryptography subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-envelope-encryption-with-aws-kms
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

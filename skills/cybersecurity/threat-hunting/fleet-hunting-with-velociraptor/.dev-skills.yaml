@@ -1,0 +1,26 @@
+practices:
+- threat-hunting
+- velociraptor
+- vql
+- dfir
+- endpoint-visibility
+- incident-response
+- fleet-collection
+- digital-forensics
+reason: Deploy a Velociraptor server and agents, then author VQL (Velociraptor Query
+  Language) artifacts and run them as fleet-wide hunts, on-demand forensic collections,
+  or standalone offline collectors. Use when hunting a TTP across hundreds or thousands
+  of endpoints, collecting forensic artifacts during incident response without re-imaging,
+  or generating collectors for unmanaged/air-gapped hosts. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-evtx-with-chainsaw
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/fleet-hunting-with-velociraptor
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

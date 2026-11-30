@@ -1,0 +1,23 @@
+practices:
+- cryptography
+- zero-knowledge-proof
+- authentication
+- privacy
+- zkp
+reason: Implements the Schnorr identification protocol and a simplified Zero-Knowledge
+  Password Proof (ZKPP) over the discrete logarithm problem, letting a prover authenticate
+  by demonstrating knowledge of a secret without ever revealing it to the server.
+  Use when designing or building password-less or password-secret-free authentication,
+  or when a server must verify a user's credential without learning or storing the
+  underlying secret. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 暗号の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: migrating-to-post-quantum-cryptography
+  because: Same Cryptography subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-zero-knowledge-proof-for-authentication
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

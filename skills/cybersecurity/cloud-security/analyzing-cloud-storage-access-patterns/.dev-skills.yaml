@@ -1,0 +1,25 @@
+practices:
+- cloud-security
+- aws-s3
+- gcs
+- azure-blob-storage
+- cloudtrail
+- data-access-anomaly
+- exfiltration-detection
+reason: Detect abnormal access in AWS S3, GCS, and Azure Blob Storage by analyzing
+  CloudTrail Data Events, GCS audit logs, and Azure Storage Analytics for after-hours
+  bulk downloads, new-IP access, and API-call spikes (e.g. GetObject) via statistical
+  baselines and time-series anomaly detection. Use when investigating suspected cloud
+  data exfiltration or building related detection rules. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: クラウドセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: analyzing-office365-audit-logs-for-compromise
+  because: Same Cloud security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-cloud-storage-access-patterns
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

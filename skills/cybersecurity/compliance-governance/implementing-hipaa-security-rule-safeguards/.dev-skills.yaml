@@ -1,0 +1,36 @@
+practices:
+- hipaa
+- hipaa-security-rule
+- ephi
+- phi
+- 45-cfr-164
+- risk-analysis
+- baa
+- breach-notification
+- ocr
+- compliance
+- governance
+reason: 'Implement the HIPAA Security Rule (45 CFR Part 164 Subpart C) to protect
+  electronic protected health information (ePHI): conduct the required risk analysis,
+  deploy the administrative, physical, and technical safeguards, handle required vs
+  addressable implementation specifications, execute Business Associate Agreements,
+  and stand up breach-notification readiness. Use when an organization is a HIPAA
+  covered entity or business associate, when protecting ePHI, when preparing for an
+  OCR audit or responding to a breach, when performing a HIPAA Security Risk Analysis,
+  when drafting or reviewing a BAA, or when mapping security controls to the §164.308/310/312/314/316
+  safeguards. Notes the 2025 NPRM proposed changes (not yet final). Keywords: HIPAA,
+  HIPAA Security Rule, ePHI, PHI, 45 CFR 164, risk analysis, administrative safeguards,
+  physical safeguards, technical safeguards, addressable, required, Business Associate
+  Agreement, BAA, OCR, breach notification, HITECH, covered entity, business associate.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンプライアンス・ガバナンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-iso-27001-information-security-management
+  because: Same Compliance and governance subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-hipaa-security-rule-safeguards
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

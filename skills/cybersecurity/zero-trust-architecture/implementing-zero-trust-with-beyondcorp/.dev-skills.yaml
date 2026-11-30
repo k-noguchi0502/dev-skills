@@ -1,0 +1,25 @@
+practices:
+- zero-trust
+- beyondcorp
+- google-cloud
+- iap
+- context-aware-access
+- device-trust
+- identity
+reason: Configures Google BeyondCorp Enterprise Identity-Aware Proxy (IAP) as the
+  access enforcement point for web applications, defining Access Context Manager access
+  levels from device trust and network attributes, and auditing the resulting policies
+  for compliance. Use when eliminating perimeter/VPN trust for GCP resources or internal
+  apps, or when setting up identity- and device-posture-based access controls on Google
+  Cloud. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: ゼロトラストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-zero-trust-with-hashicorp-boundary
+  because: Same Zero trust architecture subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-zero-trust-with-beyondcorp
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

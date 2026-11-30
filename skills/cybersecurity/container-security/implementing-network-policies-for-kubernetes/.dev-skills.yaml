@@ -1,0 +1,25 @@
+practices:
+- containers
+- kubernetes
+- security
+- network-policies
+- microsegmentation
+reason: 'Writes portable upstream Kubernetes NetworkPolicy YAML - default-deny-all,
+  DNS egress, namespace and pod selector rules - that works on any conformant CNI
+  such as Calico or Cilium. Use when segmentation must stay CNI-portable, introducing
+  a default-deny posture, or restricting east-west traffic between pods and namespaces
+  without depending on a vendor CRD. Keywords: NetworkPolicy, default deny, podSelector,
+  namespaceSelector, ingress, egress, CNI portable. Do not use for Calico-specific
+  resources - use implementing-kubernetes-network-policy-with-calico. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-opa-gatekeeper-for-policy-enforcement
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-network-policies-for-kubernetes
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

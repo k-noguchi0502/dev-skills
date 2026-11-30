@@ -1,0 +1,22 @@
+practices: [Drizzle ORM v1, drizzle-kit generate, drizzle-kit push]
+reason: >-
+  Drizzle v1 changed the migrations folder, removed the old relations API, and
+  made drizzle-kit ask before renames and data loss. This skill ships inside
+  drizzle-kit and matches that version's prompts and JSON output.
+reason_ja: >-
+  Drizzle v1 ではマイグレーションフォルダの形式が変わり、旧 relations API が消え、drizzle-kit がリネームとデータ消失の前に確認を求めるようになった。このスキルは drizzle-kit に同梱されており、その版の確認と JSON 出力に合っている。
+relates_to:
+  - name: database-migration
+    because: Generated SQL still needs the expand-and-contract and rollback rules.
+  - name: sql-query
+    because: Drizzle queries compile to SQL; parameterization and plans still apply.
+  - name: schema-indexing
+    because: Indexes and constraints are declared in the Drizzle schema file.
+  - name: prisma-orm-setup
+    because: A Prisma schema is the other ORM path, with its own client and migrations.
+source:
+  repository: https://www.npmjs.com/package/drizzle-kit
+  revision: 1.0.0-rc.6
+  path: skills/drizzle
+  license: MIT (drizzle-kit package.json); repository drizzle-team/drizzle-orm is Apache-2.0
+  copyright: Copyright (c) Drizzle Team

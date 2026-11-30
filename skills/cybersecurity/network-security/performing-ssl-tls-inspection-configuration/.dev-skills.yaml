@@ -1,0 +1,26 @@
+practices:
+- ssl-inspection
+- tls-decryption
+- https-inspection
+- certificate-management
+- proxy
+- man-in-the-middle
+- network-security
+- forward-proxy
+reason: Configure SSL/TLS break-and-inspect on next-generation firewalls and forward
+  proxies to decrypt, inspect, and re-encrypt HTTPS traffic for malware and exfiltration
+  detection, including deploying trusted CA certificates, managing exemptions for
+  certificate-pinned apps, and privacy compliance. Use when setting up or auditing
+  TLS inspection on network security devices to close the encrypted-traffic blind
+  spot. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ssl-tls-security-assessment
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-ssl-tls-inspection-configuration
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

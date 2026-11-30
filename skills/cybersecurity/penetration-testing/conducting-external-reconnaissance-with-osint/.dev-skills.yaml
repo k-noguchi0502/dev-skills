@@ -1,0 +1,23 @@
+practices:
+- OSINT
+- reconnaissance
+- attack-surface
+- footprinting
+- passive-recon
+reason: Conduct external recon using OSINT techniques to map an organization's external
+  attack surface without touching target systems, gathering DNS records, certificate
+  transparency logs, search results, social media, code repositories, and breach databases
+  into a target profile. Use for the passive info-gathering phase of a pentest, external
+  footprinting, or collecting employee/email intel for a social engineering campaign.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: conducting-internal-network-penetration-test
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-external-reconnaissance-with-osint
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

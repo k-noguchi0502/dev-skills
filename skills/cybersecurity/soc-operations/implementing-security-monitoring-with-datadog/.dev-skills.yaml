@@ -1,0 +1,27 @@
+practices:
+- siem
+- security-monitoring
+- datadog
+- cloud-security
+- log-analysis
+- detection-rules
+- CSM
+- workload-protection
+reason: Implements security monitoring using Datadog Cloud SIEM, Cloud Security Management
+  (CSM), and Workload Protection to detect threats, enforce compliance, and respond
+  to security events across cloud and hybrid infrastructure. Covers Agent deployment,
+  log source ingestion, detection rule creation, security dashboards, and automated
+  notification workflows. Activates for requests involving Datadog security setup,
+  Cloud SIEM configuration, CSM threat detection, or security monitoring dashboards.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-siem-correlation-rules-for-apt
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-security-monitoring-with-datadog
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

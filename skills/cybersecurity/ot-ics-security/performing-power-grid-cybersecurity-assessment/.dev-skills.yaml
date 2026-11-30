@@ -1,0 +1,28 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- nerc-cip
+- power-grid
+- substation
+reason: Conduct cybersecurity assessments of power grid infrastructure spanning generation,
+  transmission substations, distribution, and EMS control centers, covering NERC CIP
+  compliance verification, IEC 61850 (GOOSE/MMS) substation protocol analysis, and
+  synchrophasor (PMU) network security against threats like Industroyer/CrashOverride.
+  Use for periodic NERC CIP assessments, substation automation or EMS/SCADA security
+  reviews, or regional entity compliance audits; not for non-BES systems or generic
+  OT assessments without power grid specifics. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-s7comm-protocol-security-analysis
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-power-grid-cybersecurity-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

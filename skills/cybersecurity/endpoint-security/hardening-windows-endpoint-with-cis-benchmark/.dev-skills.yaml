@@ -1,0 +1,24 @@
+practices:
+- endpoint
+- hardening
+- windows-security
+- CIS-benchmark
+- GPO
+- baseline-configuration
+reason: Hardens Windows endpoints using CIS (Center for Internet Security) Benchmark
+  recommendations to reduce attack surface, enforce security baselines, and meet compliance
+  requirements. Use when deploying new Windows workstations or servers, remediating
+  audit findings, or establishing organization-wide security baselines. Activates
+  for requests involving Windows hardening, CIS benchmarks, GPO security baselines,
+  or endpoint configuration compliance. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-application-whitelisting-with-applocker
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hardening-windows-endpoint-with-cis-benchmark
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

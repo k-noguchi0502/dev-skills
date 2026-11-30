@@ -1,0 +1,25 @@
+practices:
+- soc
+- ueba
+- user-behavior
+- insider-threat
+- anomaly-detection
+- splunk
+- baseline
+reason: Performs User and Entity Behavior Analytics (UEBA) to detect anomalous user
+  activities including impossible travel, unusual access patterns, privilege abuse,
+  and insider threats using SIEM-based behavioral baselines and statistical analysis.
+  Use when SOC teams need to identify compromised accounts or insider threats through
+  deviation from established behavioral norms. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: triaging-security-alerts-in-splunk
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-user-behavior-analytics
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

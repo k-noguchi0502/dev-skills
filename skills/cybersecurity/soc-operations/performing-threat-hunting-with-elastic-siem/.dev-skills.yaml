@@ -1,0 +1,25 @@
+practices:
+- soc
+- elastic
+- siem
+- threat-hunting
+- kql
+- eql
+- mitre-attack
+- kibana
+reason: Performs proactive threat hunting in Elastic Security SIEM using KQL/EQL queries,
+  detection rules, and Timeline investigation to identify threats that evade automated
+  detection. Use when SOC teams need to hunt for specific ATT&CK techniques, investigate
+  anomalous behaviors, or validate detection coverage gaps using Elasticsearch and
+  Kibana Security. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-user-behavior-analytics
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-threat-hunting-with-elastic-siem
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

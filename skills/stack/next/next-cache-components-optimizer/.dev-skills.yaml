@@ -1,0 +1,16 @@
+practices:
+- Next.js
+- static shell
+reason: Maintainer-written workflow for Next.js, static shell, vendored from https://github.com/vercel/next.js
+  at 14884b3cbe69 so the agent follows the current tool instead of older training
+  data.
+reason_ja: Cache Components の静的シェルを広げ、ページと遷移を速くする公式手順。
+relates_to:
+- name: web-performance
+  because: A larger static shell is a loading-performance change.
+source:
+  repository: https://github.com/vercel/next.js
+  revision: 14884b3cbe697d0f2b7fbe63033913974d771ea5
+  path: skills/next-cache-components-optimizer
+  license: MIT
+  copyright: Copyright (c) 2025 Vercel, Inc.

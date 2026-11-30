@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- historian
+- osisoft-pi
+- ignition
+- pivot-point
+- data-integrity
+- lateral-movement
+reason: Detect cyber attacks on OT historian servers (OSIsoft PI, Ignition, GE Proficy,
+  Wonderware InSQL) using a Python detector that flags unauthorized queries, data
+  manipulation, and lateral-movement indicators as historians pivot between IT and
+  OT networks. Use when monitoring historians bridging IT/OT zones for compromise,
+  investigating historian-specific CVE exploitation, or validating historian data
+  integrity after a suspected OT incident. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-attacks-on-scada-systems
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-attacks-on-historian-servers
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

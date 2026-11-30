@@ -1,0 +1,24 @@
+practices:
+- api-security
+- api-gateway
+- kong
+- aws-api-gateway
+- rate-limiting
+- waf
+reason: Configures API gateways such as Kong, AWS API Gateway, Azure APIM, or Apigee
+  as a centralized security enforcement point, covering authentication enforcement,
+  rate limiting and throttling, request validation, IP allowlisting, TLS termination,
+  and threat protection. Use when securing API traffic at the gateway layer, setting
+  up gateway-level authentication and quota management, or centralizing API protection
+  before requests reach backend services. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-api-key-security-controls
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-api-gateway-security-controls
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

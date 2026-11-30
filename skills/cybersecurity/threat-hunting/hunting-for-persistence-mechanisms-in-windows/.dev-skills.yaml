@@ -1,0 +1,24 @@
+practices:
+- threat-hunting
+- mitre-attack
+- persistence
+- windows
+- registry
+- siem
+- proactive-detection
+reason: Systematically hunts for adversary persistence mechanisms across Windows endpoints,
+  covering registry Run/RunOnce keys, services, startup folders, scheduled tasks,
+  and WMI event subscriptions. Use when performing a broad persistence sweep during
+  incident response or building SIEM detections that cover the full range of Windows
+  persistence techniques (MITRE T1547). Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-persistence-via-wmi-subscriptions
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-persistence-mechanisms-in-windows
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

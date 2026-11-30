@@ -1,0 +1,27 @@
+practices:
+- containers
+- kubernetes
+- docker
+- security
+- registry
+- harbor
+reason: 'Configures the security features of the Harbor open-source container registry
+  - integrated Trivy scanning, Cosign and Notary content trust policies, project-level
+  RBAC, immutable tag and retention rules, and OIDC authentication - to enforce provenance
+  and block deployment of vulnerable images. Use when deploying or hardening Harbor,
+  or when compliance requires that only signed and scanned images can be pulled. Keywords:
+  Harbor, project policy, content trust, immutable tag, retention, robot account,
+  OIDC, replication. Do not use for signing images with Cosign outside a registry
+  - use implementing-image-provenance-verification-with-cosign. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: securing-helm-chart-deployments
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/securing-container-registry-with-harbor
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

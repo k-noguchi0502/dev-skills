@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- nerc-cip
+- power-grid
+- compliance
+reason: 'Implements NERC CIP controls for Bulk Electric System (BES) cyber systems:
+  asset categorization (CIP-002), electronic security perimeters (CIP-005), system
+  security management (CIP-007), configuration management (CIP-010), and supply chain
+  risk (CIP-013), including 2025 MFA updates. Use when a registered entity must achieve
+  or maintain NERC CIP compliance, prepare for a Regional Entity audit, or categorize
+  newly commissioned BES cyber systems. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.'
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-network-segmentation-for-ot
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-nerc-cip-compliance-controls
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

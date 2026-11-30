@@ -1,0 +1,16 @@
+practices:
+- Next.js
+- bundle size
+reason: Maintainer-written workflow for Next.js, bundle size, vendored from https://github.com/vercel/next.js
+  at 14884b3cbe69 so the agent follows the current tool instead of older training
+  data.
+reason_ja: Next.js のクライアントバンドルを小さくする公式手順。
+relates_to:
+- name: web-performance
+  because: Bundle size is the JavaScript side of the loading budget.
+source:
+  repository: https://github.com/vercel/next.js
+  revision: 14884b3cbe697d0f2b7fbe63033913974d771ea5
+  path: skills/next-bundle-optimizer
+  license: MIT
+  copyright: Copyright (c) 2025 Vercel, Inc.

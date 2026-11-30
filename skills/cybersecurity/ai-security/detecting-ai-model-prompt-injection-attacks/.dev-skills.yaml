@@ -1,0 +1,24 @@
+practices:
+- prompt-injection
+- LLM-security
+- OWASP-LLM-Top10
+- NLP-classification
+- input-validation
+reason: Detects prompt injection using regex signature matching, heuristic scoring
+  for structural anomalies, and DeBERTa-based transformer classification, flagging
+  direct injections (system-prompt overrides, role-play escapes) and indirect injections
+  (encoded payloads, obfuscation) per OWASP LLM Top 10 (LLM01:2025). Use for input
+  validation layers in chatbots/agents/RAG pipelines, or for retrospectively classifying
+  injection attempts in logs or incident investigations. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: AI セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-data-and-model-poisoning
+  because: Same AI security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-ai-model-prompt-injection-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

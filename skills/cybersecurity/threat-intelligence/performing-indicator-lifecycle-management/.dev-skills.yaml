@@ -1,0 +1,25 @@
+practices:
+- threat-intelligence
+- cti
+- ioc
+- mitre-attack
+- stix
+- indicator-lifecycle
+- ioc-management
+reason: Tracks IOCs through discovery, enrichment/validation (VirusTotal, Shodan,
+  passive DNS), deployment to SIEM/IDS watchlists, hit-rate and false-positive monitoring,
+  confidence-score decay, and automated expiration using MISP/OpenCTI and STIX. Use
+  when building or maintaining a threat intelligence indicator lifecycle process,
+  aging out stale IOCs, or reducing analyst fatigue from low-quality indicators. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ip-reputation-analysis-with-shodan
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-indicator-lifecycle-management
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

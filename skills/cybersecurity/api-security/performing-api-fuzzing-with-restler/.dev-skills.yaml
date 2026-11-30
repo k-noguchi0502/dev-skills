@@ -1,0 +1,24 @@
+practices:
+- api-security
+- fuzzing
+- restler
+- automated-testing
+- openapi
+- stateful-testing
+reason: 'Uses Microsoft RESTler to perform stateful REST API fuzzing: compiles an
+  OpenAPI/Swagger spec into a RESTler grammar, configures authentication, and runs
+  test/fuzz-lean/fuzz modes that generate request sequences exercising producer-consumer
+  dependencies, then flags 500 errors, auth bypasses, resource leaks, and injection
+  bugs. Use when fuzzing REST APIs for stateful bugs or running RESTler-based automated
+  API security testing. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.'
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-api-inventory-and-discovery
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-api-fuzzing-with-restler
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,24 @@
+practices:
+- email-injection
+- smtp-injection
+- crlf-injection
+- header-injection
+- spam-relay
+- contact-form
+- email-security
+reason: Tests web application email functionality (contact forms, password reset,
+  newsletter subscriptions) for CRLF/SMTP header injection using Burp Suite and OWASP
+  ZAP, checking whether attackers can inject headers, modify recipients, or abuse
+  forms for spam relay. Use when testing any user-input-driven email-sending feature
+  during a penetration test. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: Web アプリセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: testing-for-host-header-injection
+  because: Same Web application security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/testing-for-email-header-injection
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

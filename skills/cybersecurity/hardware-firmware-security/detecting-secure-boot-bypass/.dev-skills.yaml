@@ -1,0 +1,26 @@
+practices:
+- hardware-firmware-security
+- secure-boot
+- uefi
+- bootkit
+- dbx-revocation
+- blacklotus
+- chipsec
+- firmware-integrity
+reason: Detect UEFI Secure Boot bypasses and bootkits such as BlackLotus and Bootkitty
+  by verifying Secure Boot state, checking dbx revocation currency, and hashing EFI
+  boot binaries against known-bad sets using mokutil, efi-readvar/dbxtool, CHIPSEC,
+  sbverify/pesign, and Windows Confirm-SecureBootUEFI. Use when auditing fleet dbx
+  rollout after a bootkit advisory or hunting for pre-OS persistence on a suspected-compromised
+  endpoint. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: ハードウェア・ファームウェアセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-bootkits-in-efi-system-partition
+  because: Same Hardware and firmware security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-secure-boot-bypass
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

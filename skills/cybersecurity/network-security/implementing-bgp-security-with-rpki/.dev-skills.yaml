@@ -1,0 +1,27 @@
+practices:
+- bgp
+- rpki
+- route-origin-validation
+- rov
+- roa
+- route-hijacking
+- internet-routing
+- bgp-security
+- prefix-hijack
+reason: Implement RPKI-based BGP route origin validation by creating Route Origin
+  Authorizations (ROAs) at RIRs (ARIN, RIPE, APNIC, AFRINIC, LACNIC), deploying validator
+  software (Routinator, FORT, OctoRPKI), and configuring RPKI-to-Router protocol and
+  ROV accept/reject policies on Cisco IOS-XE and Juniper Junos routers. Use when hardening
+  BGP against route hijacking or leaks, or when configuring ROV filtering policy on
+  production routers. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ネットワークセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-browser-isolation-for-zero-trust
+  because: Same Network security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-bgp-security-with-rpki
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

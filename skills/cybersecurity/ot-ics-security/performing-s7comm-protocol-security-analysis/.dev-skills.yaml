@@ -1,0 +1,25 @@
+practices:
+- ot-security
+- ics
+- s7comm
+- siemens
+- plc-security
+- protocol-analysis
+- scada
+- vulnerability-assessment
+reason: Perform security analysis of Siemens S7comm and S7CommPlus protocols used
+  by SIMATIC S7 PLCs to identify vulnerabilities including replay attacks, integrity
+  bypass, unauthorized CPU stop commands, and program download manipulation exploiting
+  weaknesses in S7-300, S7-400, S7-1200, and S7-1500 controllers. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-scada-hmi-security-assessment
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-s7comm-protocol-security-analysis
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

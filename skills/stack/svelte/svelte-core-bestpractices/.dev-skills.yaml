@@ -1,0 +1,16 @@
+practices:
+- Svelte 5
+- runes
+reason: Maintainer-written workflow for Svelte 5, runes, vendored from https://github.com/sveltejs/ai-tools
+  at 5c3ad9bac30f so the agent follows the current tool instead of older training
+  data.
+reason_ja: Svelte 5 の反応性、イベント、スタイリングについて Svelte チームが書いた指針。
+relates_to:
+- name: frontend-ui
+  because: A Svelte screen still needs the same loading, empty, and error states.
+source:
+  repository: https://github.com/sveltejs/ai-tools
+  revision: 5c3ad9bac30f332e3e539d0a36a2c7822c44def2
+  path: tools/skills/svelte-core-bestpractices
+  license: MIT
+  copyright: Copyright (c) 2026 Svelte Contributors

@@ -1,0 +1,26 @@
+practices:
+- dns
+- persistence
+- threat-hunting
+- passive-dns
+- dns-hijacking
+- subdomain-takeover
+- securitytrails
+reason: Hunts for DNS-based persistence mechanisms such as DNS hijacking, dangling
+  CNAME records enabling subdomain takeover, wildcard DNS abuse, and unauthorized
+  zone or NS delegation changes, using passive DNS history (SecurityTrails API), Route53/Azure
+  DNS/Cloudflare audit logs, and zone transfer analysis. Use when investigating suspected
+  DNS hijacking or subdomain takeover, or when threat hunting for DNS record tampering
+  that persists across credential rotations and endpoint reimaging. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-dns-tunneling-with-zeek
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-dns-based-persistence
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,20 @@
+practices:
+- Radix UI
+- Base UI
+reason: >-
+  Most of this organization's React apps use Radix, and one has started using
+  Base UI. The shadcn maintainer's skill is the migration between those
+  primitives. Icon-free text, served as upstream wrote it.
+reason_ja: >-
+  この組織の React アプリの多くは Radix を使い、1つは Base UI を使い始めている。shadcn のメンテナーが書いた、そのプリミティブ間の移行手順。
+relates_to:
+- name: shadcn
+  because: The components being migrated were added with the shadcn CLI.
+- name: accessibility
+  because: A primitive swap still has to keep names, keyboard use, and focus.
+source:
+  repository: https://github.com/shadcn-ui/ui
+  revision: 0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4
+  path: skills/migrate-radix-to-base
+  license: MIT
+  copyright: Copyright (c) 2023 shadcn

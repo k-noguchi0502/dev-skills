@@ -1,0 +1,26 @@
+practices:
+- phishing
+- email-security
+- social-engineering
+- dmarc
+- awareness
+- training
+- security-culture
+reason: Guides designing, deploying, and measuring an anti-phishing security awareness
+  program - baseline phishing simulations, interactive training modules, just-in-time
+  learning, and metric tracking - using platforms like KnowBe4, Proofpoint Security
+  Awareness, or Cofense. Use when building or maturing a phishing awareness program,
+  establishing training controls for compliance, or measuring phishing susceptibility
+  and reporting rates over time. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: フィッシング・ソーシャルエンジニアリング防御の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-dmarc-dkim-spf-email-security
+  because: Same Phishing and social-engineering defense subcategory in the cybersecurity
+    catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-anti-phishing-training-program
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,29 @@
+practices:
+- threat-hunting
+- NTLM-relay
+- event-correlation
+- T1557.001
+- Event-4624
+- Responder
+- SMB-signing
+- LDAP-signing
+- NTLM-downgrade
+- PetitPotam
+- Active-Directory
+reason: Detect NTLM relay attacks (T1557.001) by correlating Windows Event 4624 LogonType
+  3 for IP-to-hostname mismatches, identifying Responder/LLMNR poisoning artifacts,
+  auditing SMB/LDAP signing, and flagging NTLMv2-to-NTLMv1 downgrades. Use for hunting
+  credential relay in NTLM-enabled AD, investigating auth-source anomalies, building
+  SIEM correlation rules, or responding to PetitPotam/DFSCoerce/PrinterBug alerts.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-pass-the-hash-attacks
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-ntlm-relay-with-event-correlation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

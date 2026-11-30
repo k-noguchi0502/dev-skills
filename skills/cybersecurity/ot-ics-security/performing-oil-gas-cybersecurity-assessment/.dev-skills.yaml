@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- oil-gas
+- pipeline-security
+- api1164
+reason: Conduct cybersecurity assessments of upstream, midstream, and downstream oil
+  and gas operations, covering pipeline SCADA, refinery DCS, safety instrumented systems,
+  and remote wellhead RTUs, and evaluate compliance with API 1164, TSA Pipeline Security
+  Directives, and IEC 62443. Use when assessing a refinery, pipeline, or production
+  facility or preparing for TSA/API compliance audits; not for IT-only or purely physical-security
+  assessments. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-ot-network-security-assessment
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-oil-gas-cybersecurity-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

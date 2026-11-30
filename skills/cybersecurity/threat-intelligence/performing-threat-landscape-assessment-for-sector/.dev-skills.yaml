@@ -1,0 +1,25 @@
+practices:
+- threat-landscape
+- sector-analysis
+- risk-assessment
+- threat-intelligence
+- industry-targeting
+- cti
+- strategic-intelligence
+reason: Conducts a sector-specific threat landscape assessment (financial, healthcare,
+  energy, government, etc.) by profiling targeting threat actors, mapping attack vectors
+  and MITRE ATT&CK TTPs with the attackcti/pandas Python stack, and analyzing exploited
+  CVEs and incident trends from ISAC and vendor reports. Use when producing CTI for
+  risk management or board-level reporting on an industry's threat exposure. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: processing-stix-taxii-feeds
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-threat-landscape-assessment-for-sector
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

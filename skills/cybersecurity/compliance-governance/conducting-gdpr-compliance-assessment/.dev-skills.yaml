@@ -1,0 +1,37 @@
+practices:
+- gdpr
+- data-protection
+- privacy
+- compliance
+- dpia
+- data-subject-rights
+- article-30
+- controller
+- processor
+- eu-regulation
+- ico
+- supervisory-authority
+reason: Conduct comprehensive GDPR compliance assessments by evaluating data processing
+  activities against EU Regulation 2016/679, including Article 30 records of processing,
+  lawful basis validation, data subject rights implementation, Data Protection Impact
+  Assessments (DPIAs) under Article 35, breach notification procedures, international
+  transfer safeguards (SCCs, adequacy decisions), and technical/organizational measures
+  under Article 32. Use when processing personal data of EU residents, preparing for
+  supervisory authority audits, implementing privacy-by-design for new systems, scoping
+  compliance gaps for M&A due diligence, assessing third-party processors, or responding
+  to data subject access requests at scale. Incorporates 2026 guidance from ICO, EDPB,
+  and post-Data (Use and Access) Act 2025 UK-GDPR considerations. Do not use for implementing
+  specific Article 32 controls — use implementing-gdpr-data-protection-controls; or
+  for DSAR automation — use implementing-gdpr-data-subject-access-request. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: コンプライアンス・ガバナンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: executing-nist-rmf-authorization-to-operate
+  because: Same Compliance and governance subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/conducting-gdpr-compliance-assessment
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

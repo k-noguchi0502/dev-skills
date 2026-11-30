@@ -1,0 +1,26 @@
+practices:
+- jwt
+- none-algorithm
+- authentication-bypass
+- token-manipulation
+- signature-bypass
+- penetration-testing
+- owasp
+- web-security
+reason: Execute and test the JWT none algorithm attack, crafting tokens with the alg
+  header set to none using PyJWT and an intercepting proxy (Burp Suite/mitmproxy)
+  to bypass signature verification and forge arbitrary claims. Use during authorized
+  penetration tests or security assessments of applications that use JWT for authentication
+  or authorization, to validate that the server rejects unsigned tokens. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-soap-web-service-security-testing
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-jwt-none-algorithm-attack
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

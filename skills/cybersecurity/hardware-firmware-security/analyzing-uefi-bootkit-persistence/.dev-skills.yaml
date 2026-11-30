@@ -1,0 +1,24 @@
+practices:
+- UEFI
+- bootkit
+- firmware
+- Secure-Boot
+- chipsec
+- ESP
+- persistence
+reason: Analyzes UEFI bootkit persistence (SPI flash implants, ESP modifications,
+  Secure Boot bypass, UEFI variable manipulation) using chipsec for firmware integrity
+  verification, detecting known families like BlackLotus, LoJax, and MoonBounce. Use
+  for UEFI malware analysis, firmware persistence investigation, or Secure Boot bypass
+  detection. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: ハードウェア・ファームウェアセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: auditing-uefi-firmware-with-chipsec
+  because: Same Hardware and firmware security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/analyzing-uefi-bootkit-persistence
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

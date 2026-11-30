@@ -1,0 +1,14 @@
+practices:
+- Railway
+reason: Maintainer-written workflow for Railway, vendored from https://github.com/railwayapp/railway-skills
+  at 29b37e471cfd.
+reason_ja: Railway 公式の CLI、デプロイ、データベースの手順。
+relates_to:
+- name: deployment-rollback
+  because: A Railway deploy still needs a way to return to the previous release.
+source:
+  repository: https://github.com/railwayapp/railway-skills
+  revision: 29b37e471cfd9530de411d79b3b2d1e28d955d05
+  path: plugins/railway/skills/use-railway
+  license: MIT
+  copyright: Copyright (c) 2026 Railway Corporation

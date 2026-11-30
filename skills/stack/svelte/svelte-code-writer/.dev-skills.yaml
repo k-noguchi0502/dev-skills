@@ -1,0 +1,16 @@
+practices:
+- Svelte 5
+- svelte-autofixer
+reason: Maintainer-written workflow for Svelte 5, svelte-autofixer, vendored from
+  https://github.com/sveltejs/ai-tools at 5c3ad9bac30f so the agent follows the current
+  tool instead of older training data.
+reason_ja: Svelte 5 のドキュメント参照と、コンポーネントの自動検査を CLI で行う公式手順。
+relates_to:
+- name: svelte-core-bestpractices
+  because: The checker reports issues; the practices say what the code should do.
+source:
+  repository: https://github.com/sveltejs/ai-tools
+  revision: 5c3ad9bac30f332e3e539d0a36a2c7822c44def2
+  path: tools/skills/svelte-code-writer
+  license: MIT
+  copyright: Copyright (c) 2026 Svelte Contributors

@@ -1,0 +1,28 @@
+practices:
+- ble
+- bluetooth
+- ubertooth
+- nrf-sniffer
+- gatt
+- wireless-security
+- iot-security
+- replay-attack
+reason: Detects and analyzes Bluetooth Low Energy (BLE) security attacks including
+  sniffing, replay attacks, GATT enumeration abuse, and Man-in-the-Middle interception.
+  Uses Ubertooth One and nRF52840 sniffers for packet capture, the bleak Python library
+  for GATT service enumeration, and crackle for BLE encryption cracking. Use when
+  assessing IoT device BLE security, monitoring for BLE-based attacks on wireless
+  infrastructure, or performing authorized BLE penetration testing. Activates for
+  requests involving BLE security assessment, Ubertooth sniffing, GATT enumeration,
+  or BLE replay detection. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 無線セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-bluetooth-security-assessment
+  because: Same Wireless security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-bluetooth-low-energy-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

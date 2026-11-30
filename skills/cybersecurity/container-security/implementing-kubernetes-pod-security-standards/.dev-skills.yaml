@@ -1,0 +1,28 @@
+practices:
+- containers
+- kubernetes
+- security
+- pod-security
+- PSA
+reason: 'Chooses and applies the correct Kubernetes Pod Security Standard (Privileged,
+  Baseline, Restricted) for a workload: what each profile forbids, how to map existing
+  workloads to a profile, which securityContext fields must change, and how to plan
+  a PodSecurityPolicy-to-PSS migration without breaking running pods. Use when deciding
+  which pod security profile a namespace or workload should run under, auditing which
+  workloads would fail Restricted, planning a PSP migration, or mapping pod security
+  posture to a compliance control. Keywords: Pod Security Standards, PSS, Privileged,
+  Baseline, Restricted, securityContext, runAsNonRoot, drop ALL capabilities, seccomp
+  RuntimeDefault, PSP migration. Do not use for configuring the admission controller
+  that enforces these profiles - use implementing-pod-security-admission-controller.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-network-policies-for-kubernetes
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-kubernetes-pod-security-standards
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

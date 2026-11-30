@@ -1,0 +1,24 @@
+practices:
+- cyberark
+- zero-standing-privilege
+- jit-access
+- pam
+- cloud-security
+- least-privilege
+reason: Deploy CyberArk Secure Cloud Access (SCA) to eliminate standing privileges
+  in AWS, Azure, and GCP by provisioning ephemeral, scoped roles on a just-in-time
+  basis governed by the TEA framework (Time, Entitlements, Approvals). Use when designing
+  or implementing zero standing privilege / just-in-time privileged access models
+  with CyberArk, or when replacing persistent cloud admin roles with time-bound, approval-gated
+  sessions. Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge
+  base. Use only on systems you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-access-recertification-with-saviynt
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-zero-standing-privilege-with-cyberark
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

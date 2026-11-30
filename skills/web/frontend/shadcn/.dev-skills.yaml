@@ -1,0 +1,24 @@
+practices:
+- shadcn/ui
+- Radix UI
+- Tailwind CSS
+reason: >-
+  This organization's React apps build the interface from shadcn/ui components
+  on Radix and Tailwind. The maintainer's skill runs the CLI and the project's
+  components.json instead of pasting a component from memory. Icon PNGs in the
+  upstream skill are omitted because this catalog serves text only.
+reason_ja: >-
+  この組織の React アプリは Radix と Tailwind の上の shadcn/ui で画面を組んでいる。メンテナーのスキルは記憶から部品を貼らず、CLI と components.json を使う。上流のアイコン PNG は、このカタログがテキストしか配れないので同梱していない。
+relates_to:
+- name: react-components
+  because: The generated component is still React. State, effects, and props follow that skill.
+- name: tailwind-css
+  because: shadcn/ui styles are Tailwind utilities and the project theme.
+- name: migrate-radix-to-base
+  because: A project that has started moving from Radix to Base UI uses the migration skill.
+source:
+  repository: https://github.com/shadcn-ui/ui
+  revision: 0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4
+  path: skills/shadcn
+  license: MIT
+  copyright: Copyright (c) 2023 shadcn

@@ -1,0 +1,18 @@
+practices: [package.json exports, types condition, .d.ts]
+reason: >-
+  A package can build cleanly and still ship types that consumers cannot
+  resolve under node16, nodenext, or bundler resolution. The TypeScript team's
+  skill checks the exports map from the consumer side.
+reason_ja: >-
+  パッケージは問題なくビルドできても、node16、nodenext、bundler の解決方式では利用者が型を解決できないことがある。TypeScript チームのこのスキルは exports の対応表を利用者の側から確かめる。
+relates_to:
+  - name: release-versioning
+    because: Changing the published type entry points is a versioned, user-visible change.
+  - name: typescript-build-references
+    because: The declarations being published usually come from that build setup.
+source:
+  repository: https://github.com/microsoft/typescript-skills
+  revision: 23092049dbed25b1db0905b9ee4762ac7877e652
+  path: plugins/typescript/skills/typescript-publish-types
+  license: MIT
+  copyright: Copyright (c) Microsoft Corporation.

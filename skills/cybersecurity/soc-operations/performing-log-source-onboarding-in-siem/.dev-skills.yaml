@@ -1,0 +1,26 @@
+practices:
+- siem
+- log-onboarding
+- log-management
+- data-ingestion
+- parsing
+- normalization
+- soc
+reason: Perform structured log source onboarding into SIEM platforms (Splunk, Elastic,
+  Sentinel, QRadar, or similar) by prioritizing sources with a tiered value framework,
+  configuring collectors, building parsers, normalizing fields to a common schema
+  (e.g. CIM), and validating data quality. Use when planning or executing the integration
+  of new log sources — such as Active Directory, firewalls, EDR, VPN, DNS, or cloud
+  audit logs — into a SIEM for security monitoring and detection. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-purple-team-exercise
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-log-source-onboarding-in-siem
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

@@ -1,0 +1,25 @@
+practices:
+- elastic
+- siem
+- alert-triage
+- soc
+- elastic-security
+- detection
+- esql
+- kibana
+reason: Perform systematic alert triage in Elastic Security SIEM—classifying, prioritizing,
+  and investigating alerts using Kibana, ES|QL queries, and ECS-normalized data—to
+  drive SOC analyst workflows. Use when triaging incoming Elastic Security detections,
+  prioritizing an analyst's alert queue, or investigating alerts during SOC operations.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-deception-technology-deployment
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-alert-triage-with-elastic-siem
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

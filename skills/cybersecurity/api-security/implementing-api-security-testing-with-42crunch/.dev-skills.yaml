@@ -1,0 +1,27 @@
+practices:
+- api-security
+- 42crunch
+- openapi
+- api-audit
+- api-scan
+- conformance-testing
+- shift-left
+- ci-cd-security
+- owasp-api-top-10
+reason: Implements API security testing on the 42Crunch platform, combining API Audit
+  for static analysis of OpenAPI definitions, API Conformance Scan for dynamic vulnerability
+  testing, and API Protect for runtime threat prevention, integrated into CI/CD pipelines
+  and IDEs. Use when shift-left testing APIs for OWASP API Security Top 10 vulnerabilities
+  or setting up 42Crunch audit and conformance scanning. Vendored verbatim from the
+  community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you
+  are authorized to test.
+reason_ja: API セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-api-threat-protection-with-apigee
+  because: Same API security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-api-security-testing-with-42crunch
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

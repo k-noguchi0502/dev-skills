@@ -1,0 +1,26 @@
+practices:
+- ot-security
+- ics
+- remote-access
+- iec62443
+- jump-server
+- zero-trust
+- conduit
+- mfa
+reason: Implements secure conduit architecture for OT remote access under the IEC
+  62443 zones-and-conduits model, deploying jump servers, MFA gateways, session recording,
+  and approval-based workflows for vendor and engineer access to ICS. Use when replacing
+  direct VPN access into OT networks, securing third-party vendor access to SCADA
+  equipment, or remediating audit findings on uncontrolled OT remote access. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-dragos-platform-for-ot-monitoring
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-conduit-security-for-ot-remote-access
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

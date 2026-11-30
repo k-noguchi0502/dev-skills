@@ -1,0 +1,25 @@
+practices:
+- kerberos
+- pass-the-ticket
+- active-directory
+- splunk
+- elastic
+- credential-theft
+- windows-security
+reason: Detect Kerberos Pass-the-Ticket (PtT) attacks by analyzing Windows Event IDs
+  4768, 4769, and 4771 for anomalous ticket usage patterns, with detection queries
+  for Splunk and Elastic SIEM. Use when investigating incidents involving stolen or
+  replayed Kerberos tickets, building detection rules or threat hunting queries for
+  ticket abuse, or validating SOC monitoring coverage for credential-theft attack
+  techniques. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: detecting-privilege-escalation-attempts
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/detecting-pass-the-ticket-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

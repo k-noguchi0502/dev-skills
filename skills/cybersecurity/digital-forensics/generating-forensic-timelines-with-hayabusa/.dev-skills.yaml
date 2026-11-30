@@ -1,0 +1,26 @@
+practices:
+- hayabusa
+- dfir
+- evtx
+- sigma
+- timeline
+- threat-hunting
+- windows-event-logs
+- forensics
+reason: Run Hayabusa against collected Windows EVTX files to apply Sigma detection
+  rules and produce a prioritized, chronological CSV/JSON timeline with severity levels,
+  MITRE ATT&CK mappings, and per-host/per-Event-ID metrics. Use during DFIR triage
+  to turn raw event logs into a fast, SIEM-free incident timeline, or to export results
+  into Timesketch or Timeline Explorer for collaborative analysis. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: デジタルフォレンジックの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: investigating-ransomware-attack-artifacts
+  because: Same Digital forensics subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/generating-forensic-timelines-with-hayabusa
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

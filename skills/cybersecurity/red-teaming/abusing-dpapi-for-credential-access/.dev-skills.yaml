@@ -1,0 +1,26 @@
+practices:
+- red-team
+- credential-access
+- dpapi
+- sharpdpapi
+- post-exploitation
+- active-directory
+- windows
+- mimikatz
+reason: Extract and decrypt Windows DPAPI-protected secrets (Credential Manager, browser
+  logins/cookies, Wi-Fi credentials, KeePass keys) online or offline using SharpDPAPI,
+  SharpChrome, Mimikatz, or Impacket's dpapi.py, including domain-wide decryption
+  via the DPAPI backup key. Use during authorized red-team credential-access engagements
+  after gaining a foothold or when triaging DPAPI blobs pulled from a host. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: レッドチームの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: abusing-shadow-credentials-for-privesc
+  because: Same Red teaming subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/abusing-dpapi-for-credential-access
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

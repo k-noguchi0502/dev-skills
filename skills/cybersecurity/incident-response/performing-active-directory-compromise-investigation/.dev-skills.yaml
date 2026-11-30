@@ -1,0 +1,24 @@
+practices:
+- active-directory
+- compromise-investigation
+- identity-forensics
+- kerberos
+- lateral-movement
+- dfir
+- ntds-dit
+- golden-ticket
+reason: Investigate Active Directory compromise by analyzing authentication logs,
+  replication metadata, Group Policy changes, and Kerberos ticket anomalies to identify
+  attacker persistence and lateral movement paths. Vendored verbatim from the community
+  Anthropic-Cybersecurity-Skills knowledge base. Use only on systems you are authorized
+  to test.
+reason_ja: インシデント対応の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-cloud-incident-containment-procedures
+  because: Same Incident response subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-active-directory-compromise-investigation
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

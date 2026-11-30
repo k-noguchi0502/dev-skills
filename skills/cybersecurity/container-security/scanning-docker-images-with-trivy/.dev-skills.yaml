@@ -1,0 +1,25 @@
+practices:
+- containers
+- docker
+- security
+- trivy
+- vulnerability-scanning
+reason: 'Scans a Docker image with Trivy for vulnerabilities in OS packages and language
+  dependencies, misconfiguration, exposed secrets, and licence violations, emitting
+  SARIF, CycloneDX, or SPDX output. Use when scanning or gating a specific image,
+  wiring an image scan into CI/CD, or checking an image during an incident investigation.
+  Keywords: Trivy, image scan, --severity, --exit-code, SARIF, ignore file, .trivyignore.
+  Do not use for cluster-wide scanning or non-image targets - use performing-container-security-scanning-with-trivy;
+  when the toolchain is Grype use scanning-container-images-with-grype. Vendored verbatim
+  from the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.'
+reason_ja: コンテナセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: scanning-kubernetes-manifests-with-kubesec
+  because: Same Container security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/scanning-docker-images-with-trivy
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

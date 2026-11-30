@@ -1,0 +1,29 @@
+practices:
+- threat-hunting
+- DCOM
+- lateral-movement
+- T1021.003
+- Sysmon
+- MMC20
+- ShellWindows
+- ShellBrowserWindow
+- COM-objects
+- WMI
+- RPC
+reason: Hunt for DCOM-based lateral movement (MITRE ATT&CK T1021.003) by detecting
+  abuse of MMC20.Application, ShellBrowserWindow, and ShellWindows COM objects via
+  Sysmon Event ID 1/3 correlation, WMI event analysis, and RPC endpoint mapper traffic
+  on port 135. Use when investigating suspicious mmc.exe/dllhost.exe child processes,
+  building T1021.003 detections, or auditing DCOM exposure during purple-team exercises.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: 脅威ハンティングの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-for-dcsync-attacks
+  because: Same Threat hunting subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-for-dcom-lateral-movement
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

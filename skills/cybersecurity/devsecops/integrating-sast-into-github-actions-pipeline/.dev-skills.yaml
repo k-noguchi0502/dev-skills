@@ -1,0 +1,24 @@
+practices:
+- devsecops
+- cicd
+- sast
+- codeql
+- semgrep
+- secure-sdlc
+reason: Integrates CodeQL and Semgrep SAST scanning into GitHub Actions, covering
+  scans on pull requests/pushes, rule tuning to cut false positives, SARIF upload
+  to GitHub Advanced Security, and merge-blocking quality gates for high-severity
+  findings. Use when adding automated code vulnerability detection to CI, enforcing
+  consistent SAST org-wide, or producing SOC 2/PCI DSS/NIST SSDF compliance evidence.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-container-image-hardening
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/integrating-sast-into-github-actions-pipeline
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

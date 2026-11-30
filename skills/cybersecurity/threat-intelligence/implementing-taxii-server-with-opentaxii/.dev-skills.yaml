@@ -1,0 +1,26 @@
+practices:
+- taxii
+- stix
+- opentaxii
+- threat-sharing
+- cti
+- indicator-exchange
+- taxii-server
+- automation
+reason: Deploy and configure a TAXII 2.1 server (Medallion) with Docker, publish and
+  consume STIX 2.1 bundles across collections, and integrate the feed with SIEM/SOAR
+  platforms for automated indicator exchange between organizations. Use when standing
+  up a TAXII server to share threat intel, configuring collections for CTI feeds,
+  or automating STIX indicator ingestion into a SIEM/SOAR. Vendored verbatim from
+  the community Anthropic-Cybersecurity-Skills knowledge base. Use only on systems
+  you are authorized to test.
+reason_ja: 脅威インテリジェンスの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-threat-intelligence-lifecycle-management
+  because: Same Threat intelligence subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-taxii-server-with-opentaxii
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

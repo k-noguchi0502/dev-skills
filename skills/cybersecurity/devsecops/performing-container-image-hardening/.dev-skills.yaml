@@ -1,0 +1,24 @@
+practices:
+- devsecops
+- cicd
+- container-hardening
+- docker
+- cis-benchmark
+- secure-sdlc
+reason: Harden container images by minimizing attack surface, stripping unnecessary
+  packages, implementing multi-stage builds, configuring non-root users, and applying
+  CIS Docker Benchmark recommendations to produce secure, production-ready images.
+  Use when building production container images, when compliance requires CIS Docker
+  Benchmark adherence, or when shrinking image size to reduce vulnerability exposure
+  from unused packages. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: DevSecOpsの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-sca-dependency-scanning-with-snyk
+  because: Same DevSecOps subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/performing-container-image-hardening
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

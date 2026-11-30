@@ -1,0 +1,24 @@
+practices:
+- phishing-simulation
+- social-engineering
+- GoPhish
+- email-security
+- security-awareness
+reason: Executes authorized phishing simulation campaigns to assess an organization's
+  susceptibility to email-based social engineering attacks. The tester designs realistic
+  phishing scenarios, builds credential harvesting infrastructure, sends targeted
+  phishing emails, and tracks open rates, click-through rates, and credential submission
+  rates to measure human security awareness. Activates for requests involving phishing
+  simulation, social engineering assessment, email security testing, or security awareness
+  measurement. Vendored verbatim from the community Anthropic-Cybersecurity-Skills
+  knowledge base. Use only on systems you are authorized to test.
+reason_ja: ペネトレーションテストの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: executing-red-team-exercise
+  because: Same Penetration testing subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/executing-phishing-simulation-campaign
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

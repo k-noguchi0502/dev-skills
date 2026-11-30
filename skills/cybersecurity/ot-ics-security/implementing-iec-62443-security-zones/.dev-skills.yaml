@@ -1,0 +1,25 @@
+practices:
+- ot-security
+- ics
+- scada
+- industrial-control
+- iec62443
+- network-segmentation
+- zones-conduits
+reason: Designs security zones and conduits for industrial control systems (IACS)
+  per IEC 62443-3-2 — risk-based zone partitioning, Security Level target (SL-T) assignment,
+  conduit controls, and firewall microsegmentation validated against the Purdue Reference
+  Model. Use when designing OT network zones for a new facility, retrofitting zones
+  into a flat OT network, or upgrading VLAN-only segmentation for IEC 62443-3-2 compliance.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: OT/ICS セキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-nerc-cip-compliance-controls
+  because: Same OT/ICS security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-iec-62443-security-zones
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

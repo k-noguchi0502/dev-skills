@@ -1,0 +1,24 @@
+practices:
+- scim
+- okta
+- provisioning
+- identity-management
+- automation
+- sso
+- lifecycle-management
+reason: Implement automated user lifecycle provisioning and deprovisioning using the
+  SCIM 2.0 protocol with Okta as the identity provider. Use when automating account
+  creation, attribute sync, or deactivation across downstream applications through
+  Okta SCIM integration, or when troubleshooting SCIM provisioning failures. Vendored
+  verbatim from the community Anthropic-Cybersecurity-Skills knowledge base. Use only
+  on systems you are authorized to test.
+reason_ja: ID・アクセス管理の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: implementing-zero-standing-privilege-with-cyberark
+  because: Same Identity and access management subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-scim-provisioning-with-okta
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

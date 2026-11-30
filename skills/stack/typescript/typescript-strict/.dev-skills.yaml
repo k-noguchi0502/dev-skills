@@ -1,0 +1,18 @@
+practices: [strict mode, noImplicitAny, strictNullChecks]
+reason: >-
+  Agents asked to "turn on strict" tend to silence errors with any, casts, and
+  ts-ignore. This skill from the TypeScript team forbids those escapes, covers
+  every tsconfig including tests, and ends with a pass or fail ledger.
+reason_ja: >-
+  「strict を有効に」と頼まれたエージェントは any、キャスト、ts-ignore でエラーを黙らせがち。TypeScript チームのこのスキルはその逃げ道を禁じ、テスト用を含むすべての tsconfig を対象にし、最後に合否の一覧で終える。
+relates_to:
+  - name: typescript-change
+    because: The same no-any and no-suppression rules apply to every later edit.
+  - name: test-design
+    because: A type fix must not change runtime behavior; the tests prove it did not.
+source:
+  repository: https://github.com/microsoft/typescript-skills
+  revision: 23092049dbed25b1db0905b9ee4762ac7877e652
+  path: plugins/typescript/skills/typescript-strict
+  license: MIT
+  copyright: Copyright (c) Microsoft Corporation.

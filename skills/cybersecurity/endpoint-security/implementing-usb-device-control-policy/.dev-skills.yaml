@@ -1,0 +1,23 @@
+practices:
+- endpoint
+- USB-control
+- device-control
+- data-loss-prevention
+- removable-media
+reason: Implements USB device control policies to restrict unauthorized removable
+  media access on endpoints, preventing data exfiltration and malware introduction
+  via USB devices. Use when deploying device control via Group Policy, Intune, or
+  EDR platforms to enforce USB restrictions. Activates for requests involving USB
+  control, removable media policy, device control, or data loss prevention via USB.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: エンドポイントセキュリティの手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: performing-endpoint-forensics-investigation
+  because: Same Endpoint security subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/implementing-usb-device-control-policy
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)

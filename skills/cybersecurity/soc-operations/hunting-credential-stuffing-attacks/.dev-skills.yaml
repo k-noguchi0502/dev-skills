@@ -1,0 +1,23 @@
+practices:
+- credential-stuffing
+- authentication-logs
+- login-anomaly
+- asn-analysis
+- threat-hunting
+- account-takeover
+reason: Detects credential stuffing attacks by analyzing authentication logs for login
+  velocity anomalies, ASN diversity, password spray patterns, and geographic distribution
+  of failed logins. Uses statistical analysis on Splunk or raw log data. Use when
+  investigating account takeover campaigns or building detection rules for auth abuse.
+  Vendored verbatim from the community Anthropic-Cybersecurity-Skills knowledge base.
+  Use only on systems you are authorized to test.
+reason_ja: SOC 運用の手順。コミュニティ製 Anthropic-Cybersecurity-Skills より原文のまま収録。許可を得た対象に限って使う。
+relates_to:
+- name: hunting-saas-sso-token-abuse
+  because: Same SOC operations subcategory in the cybersecurity catalog.
+source:
+  repository: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
+  revision: 54a798831d2266a3ca61ce68a7acb80b81160d57
+  path: skills/hunting-credential-stuffing-attacks
+  license: Apache-2.0
+  copyright: Copyright (c) Anthropic-Cybersecurity-Skills contributors (Mahipal Jangra)
