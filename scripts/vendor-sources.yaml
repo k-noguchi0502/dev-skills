@@ -1,0 +1,21 @@
+# How a source repository is followed. Repositories that are not listed are
+# updated in place: each skill we already vendor is replaced from its source.path
+# when the recorded revision differs. Nothing new is added.
+
+https://github.com/google/skills:
+  add_remove: true
+  prefix: skills/cloud
+  destination: skills/delivery/gcp
+  because: Same Google Cloud subcategory in this catalog.
+
+https://github.com/mukul975/Anthropic-Cybersecurity-Skills:
+  add_remove: true
+  prefix: skills
+  destination: skills/cybersecurity
+  layout: subdomain
+  because: Same subcategory in the cybersecurity catalog.
+
+https://github.com/drizzle-team/drizzle-orm:
+  # The skills live on release tags, not on the default branch.
+  resolve: head-or-tag
+  skill_path: drizzle-kit/skills/drizzle

@@ -21,6 +21,8 @@ metadata:
       because: IAM policies are access control for infrastructure.
     - name: terraform-style-guide
       because: Terraform configuration follows HashiCorp's own style and workflow skills.
+    - name: gcloud
+      because: A Google Cloud change made with gcloud uses Google's own command skill.
 ---
 
 # Infrastructure as code

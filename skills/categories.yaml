@@ -146,6 +146,10 @@ delivery:
       label: Hosting
       label_ja: ホスティング
       description: Deploy and operate applications on AWS, Railway, and Vercel.
+    gcp:
+      label: Google Cloud
+      label_ja: Google Cloud
+      description: Official Google Cloud skills for the gcloud CLI, Cloud Run, GKE, data, IAM, and operations.
 
 architecture:
   label: Architecture

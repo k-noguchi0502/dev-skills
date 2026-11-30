@@ -1,0 +1,63 @@
+name: Update vendored skills
+
+on:
+  schedule:
+    # Monday 00:00 UTC, which is 09:00 in Japan.
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-vendored-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e . pytest
+      - run: python scripts/sync_upstream.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - id: dirty
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.dirty.outputs.changed == 'true'
+        run: python -m pytest -q
+      - if: steps.dirty.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "$(cat <<'EOF'
+          Update vendored skills from upstream.
+
+          Refresh skills whose source repository moved, and regenerate the catalog.
+          EOF
+          )"
+          git fetch origin update-vendored-skills || true
+          if git rev-parse --verify origin/update-vendored-skills >/dev/null 2>&1; then
+            git push --force-with-lease=refs/heads/update-vendored-skills:refs/remotes/origin/update-vendored-skills origin HEAD:update-vendored-skills
+          else
+            git push -u origin HEAD:update-vendored-skills
+          fi
+          existing="$(gh pr list --head update-vendored-skills --json number --jq '.[0].number')"
+          if [ -z "$existing" ]; then
+            gh pr create --base main --head update-vendored-skills --title "Update vendored skills from upstream" --body-file /tmp/dev-skills-sync-report.md
+          else
+            gh pr edit "$existing" --body-file /tmp/dev-skills-sync-report.md
+          fi

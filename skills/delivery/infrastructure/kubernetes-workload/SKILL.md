@@ -19,6 +19,8 @@ metadata:
       because: Probes and metrics tell the platform and operators whether the workload is healthy.
     - name: deployment-rollback
       because: Rollout strategy and revision history are how Kubernetes rolls back.
+    - name: gke-basics
+      because: GKE workloads start from Google's own cluster guidance.
 ---
 
 # Kubernetes workload

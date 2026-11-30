@@ -15,8 +15,8 @@ relates_to:
   - name: prisma-orm-setup
     because: A Prisma schema is the other ORM path, with its own client and migrations.
 source:
-  repository: https://www.npmjs.com/package/drizzle-kit
-  revision: 1.0.0-rc.6
-  path: skills/drizzle
+  repository: https://github.com/drizzle-team/drizzle-orm
+  revision: f163324decffcc67b47c6f3dda43ca7bb5aaec49
+  path: drizzle-kit/skills/drizzle
   license: MIT (drizzle-kit package.json); repository drizzle-team/drizzle-orm is Apache-2.0
   copyright: Copyright (c) Drizzle Team

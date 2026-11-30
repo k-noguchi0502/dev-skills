@@ -131,13 +131,14 @@ class CatalogTests(unittest.TestCase):
 
     def test_vendored_skills_are_verbatim_and_licensed(self) -> None:
         vendored = [skill for skill in self.catalog.skills if skill.source]
-        self.assertEqual(len(vendored), 888)
+        self.assertEqual(len(vendored), 1084)
         for name, path in {
             "terraform-style-guide": "delivery/terraform/terraform-style-guide",
             "aws-lambda": "delivery/hosting/aws-lambda",
             "deploy": "delivery/hosting/deploy",
             "use-railway": "delivery/hosting/use-railway",
             "deploy-to-vercel": "delivery/hosting/deploy-to-vercel",
+            "gcloud": "delivery/gcp/gcloud",
             "gh": "collaboration/git/gh",
         }.items():
             self.assertEqual(self.catalog.by_name(name).path, path)

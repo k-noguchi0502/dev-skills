@@ -1,0 +1,15 @@
+practices:
+- Google Cloud
+reason: >-
+  Official Google Cloud workflow, vendored from https://github.com/google/skills
+  at fd050d40b399 so the agent follows the current product skill instead of older training data.
+reason_ja: Google Cloud 公式（google/skills）の手順。
+relates_to:
+- name: gke-workload-identity
+  because: Same Google Cloud subcategory in this catalog.
+source:
+  repository: https://github.com/google/skills
+  revision: fd050d40b39995977e21ec979c4420acc6274636
+  path: skills/cloud/gke-upgrades
+  license: Apache-2.0
+  copyright: Copyright Google LLC
