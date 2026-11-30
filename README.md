@@ -23,7 +23,8 @@ python -m venv .venv
       "command": "${workspaceFolder}/.venv/bin/python",
       "args": ["-m", "dev_skills_mcp"],
       "env": {
-        "PYTHONPATH": "${workspaceFolder}/src"
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "DEV_SKILLS_DENY_OFFENSIVE": "0"
       }
     }
   }
@@ -31,6 +32,8 @@ python -m venv .venv
 ```
 
 すべてのプロジェクトで使うときは、同じ内容を `~/.cursor/mcp.json` に足し、`command` と `PYTHONPATH` をこのリポジトリの絶対パスにする。足すサーバは `dev-skills` の1つ。
+
+`DEV_SKILLS_DENY_OFFENSIVE` を `1` にすると、攻撃の実行、攻略、攻撃シミュレーションを手順にする `cybersecurity` のスキルを、一覧と本文の両方から外す。検出、調査、防御の実装、復旧の確認は残る。`security` の防御手順は対象にならない。`0` のときは全部配る。`true`、`yes`、`on` も `1` と同じ。
 
 スキルファイルを変えたあとは MCP サーバを再起動する。カタログは起動時に読む。
 
@@ -40,17 +43,17 @@ python -m venv .venv
 
 | カテゴリー | サブカテゴリー |
 | --- | --- |
-| セキュリティ `security` | `appsec`, `identity`, `secrets-crypto`, `supply-chain`, `secops` |
+| セキュリティ `security` | `appsec`, `identity`, `secrets-crypto`, `supply-chain`, `secops`, `audit` |
 | WEB `web` | `frontend`, `design`, `inclusive`, `http` |
 | 言語 `languages` | `application`, `systems`, `scripting` |
-| データ `data` | `database`, `caching`, `privacy`, `time` |
+| データ `data` | `database`, `caching`, `privacy`, `time`, `money`, `ingest` |
 | 品質 `quality` | `testing`, `debugging`, `ci` |
-| 共同作業 `collaboration` | `git`, `review`, `community` |
+| 共同作業 `collaboration` | `git`, `review`, `community`, `superpowers`, `engineering`, `practice` |
 | デリバリー `delivery` | `release`, `infrastructure`, `terraform`, `hosting`, `gcp` |
 | 設計 `architecture` | `decisions`, `code` |
-| 運用 `operations` | `monitoring`, `incident` |
+| 運用 `operations` | `monitoring`, `incident`, `runtime`, `recovery` |
 | ドキュメント `documentation` | `writing` |
-| 技術スタック `stack` | `typescript`, `react`, `styling`, `server`, `elixir`, `orm`, `auth`, `next`, `svelte`, `backend`, `agents` |
+| 技術スタック `stack` | `typescript`, `react`, `react-native`, `styling`, `server`, `elixir`, `orm`, `auth`, `next`, `svelte`, `backend`, `agents` |
 | サイバーセキュリティ運用 `cybersecurity` | 33 サブカテゴリー（`skills/categories.yaml`） |
 
 ここで書いたスキルの関連理由は `SKILL.md` の `metadata.reason` / `metadata.reason_ja`。取り込みスキルでは `.dev-skills.yaml` にある。`metadata.relates_to` は次に読むスキルとその理由で、カテゴリーをまたいでつながる。
@@ -76,7 +79,12 @@ python -m venv .venv
 | Terraform 16 件と `aws-ami-builder` | [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) `5e30fa5c` | MPL-2.0, HashiCorp, Inc. |
 | AWS 12 件 | [awslabs/agent-plugins](https://github.com/awslabs/agent-plugins) `a8eea0d0` | Apache-2.0, Amazon.com, Inc. or its affiliates |
 | `use-railway` | [railwayapp/railway-skills](https://github.com/railwayapp/railway-skills) `29b37e47` | MIT, Railway Corporation |
-| Vercel 3 件 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `5a37a632` | README が MIT。LICENSE が無いので Vercel, Inc. の MIT 文面を同梱 |
+| Vercel 9 件 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `5a37a632` | README が MIT。LICENSE が無いので Vercel, Inc. の MIT 文面を同梱 |
+| Superpowers 15 件 | [obra/superpowers](https://github.com/obra/superpowers) `22f0b463` | MIT, Jesse Vincent |
+| 開発ワークフロー 30 件 | [mattpocock/skills](https://github.com/mattpocock/skills) `255351f0` | MIT, Matt Pocock |
+| 開発の実践 25 件 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `e997ac5b` | MIT, Addy Osmani |
+| `karpathy-guidelines` | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) `2c606141` | README と plugin.json が MIT。LICENSE が無いので forrestchang の MIT 文面を同梱 |
+| Trail of Bits 97 件 | [trailofbits/skills](https://github.com/trailofbits/skills) `149d7b21` | CC-BY-SA-4.0, Trail of Bits |
 | `gh`, `gh-skill` | [cli/cli](https://github.com/cli/cli) `aec38089` | MIT, GitHub Inc. |
 | Google Cloud 196 件（`skills/cloud` 全体） | [google/skills](https://github.com/google/skills) `fd050d40` | Apache-2.0, Google LLC |
 | サイバーセキュリティ 818 件 | [mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) `54a79883` | Apache-2.0 |
@@ -88,7 +96,7 @@ python -m venv .venv
 - [better-auth/skills](https://github.com/better-auth/skills) はライセンスが無い。React Aria の公式スキルは約 180 ファイルの生成物。Tailwind CSS と React には公式スキルが無い。この4つはここで書いた。
 - AWS の SageMaker と HyperPod、Azure 向け Packer。
 - `google/skills` の広告、アナリティクス、開発者向け製品、端末向けスキル。
-- vercel-labs の React 性能、composition、React Native、view transitions。
+- Matt Pocock の `skills/in-progress` は未公開の下書き。`code-review` はここの同名スキルと衝突する。Addy Osmani の `test-driven-development` は Superpowers の同名スキルと衝突する。Trail of Bits のテスト用フィクスチャは入れていない。
 - Prisma の非推奨エイリアスと `prisma-compute`。`svelte-mcp-feedback`。
 - Anthropic の文書作成・デザイン素材（`docx`, `pdf`, `pptx`, `xlsx`, テーマ、フォント）。`web-artifacts-builder` はバイナリの tar を同梱している。
 - Stripe。配布元が Git リポジトリではなく、ライセンスを確認できるまで入れていない。

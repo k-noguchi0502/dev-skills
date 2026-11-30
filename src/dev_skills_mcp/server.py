@@ -12,6 +12,7 @@ from dev_skills_mcp.extension import (
     read_file_for_tool,
     read_for_tool,
 )
+from dev_skills_mcp.policy import deny_offensive_enabled
 
 INSTRUCTIONS = """\
 This server is the only distribution point for this development-skill catalog (MCP Skills extension io.modelcontextprotocol/skills). Do not copy a skill into ~/.cursor/skills, .cursor/skills, or ~/.agents/skills. Adding this one server is the install.
@@ -23,11 +24,21 @@ Before development work, choose the skill whose description matches the task and
 Hosts that implement the extension use skills/list and skills/get, then resources/read. Other hosts, including Cursor, call list_categories or list_skills (optionally with category), then read_skill, then read_skill_file. reason is why the skill is in the catalog. relates_to is why another skill comes next. A skill with source is upstream text served verbatim under the license file in its directory. A skill with manual_only runs only when the user asks for it by name.
 
 このサーバだけで開発スキルを配布する。スキルをローカルの skills ディレクトリへ追加しない。カテゴリー（例: security/appsec、web/http、stack/typescript、cybersecurity/threat-hunting）と説明、関連理由でスキルを選び、本文を読んでから作業する。cybersecurity はコミュニティ製の運用手順で攻撃側も含む。許可を得た対象に限って使い、開発中の防御は security を優先する。manual_only のスキルはユーザーが名前で頼んだときだけ使う。
+
+Set DEV_SKILLS_DENY_OFFENSIVE=1 in this server's env inside mcp.json to withhold offensive cybersecurity skills (attack, exploit, and attack-simulation procedures). Detection, investigation, hardening, recovery drills, and the whole security category stay. mcp.json の env で DEV_SKILLS_DENY_OFFENSIVE=1 にすると、攻撃の実行・攻略・攻撃シミュレーションの cybersecurity スキルを配らない。検出、調査、防御の実装、復旧の確認と、security カテゴリーは残る。
+"""
+
+DENIED_NOTE = """
+DEV_SKILLS_DENY_OFFENSIVE is set for this process. Offensive cybersecurity skills are not served. Use the security category for defensive development work.
+このプロセスは DEV_SKILLS_DENY_OFFENSIVE が有効です。攻撃的な cybersecurity スキルは配りません。開発中の防御は security を使います。
 """
 
 
-def build_server(catalog: Catalog | None = None) -> MCPServer:
-    loaded = catalog if catalog is not None else Catalog.load()
+def build_server(catalog: Catalog | None = None, *, deny_offensive: bool | None = None) -> MCPServer:
+    full = catalog if catalog is not None else Catalog.load()
+    if deny_offensive is None:
+        deny_offensive = deny_offensive_enabled()
+    served = full.excluding_offensive() if deny_offensive else full
     server = MCPServer(
         name="dev-skills",
         title="Development skills",
@@ -35,9 +46,9 @@ def build_server(catalog: Catalog | None = None) -> MCPServer:
             "Worldwide development workflows as Agent Skills over MCP, grouped by category. "
             "Add this one server instead of installing each skill."
         ),
-        instructions=INSTRUCTIONS,
+        instructions=INSTRUCTIONS + (DENIED_NOTE if deny_offensive else ""),
         version="0.3.0",
-        extensions=[SkillsOverMcp(loaded)],
+        extensions=[SkillsOverMcp(served, full)],
     )
 
     @server.tool(
@@ -49,7 +60,7 @@ def build_server(catalog: Catalog | None = None) -> MCPServer:
         ),
     )
     def list_categories() -> dict[str, object]:
-        return categories_for_tool(loaded)
+        return categories_for_tool(served)
 
     @server.tool(
         name="list_skills",
@@ -61,7 +72,7 @@ def build_server(catalog: Catalog | None = None) -> MCPServer:
         ),
     )
     def list_skills(query: str | None = None, category: str | None = None) -> dict[str, object]:
-        return list_for_tool(loaded, query, category)
+        return list_for_tool(served, query, category)
 
     @server.tool(
         name="read_skill",
@@ -71,7 +82,7 @@ def build_server(catalog: Catalog | None = None) -> MCPServer:
         ),
     )
     def read_skill(name: str) -> dict[str, object]:
-        return read_for_tool(loaded, name)
+        return read_for_tool(served, name, full)
 
     @server.tool(
         name="read_skill_file",
@@ -81,6 +92,6 @@ def build_server(catalog: Catalog | None = None) -> MCPServer:
         ),
     )
     def read_skill_file(uri: str) -> dict[str, object]:
-        return read_file_for_tool(loaded, uri)
+        return read_file_for_tool(served, uri, full)
 
     return server

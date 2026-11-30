@@ -1,0 +1,14 @@
+practices:
+- Superpowers
+reason: Superpowers workflow for design, planning, test-first implementation, and review, vendored from
+  https://github.com/obra/superpowers at 22f0b463e7a5.
+reason_ja: 設計、計画、テスト先行、レビューの Superpowers 手順。
+relates_to:
+- name: test-driven-development
+  because: Same Superpowers workflow in this catalog.
+source:
+  repository: https://github.com/obra/superpowers
+  revision: 22f0b463e7a5e579904dd6211a520321035526f7
+  path: skills/systematic-debugging
+  license: MIT
+  copyright: Copyright (c) 2025 Jesse Vincent

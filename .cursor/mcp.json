@@ -5,7 +5,8 @@
       "command": "${workspaceFolder}/.venv/bin/python",
       "args": ["-m", "dev_skills_mcp"],
       "env": {
-        "PYTHONPATH": "${workspaceFolder}/src"
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "DEV_SKILLS_DENY_OFFENSIVE": "0"
       }
     }
   }

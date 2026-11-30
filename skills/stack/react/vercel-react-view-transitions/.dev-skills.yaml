@@ -1,0 +1,15 @@
+practices:
+- Vercel
+reason: Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+reason_ja: Vercel の実装ガイドライン。
+relates_to:
+- name: vercel-composition-patterns
+  because: Same Vercel React guideline.
+- name: react-components
+  because: A Vercel React guideline still follows the project's component rules.
+source:
+  repository: https://github.com/vercel-labs/agent-skills
+  revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  path: skills/react-view-transitions
+  license: MIT
+  copyright: Copyright (c) Vercel, Inc.

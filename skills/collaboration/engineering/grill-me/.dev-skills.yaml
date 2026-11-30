@@ -1,0 +1,13 @@
+practices:
+- engineering workflow
+reason: Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+reason_ja: 仕様、テスト、調査、引き継ぎの開発ワークフロー。
+relates_to:
+- name: grill-with-docs
+  because: Same engineering workflow catalog.
+source:
+  repository: https://github.com/mattpocock/skills
+  revision: 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777
+  path: skills/productivity/grill-me
+  license: MIT
+  copyright: Copyright (c) 2026 Matt Pocock

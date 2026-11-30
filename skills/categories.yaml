@@ -4,7 +4,7 @@
 security:
   label: Security
   label_ja: セキュリティ
-  description: Defensive work on trust boundaries, identity, secrets, the supply chain, and security operations.
+  description: Defensive work on trust boundaries, identity, secrets, the supply chain, security operations, and audits of code you maintain.
   subcategories:
     appsec:
       label: Application security
@@ -26,6 +26,10 @@ security:
       label: Security operations
       label_ja: セキュリティ運用
       description: Threat modeling, vulnerability triage, and security-relevant records.
+    audit:
+      label: Security audit
+      label_ja: セキュリティ監査
+      description: Review, fuzzing, and static analysis for code you maintain, from Trail of Bits.
 
 web:
   label: Web
@@ -70,7 +74,7 @@ languages:
 data:
   label: Data
   label_ja: データ
-  description: Stored data, its shape, its speed, and the people it describes.
+  description: Stored data, its shape, its speed, the money it records, and the people it describes.
   subcategories:
     database:
       label: Databases
@@ -88,6 +92,14 @@ data:
       label: Time
       label_ja: 時刻
       description: Instants, calendar dates, and time zones.
+    money:
+      label: Money
+      label_ja: 金額
+      description: Amounts, currencies, and rounding.
+    ingest:
+      label: Ingest
+      label_ja: 取り込み
+      description: Bulk imports from files and outside systems.
 
 quality:
   label: Quality
@@ -110,7 +122,7 @@ quality:
 collaboration:
   label: Collaboration
   label_ja: 共同作業
-  description: How changes move between people.
+  description: How a change is planned, reviewed, and moved between people.
   subcategories:
     git:
       label: Git
@@ -124,6 +136,18 @@ collaboration:
       label: Community
       label_ja: コミュニティ
       description: Contributions to projects you do not own.
+    superpowers:
+      label: Superpowers
+      label_ja: Superpowers
+      description: Design, planning, test-first implementation, and review from the Superpowers workflow.
+    engineering:
+      label: Engineering workflows
+      label_ja: 開発ワークフロー
+      description: Specs, tests, diagnosis, and handoff from Matt Pocock's skills.
+    practice:
+      label: Engineering practice
+      label_ja: 開発の実践
+      description: Spec, implementation, verification, review, and release from Addy Osmani's skills.
 
 delivery:
   label: Delivery
@@ -168,7 +192,7 @@ architecture:
 operations:
   label: Operations
   label_ja: 運用
-  description: Running software after it ships.
+  description: Running software after it ships, including how a process stops and how stored data comes back.
   subcategories:
     monitoring:
       label: Monitoring
@@ -178,6 +202,14 @@ operations:
       label: Incidents
       label_ja: インシデント
       description: Responding to and learning from outages.
+    runtime:
+      label: Process runtime
+      label_ja: プロセス
+      description: Startup checks, health, and shutdown.
+    recovery:
+      label: Recovery
+      label_ja: 復旧
+      description: Backups and a restore that has been tried.
 
 documentation:
   label: Documentation
@@ -201,7 +233,11 @@ stack:
     react:
       label: React
       label_ja: React
-      description: React 19 components and accessible primitives from React Aria.
+      description: React 19 components, Vercel composition and performance skills, and accessible primitives from React Aria.
+    react-native:
+      label: React Native
+      label_ja: React Native
+      description: React Native skills from Vercel.
     styling:
       label: Styling
       label_ja: スタイリング

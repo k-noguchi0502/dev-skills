@@ -19,6 +19,8 @@ metadata:
       because: Removing or redefining a field is a major change and belongs in the release notes.
     - name: internationalization
       because: User-facing strings in a payload are content, not a stable machine contract.
+    - name: cryptography-use
+      because: A public identifier is a random value from a vetted generator, not a guessable sequence.
 ---
 
 # API contract
@@ -39,6 +41,7 @@ These are breaks: removing a field, changing a type, changing the meaning of a s
 2. Say which clients are in production and whether they tolerate the addition.
 3. Document the error cases a caller can hit, with the code and the condition, not only the happy path.
 4. Keep identifiers and timestamps in the form the API already uses.
+5. A public identifier is unguessable. Do not put a database sequence, or any other internal key, in a URL, a token, or a response.
 
 ## Done when
 

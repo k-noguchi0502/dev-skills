@@ -4,55 +4,64 @@
 
 スキルは `カテゴリー/サブカテゴリー/スキル名` に置かれ、そのパスが `skill://` URI になる。関連理由は、そのスキルをこのカタログに入れた理由。続くリンクは、次に読むスキルとその理由。
 
-全 1178 スキル。
+全 1357 スキル。
 
 ## 目次
 
-- セキュリティ / Security (`security`): 20
+- セキュリティ / Security (`security`): 117
   - アプリケーションセキュリティ (`security/appsec`): `csrf-protection`, `file-upload-safety`, `injection-prevention`, `input-validation`, `secure-change`, `ssrf-prevention`, `xss-prevention`
   - 認証・認可 (`security/identity`): `access-control`, `authentication`, `oauth-oidc`, `password-storage`, `session-management`
   - 秘密情報・暗号 (`security/secrets-crypto`): `cryptography-use`, `secrets-management`
   - サプライチェーン (`security/supply-chain`): `ci-pipeline-hardening`, `dependency-audit`, `dependency-update`
   - セキュリティ運用 (`security/secops`): `security-logging`, `threat-modeling`, `vulnerability-triage`
-- WEB / Web (`web`): 28
+  - セキュリティ監査 (`security/audit`): `address-sanitizer`, `adjudicate-regression`, `aflpp`, `agentic-actions-auditor`, `algorand-vulnerability-scanner`, `atheris`, `audit-augmentation`, `audit-context-building`, `audit-prep-assistant`, `burpsuite-project-parser`, `c-review`, `cairo-vulnerability-scanner`, `cargo-fuzz`, `chrome-mcp-troubleshooting`, `code-improver`, `code-maturity-assessor`, `codeql`, `constant-time-analysis`, `constant-time-testing`, `cosmos-vulnerability-scanner`, `coverage-analysis`, `crypto-protocol-diagram`, `cvss-scoring`, `devcontainer-setup`, `diagramming-code`, `differential-review`, `dimensional-analysis`, `dwarf-expert`, `entry-point-analyzer`, `firebase-apk-scanner`, `fp-check`, `fuzzing-dictionary`, `fuzzing-obstacles`, `genotoxic`, `gh-cli`, `github-triage`, `goal-prompt`, `graph-evolution`, `guidelines-advisor`, `harness-writing`, `hunt-regressions`, `implement-patch`, `interpreting-culture-index`, `let-fate-decide`, `libafl`, `libfuzzer`, `mermaid-to-proverif`, `modern-cpp`, `modern-python`, `mutation-testing`, `open-sourcing`, `ossfuzz`, `patching-bugs`, `post-patch-validation`, `pr-improver`, `prepare-regression`, `property-based-testing`, `prove-patch`, `regression-hunt`, `replay-regression`, `report-regressions`, `reproduce-bug`, `reproduce-regression`, `review-walkthrough`, `rust-review`, `ruzzy`, `sarif-parsing`, `second-opinion`, `secure-workflow-guide`, `semgrep`, `semgrep-rule-creator`, `semgrep-rule-variant-creator`, `sharp-edges`, `skill-improver`, `slicing-code-context`, `solana-vulnerability-scanner`, `spec-to-code-compliance`, `substrate-vulnerability-scanner`, `supply-chain-risk-auditor`, `taint-trace`, `testing-handbook-generator`, `token-integration-analyzer`, `ton-vulnerability-scanner`, `trailmark`, `trailmark-finding-triage`, `trailmark-review-gate`, `trailmark-structural`, `trailmark-summary`, `trailmark-variant-neighborhood`, `validate-bug`, `variant-analysis`, `vector-forge`, `vulnerability-triage-brocards`, `writing-lean-proofs`, `wycheproof`, `yara-rule-authoring`, `zeroize-audit`
+- WEB / Web (`web`): 29
   - フロントエンド (`web/frontend`): `client-state`, `form-handling`, `frontend-design`, `frontend-ui`, `migrate-radix-to-base`, `seo-metadata`, `shadcn`, `web-performance`
-  - ビジュアルデザイン (`web/design`): `color-contrast`, `css-cascade`, `data-table`, `design-tokens`, `images-and-icons`, `interface-copy`, `interface-motion`, `interface-states`, `overlay-ui`, `responsive-layout`, `web-typography`
+  - ビジュアルデザイン (`web/design`): `color-contrast`, `css-cascade`, `data-table`, `design-tokens`, `images-and-icons`, `interface-copy`, `interface-motion`, `interface-states`, `overlay-ui`, `responsive-layout`, `web-design-guidelines`, `web-typography`
   - アクセシビリティ・国際化 (`web/inclusive`): `accessibility`, `internationalization`
   - HTTP・API (`web/http`): `api-contract`, `cors-config`, `http-caching`, `rate-limiting`, `rest-api-design`, `security-headers`, `webhook-integration`
 - 言語 / Languages (`languages`): 6
   - アプリケーション言語 (`languages/application`): `java-change`, `python-change`, `typescript-change`
   - システム言語 (`languages/systems`): `go-change`, `rust-change`
   - スクリプト (`languages/scripting`): `shell-script`
-- データ / Data (`data`): 6
+- データ / Data (`data`): 8
   - データベース (`data/database`): `database-migration`, `schema-indexing`, `sql-query`
   - キャッシュ (`data/caching`): `cache-strategy`
   - プライバシー (`data/privacy`): `personal-data`
   - 時刻 (`data/time`): `time-handling`
+  - 金額 (`data/money`): `money`
+  - 取り込み (`data/ingest`): `bulk-import`
 - 品質 / Quality (`quality`): 10
   - テスト (`quality/testing`): `accessibility-test`, `e2e-test`, `flaky-test`, `playwright-cli`, `test-design`, `visual-regression`, `webapp-testing`
   - デバッグ・性能 (`quality/debugging`): `performance-change`, `systematic-debug`
   - CI (`quality/ci`): `ci-failure`
-- 共同作業 / Collaboration (`collaboration`): 8
+- 共同作業 / Collaboration (`collaboration`): 78
   - Git (`collaboration/git`): `branch-strategy`, `commit-message`, `gh`, `gh-skill`, `merge-conflict`
   - レビュー (`collaboration/review`): `code-review`, `pull-request`
   - コミュニティ (`collaboration/community`): `open-source-contribution`
+  - Superpowers (`collaboration/superpowers`): `brainstorming`, `diagnosing-superpowers`, `dispatching-parallel-agents`, `executing-plans`, `finishing-a-development-branch`, `receiving-code-review`, `requesting-code-review`, `subagent-driven-development`, `systematic-debugging`, `test-driven-development`, `using-git-worktrees`, `using-superpowers`, `verification-before-completion`, `writing-plans`, `writing-skills`
+  - 開発ワークフロー (`collaboration/engineering`): `ask-matt`, `codebase-design`, `diagnosing-bugs`, `domain-modeling`, `git-guardrails-claude-code`, `grill-me`, `grill-with-docs`, `grilling`, `handoff`, `implement`, `implement-spec`, `improve-codebase-architecture`, `migrate-to-shoehorn`, `pr`, `prototype`, `research`, `retro`, `scaffold-exercises`, `setup-matt-pocock-skills`, `setup-pre-commit`, `tdd`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `triage`, `wait-what`, `wayfinder`, `wizard`, `writing-for-agents`
+  - 開発の実践 (`collaboration/practice`): `accessibility-engineering`, `api-and-interface-design`, `browser-testing-with-devtools`, `ci-cd-and-automation`, `code-review-and-quality`, `code-simplification`, `constraint-driven-development`, `context-engineering`, `debugging-and-error-recovery`, `deprecation-and-migration`, `documentation-and-adrs`, `doubt-driven-development`, `frontend-ui-engineering`, `git-workflow-and-versioning`, `idea-refine`, `incremental-implementation`, `interview-me`, `observability-and-instrumentation`, `performance-optimization`, `planning-and-task-breakdown`, `security-and-hardening`, `shipping-and-launch`, `source-driven-development`, `spec-driven-development`, `using-agent-skills`
 - デリバリー / Delivery (`delivery`): 235
   - リリース (`delivery/release`): `deployment-rollback`, `feature-flag`, `release-versioning`
   - インフラ (`delivery/infrastructure`): `container-image`, `infrastructure-as-code`, `kubernetes-workload`
   - Terraform (`delivery/terraform`): `azure-verified-modules`, `new-terraform-provider`, `provider-actions`, `provider-configuration`, `provider-docs`, `provider-ephemeral-resources`, `provider-framework-migration`, `provider-resources`, `provider-test-patterns`, `refactor-module`, `run-acceptance-tests`, `terraform-policy`, `terraform-search-import`, `terraform-stacks`, `terraform-style-guide`, `terraform-test`
   - ホスティング (`delivery/hosting`): `amplify-workflow`, `api-gateway`, `aws-ami-builder`, `aws-architecture-diagram`, `aws-lambda`, `aws-lambda-durable-functions`, `aws-lambda-managed-instances`, `aws-lambda-microvms`, `aws-serverless-deployment`, `aws-step-functions`, `deploy`, `deploy-to-vercel`, `dsql`, `elastic-beanstalk`, `use-railway`, `vercel-cli-with-tokens`, `vercel-optimize`
   - Google Cloud (`delivery/gcp`): `agent-platform-access-audit`, `agent-platform-agent-registry`, `agent-platform-alert-configuration`, `agent-platform-architecture`, `agent-platform-autorater-customization`, `agent-platform-deploy`, `agent-platform-endpoint-management`, `agent-platform-eval-flywheel`, `agent-platform-inference`, `agent-platform-migrate-from-ai-studio`, `agent-platform-model-registry`, `agent-platform-prompt-management`, `agent-platform-rag-engine-management`, `agent-platform-skill-registry`, `agent-platform-troubleshooting`, `agent-platform-tuning`, `agent-platform-tuning-management`, `alloydb-basics`, `api-gateway-backend-security-and-rate-limiting`, `api-gateway-mcp-server`, `api-gateway-openapi-spec-authoring`, `api-gateway-troubleshooting`, `apigee-agent-gateway-governance`, `application-design-center-design-deploy`, `application-integration-authoring`, `application-integration-basics`, `application-integration-troubleshooting`, `assured-workloads-basics`, `assuredworkloads-environment-assessor`, `assuredworkloads-frameworks-author`, `assuredworkloads-frameworks-navigator`, `bigquery-ai-ml`, `bigquery-basics`, `bigquery-bigframes`, `bigquery-migration-data-exporter`, `bigquery-migration-data-loader`, `bigquery-migration-metadata-extractor`, `bigquery-migration-sql-translator`, `bigquery-migration-validator`, `bigquery-observability`, `bigquery-optimization`, `bigquery-troubleshooting`, `bigquery-udfs`, `bigtable-basics`, `cloud-armor-crs-rule-upgrader`, `cloud-build-basics`, `cloud-databases-onboarding`, `cloud-logging-configuration-basics`, `cloud-logging-cross-project-configuration`, `cloud-logging-finops`, `cloud-logging-query-generation`, `cloud-monitoring-alert-configuration`, `cloud-monitoring-chart-generation`, `cloud-monitoring-list-time-series-request`, `cloud-monitoring-metric-selection`, `cloud-monitoring-notification-channels-configuration`, `cloud-monitoring-promql-query`, `cloud-network-insights`, `cloud-operator`, `cloud-operator-admin-setup`, `cloud-operator-setup`, `cloud-operator-share-context`, `cloud-run-alert-configuration`, `cloud-run-basics`, `cloud-sql-basics`, `cloud-trace-querying`, `compute-future-reservations`, `compute-host-events-troubleshooting`, `compute-mig-autoscaling-troubleshooting`, `compute-on-demand-reservations`, `compute-resource-availability-troubleshooting`, `compute-spot-capacity-advice`, `compute-vm-creation`, `datalineage-bigquery-asset-impact-analysis`, `datalineage-summary`, `dbt-sf-to-bq-translator`, `detection-engineering-coverage-evaluation`, `developer-device-platform-basics`, `developer-device-platform-device-run`, `developing-genkit-dart`, `developing-genkit-go`, `developing-genkit-js`, `developing-genkit-python`, `firebase-basics`, `gcloud`, `gemini-agents-api`, `gemini-api`, `gemini-interactions-api`, `gemini-live-api`, `gke-ai-troubleshooting-handle-disruption-gpu-tpu`, `gke-ai-troubleshooting-jobset-interruption`, `gke-ai-troubleshooting-node-unresponsive-timeout`, `gke-ai-troubleshooting-tpu-dynamic-slices-monitoring`, `gke-ai-troubleshooting-tpu-metrics-monitoring`, `gke-ai-troubleshooting-tpu-mxla-hang`, `gke-ai-troubleshooting-tpu-partition-overlap`, `gke-ai-troubleshooting-tpu-performance-degradation`, `gke-ai-troubleshooting-tpu-reservation-stockout`, `gke-ai-troubleshooting-tpu-slice-mig-stuck-updating`, `gke-ai-troubleshooting-tpu-vbar-oom`, `gke-ai-troubleshooting-tpu-vm-repair-stuck`, `gke-alert-configuration`, `gke-app-onboarding`, `gke-backup-dr`, `gke-basics`, `gke-batch-hpc`, `gke-capacity-triage`, `gke-cluster-autoscaler`, `gke-cluster-creation`, `gke-compute-classes`, `gke-cost-analysis`, `gke-cost-optimization`, `gke-custom-golden-image-discovery`, `gke-golden-path`, `gke-inference`, `gke-kueue-troubleshooting`, `gke-manifest-generation`, `gke-multitenancy`, `gke-networking`, `gke-node-notready`, `gke-observability`, `gke-platform-security`, `gke-productionize`, `gke-reliability`, `gke-service-networking`, `gke-statefulset-without-probes`, `gke-storage`, `gke-storage-troubleshooting`, `gke-unprotected-statefulset`, `gke-upgrades`, `gke-workload-identity`, `gke-workload-scaling`, `gke-workload-scaling-troubleshooting`, `gke-workload-security`, `gke-workload-troubleshooting`, `google-agents-cli-onboarding`, `google-cicd-deploy`, `google-cicd-pipeline-design`, `google-cicd-release-orchestration`, `google-cicd-terraform`, `google-cloud-filestore-auditing`, `google-cloud-filestore-autoscale`, `google-cloud-filestore-log-troubleshooting`, `google-cloud-filestore-nfs-browser`, `google-cloud-global-frontend-configuration`, `google-cloud-networking-observability`, `google-cloud-recipe-auth`, `google-cloud-recipe-foundation-builder`, `google-cloud-recipe-onboarding`, `google-cloud-release-radar`, `google-cloud-scc-query`, `google-cloud-scc-remediation`, `google-cloud-slo-alert-configuration`, `google-cloud-solution-agentic-ai-bidirectional-streaming`, `google-cloud-solution-agentic-ai-borderless-data-lakehouse`, `google-cloud-solution-agentic-ai-data-science-workflow`, `google-cloud-solution-agentic-analytics-spark-knowledge-catalog`, `google-cloud-solution-architecture`, `google-cloud-solution-build-deploy-agents`, `google-cloud-solution-event-driven-decoupling`, `google-cloud-solution-guided-gke-ai-migration`, `google-cloud-solution-hybrid-search-alloydb`, `google-cloud-solution-multi-agent-security`, `google-cloud-solution-n-tier-serverless-web-app`, `google-cloud-solution-rag-enterprise-search-gke-sqldb`, `google-cloud-storage-basics`, `google-cloud-storage-bucket-architect`, `google-cloud-storage-diagnostic`, `google-cloud-storage-fuse`, `google-cloud-waf-cost-optimization`, `google-cloud-waf-operational-excellence`, `google-cloud-waf-performance-optimization`, `google-cloud-waf-reliability`, `google-cloud-waf-security`, `google-cloud-waf-sustainability`, `iam-helper-for-policy-management`, `iam-helper-for-policy-simulator`, `iam-helper-for-privileged-access-management`, `iam-helper-for-troubleshooting`, `iap-agent-platform-troubleshooting`, `managed-airflow-dag-authoring`, `managed-airflow-dag-troubleshooting`, `managed-airflow-migrations`, `managed-airflow-recommendations`, `pathways-workload`, `secops-cases`, `secops-detection-engineering`, `secops-hunt`, `secops-investigate`, `secops-triage`, `servicehealth-incident-correlation`, `spanner-basics`, `spanner-graph-query-tuning`, `spanner-graph-schema-best-practices`, `spanner-relational-to-graph`, `workload-manager-basics`
-- 設計 / Architecture (`architecture`): 5
+- 設計 / Architecture (`architecture`): 7
   - 設計判断 (`architecture/decisions`): `architecture-decision`
-  - コード構造 (`architecture/code`): `background-job`, `concurrency`, `error-handling`, `refactoring`
-- 運用 / Operations (`operations`): 3
+  - コード構造 (`architecture/code`): `background-job`, `concurrency`, `error-handling`, `karpathy-guidelines`, `refactoring`, `runtime-config`
+- 運用 / Operations (`operations`): 5
   - 監視 (`operations/monitoring`): `observability`, `slo-alerting`
   - インシデント (`operations/incident`): `incident-response`
-- ドキュメント / Documentation (`documentation`): 3
-  - 執筆 (`documentation/writing`): `api-documentation`, `skill-creator`, `technical-writing`
-- 技術スタック / Tool stacks (`stack`): 36
+  - プロセス (`operations/runtime`): `process-lifecycle`
+  - 復旧 (`operations/recovery`): `backup-restore`
+- ドキュメント / Documentation (`documentation`): 4
+  - 執筆 (`documentation/writing`): `api-documentation`, `skill-creator`, `technical-writing`, `writing-guidelines`
+- 技術スタック / Tool stacks (`stack`): 40
   - TypeScript (`stack/typescript`): `typescript-build-references`, `typescript-project-setup`, `typescript-publish-types`, `typescript-report-issue`, `typescript-strict`, `typescript-update`
-  - React (`stack/react`): `react-aria-components`, `react-components`
+  - React (`stack/react`): `react-aria-components`, `react-components`, `vercel-composition-patterns`, `vercel-react-best-practices`, `vercel-react-view-transitions`
+  - React Native (`stack/react-native`): `vercel-react-native-skills`
   - スタイリング (`stack/styling`): `tailwind-css`
   - サーバーフレームワーク (`stack/server`): `elysia`, `hono`, `hono-jsx`, `hono-void`
   - Elixir (`stack/elixir`): `phoenix-liveview`
@@ -99,7 +108,7 @@
 
 ## セキュリティ / Security (`security`)
 
-Defensive work on trust boundaries, identity, secrets, the supply chain, and security operations.
+Defensive work on trust boundaries, identity, secrets, the supply chain, security operations, and audits of code you maintain.
 
 ### アプリケーションセキュリティ / Application security (`security/appsec`)
 
@@ -353,6 +362,1181 @@ Practices: CVSS, coordinated vulnerability disclosure
 - `dependency-audit`: Many findings come from dependency scanners.
 - `incident-response`: An exploited vulnerability is an incident, not a backlog item.
 
+### セキュリティ監査 / Security audit (`security/audit`)
+
+Review, fuzzing, and static analysis for code you maintain, from Trail of Bits.
+
+#### address-sanitizer
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/address-sanitizer` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `adjudicate-regression`: Same Trail of Bits audit catalog.
+
+#### adjudicate-regression
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/adjudicate-regression` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `aflpp`: Same Trail of Bits audit catalog.
+
+#### aflpp
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/aflpp` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `agentic-actions-auditor`: Same Trail of Bits audit catalog.
+
+#### agentic-actions-auditor
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/agentic-actions-auditor/skills/agentic-actions-auditor` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `algorand-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### algorand-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/algorand-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `atheris`: Same Trail of Bits audit catalog.
+
+#### atheris
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/atheris` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `audit-augmentation`: Same Trail of Bits audit catalog.
+
+#### audit-augmentation
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/audit-augmentation` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `audit-context-building`: Same Trail of Bits audit catalog.
+
+#### audit-context-building
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/audit-context-building/skills/audit-context-building` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `audit-prep-assistant`: Same Trail of Bits audit catalog.
+
+#### audit-prep-assistant
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/audit-prep-assistant` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `burpsuite-project-parser`: Same Trail of Bits audit catalog.
+
+#### burpsuite-project-parser
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/burpsuite-project-parser/skills/burpsuite-project-parser` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `c-review`: Same Trail of Bits audit catalog.
+
+#### c-review
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/c-review/skills/c-review` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `cairo-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### cairo-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/cairo-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `cargo-fuzz`: Same Trail of Bits audit catalog.
+
+#### cargo-fuzz
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/cargo-fuzz` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `chrome-mcp-troubleshooting`: Same Trail of Bits audit catalog.
+
+#### chrome-mcp-troubleshooting
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/chrome-mcp-troubleshooting/skills/chrome-mcp-troubleshooting` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `code-improver`: Same Trail of Bits audit catalog.
+
+#### code-improver
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/code-improver/skills/code-improver` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `code-maturity-assessor`: Same Trail of Bits audit catalog.
+
+#### code-maturity-assessor
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/code-maturity-assessor` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `codeql`: Same Trail of Bits audit catalog.
+
+#### codeql
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/static-analysis/skills/codeql` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `constant-time-analysis`: Same Trail of Bits audit catalog.
+
+#### constant-time-analysis
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/constant-time-analysis/skills/constant-time-analysis` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `constant-time-testing`: Same Trail of Bits audit catalog.
+
+#### constant-time-testing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/constant-time-testing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `cosmos-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### cosmos-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/cosmos-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `coverage-analysis`: Same Trail of Bits audit catalog.
+
+#### coverage-analysis
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/coverage-analysis` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `crypto-protocol-diagram`: Same Trail of Bits audit catalog.
+
+#### crypto-protocol-diagram
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/crypto-protocol-diagram` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `cvss-scoring`: Same Trail of Bits audit catalog.
+
+#### cvss-scoring
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/cvss-scoring/skills/cvss-scoring` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `devcontainer-setup`: Same Trail of Bits audit catalog.
+
+#### devcontainer-setup
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/devcontainer-setup/skills/devcontainer-setup` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `diagramming-code`: Same Trail of Bits audit catalog.
+
+#### diagramming-code
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/diagramming-code` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `differential-review`: Same Trail of Bits audit catalog.
+
+#### differential-review
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/differential-review/skills/differential-review` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `dimensional-analysis`: Same Trail of Bits audit catalog.
+
+#### dimensional-analysis
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/dimensional-analysis/skills/dimensional-analysis` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `dwarf-expert`: Same Trail of Bits audit catalog.
+
+#### dwarf-expert
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/dwarf-expert/skills/dwarf-expert` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `entry-point-analyzer`: Same Trail of Bits audit catalog.
+
+#### entry-point-analyzer
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/entry-point-analyzer/skills/entry-point-analyzer` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `firebase-apk-scanner`: Same Trail of Bits audit catalog.
+
+#### firebase-apk-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/firebase-apk-scanner/skills/firebase-apk-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `fp-check`: Same Trail of Bits audit catalog.
+
+#### fp-check
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/fp-check/skills/fp-check` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `fuzzing-dictionary`: Same Trail of Bits audit catalog.
+
+#### fuzzing-dictionary
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/fuzzing-dictionary` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `fuzzing-obstacles`: Same Trail of Bits audit catalog.
+
+#### fuzzing-obstacles
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/fuzzing-obstacles` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `genotoxic`: Same Trail of Bits audit catalog.
+
+#### genotoxic
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/genotoxic` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `gh-cli`: Same Trail of Bits audit catalog.
+
+#### gh-cli
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/gh-cli/skills/gh-cli` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `github-triage`: Same Trail of Bits audit catalog.
+
+#### github-triage
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/github-triage/skills/github-triage` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `goal-prompt`: Same Trail of Bits audit catalog.
+
+#### goal-prompt
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/goal-prompt/skills/goal-prompt` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `graph-evolution`: Same Trail of Bits audit catalog.
+
+#### graph-evolution
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/graph-evolution` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `guidelines-advisor`: Same Trail of Bits audit catalog.
+
+#### guidelines-advisor
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/guidelines-advisor` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `harness-writing`: Same Trail of Bits audit catalog.
+
+#### harness-writing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/harness-writing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `hunt-regressions`: Same Trail of Bits audit catalog.
+
+#### hunt-regressions
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/hunt-regressions` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `implement-patch`: Same Trail of Bits audit catalog.
+
+#### implement-patch
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/patching-bugs/skills/implement-patch` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `interpreting-culture-index`: Same Trail of Bits audit catalog.
+
+#### interpreting-culture-index
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/culture-index/skills/interpreting-culture-index` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `let-fate-decide`: Same Trail of Bits audit catalog.
+
+#### let-fate-decide
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/let-fate-decide/skills/let-fate-decide` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `libafl`: Same Trail of Bits audit catalog.
+
+#### libafl
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/libafl` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `libfuzzer`: Same Trail of Bits audit catalog.
+
+#### libfuzzer
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/libfuzzer` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `mermaid-to-proverif`: Same Trail of Bits audit catalog.
+
+#### mermaid-to-proverif
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/mermaid-to-proverif` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `modern-cpp`: Same Trail of Bits audit catalog.
+
+#### modern-cpp
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/modern-cpp/skills/modern-cpp` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `modern-python`: Same Trail of Bits audit catalog.
+
+#### modern-python
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/modern-python/skills/modern-python` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `mutation-testing`: Same Trail of Bits audit catalog.
+
+#### mutation-testing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/mutation-testing/skills/mutation-testing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `open-sourcing`: Same Trail of Bits audit catalog.
+
+#### open-sourcing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/open-sourcing/skills/open-sourcing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `ossfuzz`: Same Trail of Bits audit catalog.
+
+#### ossfuzz
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/ossfuzz` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `patching-bugs`: Same Trail of Bits audit catalog.
+
+#### patching-bugs
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/patching-bugs/skills/patching-bugs` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `post-patch-validation`: Same Trail of Bits audit catalog.
+
+#### post-patch-validation
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/post-patch-validation/skills/post-patch-validation` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `pr-improver`: Same Trail of Bits audit catalog.
+
+#### pr-improver
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/code-improver/skills/pr-improver` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `prepare-regression`: Same Trail of Bits audit catalog.
+
+#### prepare-regression
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/prepare-regression` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `property-based-testing`: Same Trail of Bits audit catalog.
+
+#### property-based-testing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/property-based-testing/skills/property-based-testing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `prove-patch`: Same Trail of Bits audit catalog.
+
+#### prove-patch
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/patching-bugs/skills/prove-patch` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `regression-hunt`: Same Trail of Bits audit catalog.
+
+#### regression-hunt
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/regression-hunt` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `replay-regression`: Same Trail of Bits audit catalog.
+
+#### replay-regression
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/replay-regression` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `report-regressions`: Same Trail of Bits audit catalog.
+
+#### report-regressions
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/report-regressions` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `reproduce-bug`: Same Trail of Bits audit catalog.
+
+#### reproduce-bug
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/patching-bugs/skills/reproduce-bug` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `reproduce-regression`: Same Trail of Bits audit catalog.
+
+#### reproduce-regression
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/regression-hunt/skills/reproduce-regression` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `review-walkthrough`: Same Trail of Bits audit catalog.
+
+#### review-walkthrough
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/review-walkthrough/skills/review-walkthrough` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `rust-review`: Same Trail of Bits audit catalog.
+
+#### rust-review
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/rust-review/skills/rust-review` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `ruzzy`: Same Trail of Bits audit catalog.
+
+#### ruzzy
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/ruzzy` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `sarif-parsing`: Same Trail of Bits audit catalog.
+
+#### sarif-parsing
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/static-analysis/skills/sarif-parsing` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `second-opinion`: Same Trail of Bits audit catalog.
+
+#### second-opinion
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/second-opinion/skills/second-opinion` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `secure-workflow-guide`: Same Trail of Bits audit catalog.
+
+#### secure-workflow-guide
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/secure-workflow-guide` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `semgrep`: Same Trail of Bits audit catalog.
+
+#### semgrep
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/static-analysis/skills/semgrep` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `semgrep-rule-creator`: Same Trail of Bits audit catalog.
+
+#### semgrep-rule-creator
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/semgrep-rule-creator/skills/semgrep-rule-creator` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `semgrep-rule-variant-creator`: Same Trail of Bits audit catalog.
+
+#### semgrep-rule-variant-creator
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `sharp-edges`: Same Trail of Bits audit catalog.
+
+#### sharp-edges
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/sharp-edges/skills/sharp-edges` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `skill-improver`: Same Trail of Bits audit catalog.
+
+#### skill-improver
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/code-improver/skills/skill-improver` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `slicing-code-context`: Same Trail of Bits audit catalog.
+
+#### slicing-code-context
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/slicing-code-context` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `solana-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### solana-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/solana-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `spec-to-code-compliance`: Same Trail of Bits audit catalog.
+
+#### spec-to-code-compliance
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/spec-to-code-compliance/skills/spec-to-code-compliance` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `substrate-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### substrate-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/substrate-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `supply-chain-risk-auditor`: Same Trail of Bits audit catalog.
+
+#### supply-chain-risk-auditor
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `taint-trace`: Same Trail of Bits audit catalog.
+
+#### taint-trace
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/taint-trace` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `testing-handbook-generator`: Same Trail of Bits audit catalog.
+
+#### testing-handbook-generator
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/testing-handbook-generator` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `token-integration-analyzer`: Same Trail of Bits audit catalog.
+
+#### token-integration-analyzer
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/token-integration-analyzer` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `ton-vulnerability-scanner`: Same Trail of Bits audit catalog.
+
+#### ton-vulnerability-scanner
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/building-secure-contracts/skills/ton-vulnerability-scanner` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark`: Same Trail of Bits audit catalog.
+
+#### trailmark
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark-finding-triage`: Same Trail of Bits audit catalog.
+
+#### trailmark-finding-triage
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark-finding-triage` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark-review-gate`: Same Trail of Bits audit catalog.
+
+#### trailmark-review-gate
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark-review-gate` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark-structural`: Same Trail of Bits audit catalog.
+
+#### trailmark-structural
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark-structural` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark-summary`: Same Trail of Bits audit catalog.
+
+#### trailmark-summary
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark-summary` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `trailmark-variant-neighborhood`: Same Trail of Bits audit catalog.
+
+#### trailmark-variant-neighborhood
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/trailmark-variant-neighborhood` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `validate-bug`: Same Trail of Bits audit catalog.
+
+#### validate-bug
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/patching-bugs/skills/validate-bug` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `variant-analysis`: Same Trail of Bits audit catalog.
+
+#### variant-analysis
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/variant-analysis/skills/variant-analysis` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `vector-forge`: Same Trail of Bits audit catalog.
+
+#### vector-forge
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/trailmark/skills/vector-forge` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `vulnerability-triage-brocards`: Same Trail of Bits audit catalog.
+
+#### vulnerability-triage-brocards
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/vulnerability-triage-brocards/skills/vulnerability-triage-brocards` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `writing-lean-proofs`: Same Trail of Bits audit catalog.
+
+#### writing-lean-proofs
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/writing-lean-proofs/skills/writing-lean-proofs` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `wycheproof`: Same Trail of Bits audit catalog.
+
+#### wycheproof
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/testing-handbook-skills/skills/wycheproof` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `yara-rule-authoring`: Same Trail of Bits audit catalog.
+
+#### yara-rule-authoring
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/yara-authoring/skills/yara-rule-authoring` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `zeroize-audit`: Same Trail of Bits audit catalog.
+
+#### zeroize-audit
+
+保守しているコードのレビュー、ファジング、静的解析。
+
+Security review, fuzzing, or static analysis for code you maintain, vendored from https://github.com/trailofbits/skills at 149d7b21f406.
+
+Practices: security audit
+
+Source: [https://github.com/trailofbits/skills](https://github.com/trailofbits/skills) `plugins/zeroize-audit/skills/zeroize-audit` @ `149d7b21f4067765b82e67029730b42d228ef4b4` (CC-BY-SA-4.0, Copyright Trail of Bits)
+
+- `address-sanitizer`: Same Trail of Bits audit catalog.
+- `vulnerability-triage`: A finding still needs reachability and impact before a fix.
+
 ## WEB / Web (`web`)
 
 Browser interfaces, visual design, HTTP behavior, and web APIs.
@@ -588,6 +1772,18 @@ Practices: responsive design, WCAG 2.2 reflow and target size
 - `internationalization`: Translation length and writing direction are why logical properties exist.
 - `web-performance`: A layout that jumps after fonts or images load fails CLS as well as the viewport.
 
+#### web-design-guidelines
+
+Vercel の画面レビュー基準。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/web-design-guidelines` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `accessibility`: A UI review still starts with the keyboard and name checks.
+
 #### web-typography
 
 文字組は製品の大部分の界面である。任意のサイズ、三番目の書体、ウェブフォント到着時のずれは、設計されていない印。
@@ -644,6 +1840,7 @@ Practices: compatible API evolution
 - `error-handling`: Callers branch on the error contract, so a new failure needs a stable code and a caller-visible meaning.
 - `release-versioning`: Removing or redefining a field is a major change and belongs in the release notes.
 - `internationalization`: User-facing strings in a payload are content, not a stable machine contract.
+- `cryptography-use`: A public identifier is a random value from a vetted generator, not a guessable sequence.
 
 #### cors-config
 
@@ -802,7 +1999,7 @@ Practices: ShellCheck, strict mode
 
 ## データ / Data (`data`)
 
-Stored data, its shape, its speed, and the people it describes.
+Stored data, its shape, its speed, the money it records, and the people it describes.
 
 ### データベース / Databases (`data/database`)
 
@@ -831,6 +2028,7 @@ Practices: constraints in the database, composite indexes
 - `database-migration`: Schema and index changes ship as migrations.
 - `sql-query`: Indexes are chosen from the queries that run.
 - `performance-change`: An index is a performance change and should be measured.
+- `money`: An amount column uses a minor unit and a currency, not a binary float.
 
 #### sql-query
 
@@ -891,6 +2089,39 @@ Practices: zone-aware instants, calendar dates
 - `internationalization`: Display converts an instant into the reader's zone. Storage does not.
 - `sql-query`: The column type has to keep the instant or the date the query compares.
 - `api-contract`: A timestamp in a contract has to say whether it is an instant with an offset or a calendar date.
+
+### 金額 / Money (`data/money`)
+
+Amounts, currencies, and rounding.
+
+#### money
+
+二進浮動小数は、ほとんどの十進金額を正確に表せない。通貨が無い、または二度丸めると、請求した金額が変わる。
+
+Binary floating point cannot represent most decimal amounts. A missing currency or a second rounding changes what the customer was charged.
+
+Practices: minor currency units, ISO 4217
+
+- `schema-indexing`: The column has to be an integer minor unit or a decimal type, not a float.
+- `api-contract`: Amount and currency are separate fields, and a float in JSON is not an amount.
+- `internationalization`: Display formats the amount for the reader's locale. Storage does not.
+
+### 取り込み / Ingest (`data/ingest`)
+
+Bulk imports from files and outside systems.
+
+#### bulk-import
+
+外から来たファイルは信用できず、たいてい二度走る。再実行で行が増えてはならず、壊れた一行が、どの行が失敗したかを隠してはならない。
+
+A file from outside the system is untrusted and usually run twice. A second run must not duplicate rows, and one bad row must not hide which row failed.
+
+Practices: idempotent import, row-level rejection
+
+- `input-validation`: Each row is untrusted input and needs the same allowlist schema as a request.
+- `background-job`: A large file outlives the request, so the worker imports it and the request returns a status.
+- `personal-data`: A row about a person follows the same collection and deletion rules as a form.
+- `money`: Amount columns in the file use a minor unit and a currency, not a float parsed from text.
 
 ## 品質 / Quality (`quality`)
 
@@ -1027,7 +2258,7 @@ Practices: continuous integration
 
 ## 共同作業 / Collaboration (`collaboration`)
 
-How changes move between people.
+How a change is planned, reviewed, and moved between people.
 
 ### Git / Git (`collaboration/git`)
 
@@ -1132,6 +2363,893 @@ Practices: upstream contribution
 
 - `pull-request`: The maintainer reads the request the same way an in-house reviewer does, with less context.
 - `commit-message`: The project's commit form is part of accepting the change, not a local preference.
+
+### Superpowers / Superpowers (`collaboration/superpowers`)
+
+Design, planning, test-first implementation, and review from the Superpowers workflow.
+
+#### brainstorming
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/brainstorming` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `diagnosing-superpowers`: Same Superpowers workflow in this catalog.
+
+#### diagnosing-superpowers
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/diagnosing-superpowers` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `dispatching-parallel-agents`: Same Superpowers workflow in this catalog.
+
+#### dispatching-parallel-agents
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/dispatching-parallel-agents` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `executing-plans`: Same Superpowers workflow in this catalog.
+
+#### executing-plans
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/executing-plans` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `finishing-a-development-branch`: Same Superpowers workflow in this catalog.
+
+#### finishing-a-development-branch
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/finishing-a-development-branch` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `receiving-code-review`: Same Superpowers workflow in this catalog.
+
+#### receiving-code-review
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/receiving-code-review` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `requesting-code-review`: Same Superpowers workflow in this catalog.
+
+#### requesting-code-review
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/requesting-code-review` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `subagent-driven-development`: Same Superpowers workflow in this catalog.
+
+#### subagent-driven-development
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/subagent-driven-development` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `systematic-debugging`: Same Superpowers workflow in this catalog.
+
+#### systematic-debugging
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/systematic-debugging` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `test-driven-development`: Same Superpowers workflow in this catalog.
+
+#### test-driven-development
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/test-driven-development` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `using-git-worktrees`: Same Superpowers workflow in this catalog.
+
+#### using-git-worktrees
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/using-git-worktrees` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `using-superpowers`: Same Superpowers workflow in this catalog.
+
+#### using-superpowers
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/using-superpowers` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `verification-before-completion`: Same Superpowers workflow in this catalog.
+
+#### verification-before-completion
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/verification-before-completion` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `writing-plans`: Same Superpowers workflow in this catalog.
+
+#### writing-plans
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/writing-plans` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `writing-skills`: Same Superpowers workflow in this catalog.
+
+#### writing-skills
+
+設計、計画、テスト先行、レビューの Superpowers 手順。
+
+Superpowers workflow for design, planning, test-first implementation, and review, vendored from https://github.com/obra/superpowers at 22f0b463e7a5.
+
+Practices: Superpowers
+
+Source: [https://github.com/obra/superpowers](https://github.com/obra/superpowers) `skills/writing-skills` @ `22f0b463e7a5e579904dd6211a520321035526f7` (MIT, Copyright (c) 2025 Jesse Vincent)
+
+- `brainstorming`: Same Superpowers workflow in this catalog.
+- `test-design`: A plan still needs a failing test before the implementation.
+
+### 開発ワークフロー / Engineering workflows (`collaboration/engineering`)
+
+Specs, tests, diagnosis, and handoff from Matt Pocock's skills.
+
+#### ask-matt
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/ask-matt` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `codebase-design`: Same engineering workflow catalog.
+
+#### codebase-design
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/codebase-design` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `diagnosing-bugs`: Same engineering workflow catalog.
+
+#### diagnosing-bugs
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/diagnosing-bugs` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `domain-modeling`: Same engineering workflow catalog.
+
+#### domain-modeling
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/domain-modeling` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `git-guardrails-claude-code`: Same engineering workflow catalog.
+
+#### git-guardrails-claude-code
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/misc/git-guardrails-claude-code` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `grill-me`: Same engineering workflow catalog.
+
+#### grill-me
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/grill-me` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `grill-with-docs`: Same engineering workflow catalog.
+
+#### grill-with-docs
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/grill-with-docs` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `grilling`: Same engineering workflow catalog.
+
+#### grilling
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/grilling` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `handoff`: Same engineering workflow catalog.
+
+#### handoff
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/handoff` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `implement`: Same engineering workflow catalog.
+
+#### implement
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/implement` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `implement-spec`: Same engineering workflow catalog.
+
+#### implement-spec
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/implement-spec` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `improve-codebase-architecture`: Same engineering workflow catalog.
+
+#### improve-codebase-architecture
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/improve-codebase-architecture` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `migrate-to-shoehorn`: Same engineering workflow catalog.
+
+#### migrate-to-shoehorn
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/misc/migrate-to-shoehorn` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `pr`: Same engineering workflow catalog.
+
+#### pr
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/pr` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `prototype`: Same engineering workflow catalog.
+
+#### prototype
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/prototype` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `research`: Same engineering workflow catalog.
+
+#### research
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/research` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `retro`: Same engineering workflow catalog.
+
+#### retro
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/retro` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `scaffold-exercises`: Same engineering workflow catalog.
+
+#### scaffold-exercises
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/misc/scaffold-exercises` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `setup-matt-pocock-skills`: Same engineering workflow catalog.
+
+#### setup-matt-pocock-skills
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/setup-matt-pocock-skills` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `setup-pre-commit`: Same engineering workflow catalog.
+
+#### setup-pre-commit
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/misc/setup-pre-commit` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `tdd`: Same engineering workflow catalog.
+
+#### tdd
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/tdd` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `teach`: Same engineering workflow catalog.
+
+#### teach
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/teach` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `to-questionnaire`: Same engineering workflow catalog.
+
+#### to-questionnaire
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/to-questionnaire` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `to-spec`: Same engineering workflow catalog.
+
+#### to-spec
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/to-spec` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `to-tickets`: Same engineering workflow catalog.
+
+#### to-tickets
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/to-tickets` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `triage`: Same engineering workflow catalog.
+
+#### triage
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/triage` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `wait-what`: Same engineering workflow catalog.
+
+#### wait-what
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/wait-what` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `wayfinder`: Same engineering workflow catalog.
+
+#### wayfinder
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/wayfinder` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+ユーザーが明示的に呼んだときだけ使う (`disable-model-invocation: true`)。
+
+- `wizard`: Same engineering workflow catalog.
+
+#### wizard
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/engineering/wizard` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `writing-for-agents`: Same engineering workflow catalog.
+
+#### writing-for-agents
+
+仕様、テスト、調査、引き継ぎの開発ワークフロー。
+
+Composable engineering workflow, vendored from https://github.com/mattpocock/skills at 255351f0a1d3.
+
+Practices: engineering workflow
+
+Source: [https://github.com/mattpocock/skills](https://github.com/mattpocock/skills) `skills/productivity/writing-for-agents` @ `255351f0a1d3a3a1b6fcf87200c1110f5e8c5777` (MIT, Copyright (c) 2026 Matt Pocock)
+
+- `ask-matt`: Same engineering workflow catalog.
+- `test-design`: The workflow's tests are still the proof a caller can observe.
+
+### 開発の実践 / Engineering practice (`collaboration/practice`)
+
+Spec, implementation, verification, review, and release from Addy Osmani's skills.
+
+#### accessibility-engineering
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/accessibility-engineering` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `api-and-interface-design`: Same engineering-practice catalog.
+
+#### api-and-interface-design
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/api-and-interface-design` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `browser-testing-with-devtools`: Same engineering-practice catalog.
+
+#### browser-testing-with-devtools
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/browser-testing-with-devtools` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `ci-cd-and-automation`: Same engineering-practice catalog.
+
+#### ci-cd-and-automation
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/ci-cd-and-automation` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `code-review-and-quality`: Same engineering-practice catalog.
+
+#### code-review-and-quality
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/code-review-and-quality` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `code-simplification`: Same engineering-practice catalog.
+
+#### code-simplification
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/code-simplification` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `constraint-driven-development`: Same engineering-practice catalog.
+
+#### constraint-driven-development
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/constraint-driven-development` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `context-engineering`: Same engineering-practice catalog.
+
+#### context-engineering
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/context-engineering` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `debugging-and-error-recovery`: Same engineering-practice catalog.
+
+#### debugging-and-error-recovery
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/debugging-and-error-recovery` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `deprecation-and-migration`: Same engineering-practice catalog.
+
+#### deprecation-and-migration
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/deprecation-and-migration` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `documentation-and-adrs`: Same engineering-practice catalog.
+
+#### documentation-and-adrs
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/documentation-and-adrs` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `doubt-driven-development`: Same engineering-practice catalog.
+
+#### doubt-driven-development
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/doubt-driven-development` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `frontend-ui-engineering`: Same engineering-practice catalog.
+
+#### frontend-ui-engineering
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/frontend-ui-engineering` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `git-workflow-and-versioning`: Same engineering-practice catalog.
+
+#### git-workflow-and-versioning
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/git-workflow-and-versioning` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `idea-refine`: Same engineering-practice catalog.
+
+#### idea-refine
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/idea-refine` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `incremental-implementation`: Same engineering-practice catalog.
+
+#### incremental-implementation
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/incremental-implementation` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `interview-me`: Same engineering-practice catalog.
+
+#### interview-me
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/interview-me` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `observability-and-instrumentation`: Same engineering-practice catalog.
+
+#### observability-and-instrumentation
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/observability-and-instrumentation` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `performance-optimization`: Same engineering-practice catalog.
+
+#### performance-optimization
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/performance-optimization` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `planning-and-task-breakdown`: Same engineering-practice catalog.
+
+#### planning-and-task-breakdown
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/planning-and-task-breakdown` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `security-and-hardening`: Same engineering-practice catalog.
+
+#### security-and-hardening
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/security-and-hardening` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `shipping-and-launch`: Same engineering-practice catalog.
+
+#### shipping-and-launch
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/shipping-and-launch` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `source-driven-development`: Same engineering-practice catalog.
+
+#### source-driven-development
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/source-driven-development` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `spec-driven-development`: Same engineering-practice catalog.
+
+#### spec-driven-development
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/spec-driven-development` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `using-agent-skills`: Same engineering-practice catalog.
+
+#### using-agent-skills
+
+仕様からリリースまでの開発実践。
+
+Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills at e997ac5b9a74.
+
+Practices: engineering practice
+
+Source: [https://github.com/addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) `skills/using-agent-skills` @ `e997ac5b9a74eab332d5e9793bb38a38c8cfdd74` (MIT, Copyright (c) 2025 Addy Osmani)
+
+- `accessibility-engineering`: Same engineering-practice catalog.
+- `code-review`: A release still needs a review of correctness before style.
 
 ## デリバリー / Delivery (`delivery`)
 
@@ -4013,6 +6131,7 @@ Practices: at-least-once delivery, idempotent handlers
 - `error-handling`: A permanent failure has to surface to an operator, not vanish in the worker.
 - `observability`: The outcome needs a status, a log, or a metric someone already watches.
 - `personal-data`: The payload should carry an id, not a copy of the person's data.
+- `sql-query`: An outbox row is written in the same transaction as the change it announces.
 
 #### concurrency
 
@@ -4038,6 +6157,18 @@ Practices: boundary error handling
 - `api-contract`: A caller needs a stable meaning, not the inner exception text.
 - `observability`: The boundary that handles the error is where the log or trace must carry the cause.
 
+#### karpathy-guidelines
+
+仮定を明示し、単純に、必要な箇所だけを変える手順。
+
+Guidelines for assumptions, simplicity, and surgical edits, vendored from https://github.com/multica-ai/andrej-karpathy-skills at 2c606141936f.
+
+Practices: simplicity, surgical changes
+
+Source: [https://github.com/multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) `skills/karpathy-guidelines` @ `2c606141936f1eeef17fa3043a72095b4765b9c2` (MIT, Copyright (c) forrestchang)
+
+- `refactoring`: A simplification still changes structure without changing behavior.
+
 #### refactoring
 
 挙動の変更と混ざったリファクタリングはレビューしにくく、壊しやすい。テストに守られた小さな手順が、構造を安全に改善するやり方。
@@ -4050,9 +6181,21 @@ Practices: behavior-preserving refactoring, preparatory refactoring
 - `code-review`: A pure refactor is reviewed for unchanged behavior.
 - `commit-message`: Refactor commits use the refactor type and stay separate from features.
 
+#### runtime-config
+
+最初の本番リクエストで見つかる設定漏れは障害である。トラフィックを受ける前に、プロセスは設定全体を確認できる。
+
+A missing setting found on the first real request is an incident. The process can check the whole configuration before it accepts traffic.
+
+Practices: fail-fast configuration
+
+- `secrets-management`: Credentials are secrets loaded from a store. Other settings are not secrets.
+- `error-handling`: Invalid configuration is a startup failure, not an error swallowed on a request.
+- `process-lifecycle`: The process reads configuration before it becomes ready for traffic.
+
 ## 運用 / Operations (`operations`)
 
-Running software after it ships.
+Running software after it ships, including how a process stops and how stored data comes back.
 
 ### 監視 / Monitoring (`operations/monitoring`)
 
@@ -4096,6 +6239,39 @@ Practices: incident command, blameless postmortems
 - `slo-alerting`: Alerts start incidents and SLOs define their impact.
 - `vulnerability-triage`: A security incident also needs the vulnerability fixed and disclosed properly.
 
+### プロセス / Process runtime (`operations/runtime`)
+
+Startup checks, health, and shutdown.
+
+#### process-lifecycle
+
+処理の途中で殺されたプロセスはその仕事を落とす。レディネスが止まれと言うまで、ロードバランサはトラフィックを送り続ける。
+
+A process killed mid-request drops that work, and a load balancer keeps sending traffic until readiness says to stop.
+
+Practices: graceful shutdown, readiness versus liveness
+
+- `runtime-config`: Startup reads configuration before the process reports ready.
+- `background-job`: Shutdown releases a job claim so another worker can finish it.
+- `kubernetes-workload`: Probes and terminationGracePeriodSeconds are the cluster side of these checks.
+- `observability`: A shutdown that drops work needs a log or metric an operator already watches.
+
+### 復旧 / Recovery (`operations/recovery`)
+
+Backups and a restore that has been tried.
+
+#### backup-restore
+
+一度も戻したことのないバックアップは、未確認のコピーである。役に立つ記録は、アプリケーションが読めたデータへ戻したこと。
+
+A backup that has never been restored is an unverified copy. The useful record is a restore that produced data the application could read.
+
+Practices: restore drills
+
+- `incident-response`: Restore is a mitigation, so the steps exist before the incident starts.
+- `database-migration`: An old backup has the schema of that day, and coming forward is a migration.
+- `personal-data`: Retention of a backup is retention of the personal data inside it.
+
 ## ドキュメント / Documentation (`documentation`)
 
 Text that lets a reader finish a task without the author.
@@ -4138,6 +6314,18 @@ Practices: task-based documentation
 
 - `architecture-decision`: A decision record is one kind of document. A task doc does not replace it.
 - `pull-request`: The request summarizes the change. The changelog or guide is what remains after merge.
+
+#### writing-guidelines
+
+Vercel の文書の書き方。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/writing-guidelines` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `technical-writing`: A docs review still has to leave the reader able to finish one task.
 
 ## 技術スタック / Tool stacks (`stack`)
 
@@ -4229,7 +6417,7 @@ Source: [https://github.com/microsoft/typescript-skills](https://github.com/micr
 
 ### React / React (`stack/react`)
 
-React 19 components and accessible primitives from React Aria.
+React 19 components, Vercel composition and performance skills, and accessible primitives from React Aria.
 
 #### react-aria-components
 
@@ -4259,6 +6447,59 @@ Practices: React 19.3, Rules of React, eslint-plugin-react-hooks
 - `next-dev-loop`: A Next.js UI change is verified in the running dev server with the framework's own loop.
 - `svelte-core-bestpractices`: A Svelte component follows the Svelte team's practices instead of React's.
 - `xss-prevention`: dangerouslySetInnerHTML and URL props are the React paths around escaping.
+
+#### vercel-composition-patterns
+
+Vercel の実装ガイドライン。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/composition-patterns` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `vercel-react-best-practices`: Same Vercel engineering guideline.
+
+#### vercel-react-best-practices
+
+Vercel の実装ガイドライン。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/react-best-practices` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `vercel-react-view-transitions`: Same Vercel React guideline.
+
+#### vercel-react-view-transitions
+
+Vercel の実装ガイドライン。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/react-view-transitions` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `vercel-composition-patterns`: Same Vercel React guideline.
+- `react-components`: A Vercel React guideline still follows the project's component rules.
+
+### React Native / React Native (`stack/react-native`)
+
+React Native skills from Vercel.
+
+#### vercel-react-native-skills
+
+Vercel の実装ガイドライン。
+
+Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+
+Practices: Vercel
+
+Source: [https://github.com/vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `skills/react-native-skills` @ `5a37a6329fbad3666c3207392a6a7c0110e92efb` (MIT, Copyright (c) Vercel, Inc.)
+
+- `react-components`: A native screen still uses the same component boundaries as the web React skill.
 
 ### スタイリング / Styling (`stack/styling`)
 

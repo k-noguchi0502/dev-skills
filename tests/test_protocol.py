@@ -54,7 +54,7 @@ class ProtocolTests(unittest.TestCase):
 
     async def _exercise(self, mode: str) -> None:
         catalog = Catalog.load(ROOT / "skills")
-        async with Client(build_server(catalog), mode=mode) as client:
+        async with Client(build_server(catalog, deny_offensive=False), mode=mode) as client:
             self.assertIsNotNone(client.server_capabilities.resources)
             self.assertIn("list_skills", INSTRUCTIONS)
             self.assertIn("~/.cursor/skills", INSTRUCTIONS)

@@ -87,7 +87,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_security_and_web_are_split_into_subcategories(self) -> None:
         security = {sub.key for sub in self.catalog.category("security").subcategories}
-        self.assertEqual(security, {"appsec", "identity", "secrets-crypto", "supply-chain", "secops"})
+        self.assertEqual(security, {"appsec", "identity", "secrets-crypto", "supply-chain", "secops", "audit"})
         web = {sub.key for sub in self.catalog.category("web").subcategories}
         self.assertEqual(web, {"frontend", "design", "inclusive", "http"})
         self.assertGreaterEqual(len(self.catalog.in_category("security")), 15)
@@ -108,11 +108,12 @@ class CatalogTests(unittest.TestCase):
 
     def test_stack_covers_the_requested_tools(self) -> None:
         stack = {sub.key for sub in self.catalog.category("stack").subcategories}
-        self.assertEqual(stack, {"typescript", "react", "styling", "server", "orm", "auth", "next", "svelte", "backend", "agents", "elixir"})
+        self.assertEqual(stack, {"typescript", "react", "react-native", "styling", "server", "orm", "auth", "next", "svelte", "backend", "agents", "elixir"})
         expected = {
             "stack/typescript": {"typescript-project-setup", "typescript-strict", "typescript-build-references",
                                  "typescript-update", "typescript-publish-types", "typescript-report-issue"},
-            "stack/react": {"react-components", "react-aria-components"},
+            "stack/react": {"react-components", "react-aria-components", "vercel-composition-patterns", "vercel-react-best-practices", "vercel-react-view-transitions"},
+            "stack/react-native": {"vercel-react-native-skills"},
             "stack/styling": {"tailwind-css"},
             "stack/server": {"hono", "hono-jsx", "hono-void", "elysia"},
             "stack/orm": {"drizzle", "prisma-orm-setup", "prisma-cli", "prisma-client-api",
@@ -131,7 +132,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_vendored_skills_are_verbatim_and_licensed(self) -> None:
         vendored = [skill for skill in self.catalog.skills if skill.source]
-        self.assertEqual(len(vendored), 1084)
+        self.assertEqual(len(vendored), 1258)
         for name, path in {
             "terraform-style-guide": "delivery/terraform/terraform-style-guide",
             "aws-lambda": "delivery/hosting/aws-lambda",

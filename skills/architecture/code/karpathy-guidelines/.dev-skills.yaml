@@ -1,0 +1,15 @@
+practices:
+- simplicity
+- surgical changes
+reason: Guidelines for assumptions, simplicity, and surgical edits, vendored from https://github.com/multica-ai/andrej-karpathy-skills
+  at 2c606141936f.
+reason_ja: 仮定を明示し、単純に、必要な箇所だけを変える手順。
+relates_to:
+- name: refactoring
+  because: A simplification still changes structure without changing behavior.
+source:
+  repository: https://github.com/multica-ai/andrej-karpathy-skills
+  revision: 2c606141936f1eeef17fa3043a72095b4765b9c2
+  path: skills/karpathy-guidelines
+  license: MIT
+  copyright: Copyright (c) forrestchang

@@ -1,0 +1,13 @@
+practices:
+- Vercel
+reason: Vercel engineering guideline, vendored from https://github.com/vercel-labs/agent-skills at 5a37a6329fba.
+reason_ja: Vercel の画面レビュー基準。
+relates_to:
+- name: accessibility
+  because: A UI review still starts with the keyboard and name checks.
+source:
+  repository: https://github.com/vercel-labs/agent-skills
+  revision: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  path: skills/web-design-guidelines
+  license: MIT
+  copyright: Copyright (c) Vercel, Inc.

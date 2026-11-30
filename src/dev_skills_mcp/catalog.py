@@ -156,6 +156,17 @@ class Catalog:
             skill for skill in self.skills if skill.category == key and (not sub or skill.subcategory == sub)
         )
 
+    def excluding_offensive(self) -> Catalog:
+        """A catalog that omits cybersecurity skills whose procedure is an attack."""
+        from dev_skills_mcp.policy import is_offensive_skill
+
+        kept = tuple(
+            skill
+            for skill in self.skills
+            if not is_offensive_skill(skill.category, skill.subcategory, skill.name)
+        )
+        return Catalog(self.categories, kept)
+
     def matching(self, query: str | None, category: str | None = None) -> tuple[Skill, ...]:
         pool = self.in_category(category) if category else self.skills
         if query is None or not query.strip():

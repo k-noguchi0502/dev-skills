@@ -1,0 +1,16 @@
+practices:
+- engineering practice
+reason: Engineering practice from spec through release, vendored from https://github.com/addyosmani/agent-skills
+  at e997ac5b9a74.
+reason_ja: 仕様からリリースまでの開発実践。
+relates_to:
+- name: accessibility-engineering
+  because: Same engineering-practice catalog.
+- name: code-review
+  because: A release still needs a review of correctness before style.
+source:
+  repository: https://github.com/addyosmani/agent-skills
+  revision: e997ac5b9a74eab332d5e9793bb38a38c8cfdd74
+  path: skills/using-agent-skills
+  license: MIT
+  copyright: Copyright (c) 2025 Addy Osmani
